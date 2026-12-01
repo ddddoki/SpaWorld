@@ -1,0 +1,4 @@
+﻿cancer	mapped_patients	mapped_specimens	mapped_pairs	downloaded_patients	downloaded_specimens	downloaded_pairs	downloaded_pairs_on_ICB_monotherapy	downloaded_pairs_confounded
+renal	0	0	0	0	0	0	0	0
+breast	6	17	11	2	5	3	0	3
+melanoma	24	49	25	3	7	4	4	0
