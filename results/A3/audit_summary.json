@@ -1,0 +1,35 @@
+{
+  "source": "https://huggingface.co/datasets/prism-oncology/novae",
+  "revision": "db5ef366c281bec6de80e5d7f77347e879cb7dbf",
+  "source_preprocessing_repository": "https://github.com/prism-oncology/novae",
+  "source_preprocessing_commit": "820208fe5d34a9bed768d5db725e0dbf3c16363f",
+  "files": 78,
+  "observations": 28909516,
+  "stored_count_entries_full_scan": 2250415893,
+  "counts_full_scan_invalid": {
+    "noninteger": 0,
+    "negative": 0,
+    "nonfinite": 0
+  },
+  "X_to_counts_sample": {
+    "assessed_rows": 530,
+    "entry_index_mismatch_rows": 0,
+    "row_counts_to_log1p_X_inconsistent_rows": 0
+  },
+  "files_finite_spatial_xy": 78,
+  "files_one_source_slide_matching_paper_id": 78,
+  "files_one_source_platform_matching_catalog": 78,
+  "files_with_batch_or_donor_obs_columns": 0,
+  "files_with_explicit_spatial_unit_in_uns": 0,
+  "files_storing_neighbor_radius_0_100": 78,
+  "platform_xy_checks": {
+    "cosmx_files_matching_source_pixel_fields_times_0.120280945": 3,
+    "merscope_files_matching_source_center_x_y": 18,
+    "xenium_basis": "Novae xenium_convert.py uses the vendor-derived spatialdata-io coordinate table. 10x specifies cell centroids in micrometers. Source .h5ad files do not repeat vendor x/y centroid columns."
+  },
+  "unit_references": [
+    "https://prism-oncology.github.io/novae/advice/",
+    "https://cf.10xgenomics.com/supp/xenium/xenium_documentation.html",
+    "https://vizgen.com/wp-content/uploads/2025/09/91600001_MERSCOPE_Instrument_User_Guide_RevK.pdf"
+  ]
+}

@@ -1,0 +1,424 @@
+{
+  "samples": 78,
+  "columns": 71840,
+  "feature_type_counts": {
+    "gene": 68671,
+    "unresolved": 151,
+    "control": 3018
+  },
+  "mapping_status_counts": {
+    "source_ensembl_crossref": 38699,
+    "unlinked_ensembl_and_symbol": 27,
+    "exact_symbol_reference_lacks_ensembl": 37,
+    "ambiguous_ensembl_crossref": 97,
+    "conflicting_ensembl_and_current_symbol": 6,
+    "nonstandard_source_feature_id": 11,
+    "exact_current_symbol": 29753,
+    "unique_alias": 180,
+    "platform_control": 3018,
+    "ambiguous_alias": 5,
+    "unmapped_symbol": 2,
+    "exact_current_symbol:within_panel_collision": 1,
+    "ambiguous_current_symbol": 3,
+    "unique_alias:within_panel_collision": 1
+  },
+  "union_features": 26902,
+  "eligible_unique_genes": {
+    "human": 19017,
+    "mouse": 5017
+  },
+  "trainable_columns": 68669,
+  "sha256": "7ad1ffdd23a540366b0dc0dd65ccb16c0eeaa47a1ec82c87dbaf8f170a0b69a1",
+  "per_sample": {
+    "Xenium_V1_hBoneMarrow_acute_lymphoid_leukemia_section_outs": {
+      "n_vars": 477,
+      "eligible": 475,
+      "controls": 0
+    },
+    "Xenium_V1_FFPE_Human_Brain_Alzheimers_With_Addon_outs": {
+      "n_vars": 352,
+      "eligible": 351,
+      "controls": 0
+    },
+    "Xenium_V1_FFPE_Human_Brain_Glioblastoma_With_Addon_outs": {
+      "n_vars": 318,
+      "eligible": 317,
+      "controls": 0
+    },
+    "Xenium_V1_FFPE_Human_Brain_Healthy_With_Addon_outs": {
+      "n_vars": 313,
+      "eligible": 312,
+      "controls": 0
+    },
+    "Xenium_V1_Human_Brain_GBM_FFPE_outs": {
+      "n_vars": 480,
+      "eligible": 474,
+      "controls": 0
+    },
+    "HumanBreastCancerPatient1_region_0": {
+      "n_vars": 500,
+      "eligible": 500,
+      "controls": 0
+    },
+    "Xenium_V1_FFPE_Human_Breast_IDC_Big_1_outs": {
+      "n_vars": 280,
+      "eligible": 278,
+      "controls": 0
+    },
+    "Xenium_V1_FFPE_Human_Breast_IDC_Big_2_outs": {
+      "n_vars": 280,
+      "eligible": 278,
+      "controls": 0
+    },
+    "Xenium_V1_FFPE_Human_Breast_IDC_With_Addon_outs": {
+      "n_vars": 380,
+      "eligible": 378,
+      "controls": 0
+    },
+    "Xenium_V1_FFPE_Human_Breast_IDC_outs": {
+      "n_vars": 280,
+      "eligible": 278,
+      "controls": 0
+    },
+    "Xenium_V1_FFPE_Human_Breast_ILC_With_Addon_outs": {
+      "n_vars": 379,
+      "eligible": 377,
+      "controls": 0
+    },
+    "Xenium_V1_FFPE_Human_Breast_ILC_outs": {
+      "n_vars": 280,
+      "eligible": 278,
+      "controls": 0
+    },
+    "HumanColonCancerPatient1_region_0": {
+      "n_vars": 500,
+      "eligible": 500,
+      "controls": 0
+    },
+    "HumanColonCancerPatient2_region_0": {
+      "n_vars": 500,
+      "eligible": 500,
+      "controls": 0
+    },
+    "Xenium_V1_Human_Colon_Cancer_P1_CRC_Add_on_FFPE_outs": {
+      "n_vars": 422,
+      "eligible": 419,
+      "controls": 0
+    },
+    "Xenium_V1_Human_Colon_Cancer_P2_CRC_Add_on_FFPE_outs": {
+      "n_vars": 422,
+      "eligible": 419,
+      "controls": 0
+    },
+    "Xenium_V1_Human_Colon_Cancer_P5_CRC_Add_on_FFPE_outs": {
+      "n_vars": 422,
+      "eligible": 419,
+      "controls": 0
+    },
+    "Xenium_V1_Human_Colorectal_Cancer_Addon_FFPE_outs": {
+      "n_vars": 480,
+      "eligible": 477,
+      "controls": 0
+    },
+    "Xenium_V1_hColon_Cancer_Add_on_FFPE_outs": {
+      "n_vars": 425,
+      "eligible": 424,
+      "controls": 0
+    },
+    "Xenium_V1_hColon_Cancer_Base_FFPE_outs": {
+      "n_vars": 325,
+      "eligible": 325,
+      "controls": 0
+    },
+    "Xenium_V1_hColon_Non_diseased_Add_on_FFPE_outs": {
+      "n_vars": 425,
+      "eligible": 424,
+      "controls": 0
+    },
+    "Xenium_V1_hColon_Non_diseased_Base_FFPE_outs": {
+      "n_vars": 325,
+      "eligible": 325,
+      "controls": 0
+    },
+    "Xenium_V1_hKidney_cancer_section_outs": {
+      "n_vars": 377,
+      "eligible": 375,
+      "controls": 0
+    },
+    "Xenium_V1_hKidney_nondiseased_section_outs": {
+      "n_vars": 377,
+      "eligible": 375,
+      "controls": 0
+    },
+    "HumanLiverCancerPatient1_region_0": {
+      "n_vars": 500,
+      "eligible": 500,
+      "controls": 0
+    },
+    "HumanLiverCancerPatient2_region_0": {
+      "n_vars": 500,
+      "eligible": 500,
+      "controls": 0
+    },
+    "Xenium_V1_hLiver_cancer_section_FFPE_outs": {
+      "n_vars": 473,
+      "eligible": 470,
+      "controls": 0
+    },
+    "Xenium_V1_hLiver_nondiseased_section_FFPE_outs": {
+      "n_vars": 377,
+      "eligible": 375,
+      "controls": 0
+    },
+    "cosmx_cancer_liver": {
+      "n_vars": 1197,
+      "eligible": 1000,
+      "controls": 197
+    },
+    "cosmx_normal_liver": {
+      "n_vars": 1197,
+      "eligible": 1000,
+      "controls": 197
+    },
+    "HumanLungCancerPatient1_region_0": {
+      "n_vars": 500,
+      "eligible": 500,
+      "controls": 0
+    },
+    "HumanLungCancerPatient2_region_0": {
+      "n_vars": 500,
+      "eligible": 500,
+      "controls": 0
+    },
+    "Xenium_Preview_Human_Lung_Cancer_With_Add_on_2_FFPE_outs": {
+      "n_vars": 392,
+      "eligible": 390,
+      "controls": 0
+    },
+    "Xenium_Preview_Human_Non_diseased_Lung_With_Add_on_FFPE_outs": {
+      "n_vars": 392,
+      "eligible": 390,
+      "controls": 0
+    },
+    "Xenium_V1_Human_Lung_Cancer_Addon_FFPE_outs": {
+      "n_vars": 480,
+      "eligible": 477,
+      "controls": 0
+    },
+    "Xenium_V1_hLung_cancer_section_outs": {
+      "n_vars": 377,
+      "eligible": 375,
+      "controls": 0
+    },
+    "Xenium_V1_humanLung_Cancer_FFPE_outs": {
+      "n_vars": 377,
+      "eligible": 375,
+      "controls": 0
+    },
+    "Xenium_Prime_Human_Lymph_Node_Reactive_FFPE_outs": {
+      "n_vars": 4622,
+      "eligible": 4603,
+      "controls": 0
+    },
+    "Xenium_V1_hLymphNode_nondiseased_section_outs": {
+      "n_vars": 377,
+      "eligible": 375,
+      "controls": 0
+    },
+    "HumanOvarianCancerPatient1_region_0": {
+      "n_vars": 500,
+      "eligible": 500,
+      "controls": 0
+    },
+    "HumanOvarianCancerPatient2Slice1_region_0": {
+      "n_vars": 500,
+      "eligible": 500,
+      "controls": 0
+    },
+    "HumanOvarianCancerPatient2Slice2_region_0": {
+      "n_vars": 500,
+      "eligible": 500,
+      "controls": 0
+    },
+    "HumanOvarianCancerPatient2Slice3_region_0": {
+      "n_vars": 500,
+      "eligible": 500,
+      "controls": 0
+    },
+    "Xenium_V1_Human_Ovarian_Cancer_Addon_FFPE_outs": {
+      "n_vars": 480,
+      "eligible": 477,
+      "controls": 0
+    },
+    "Xenium_V1_Human_Ductal_Adenocarcinoma_FFPE_outs": {
+      "n_vars": 380,
+      "eligible": 377,
+      "controls": 0
+    },
+    "Xenium_V1_hPancreas_Cancer_Add_on_FFPE_outs": {
+      "n_vars": 474,
+      "eligible": 471,
+      "controls": 0
+    },
+    "Xenium_V1_hPancreas_nondiseased_section_outs": {
+      "n_vars": 377,
+      "eligible": 375,
+      "controls": 0
+    },
+    "Xenium_V1_human_Pancreas_FFPE_outs": {
+      "n_vars": 377,
+      "eligible": 375,
+      "controls": 0
+    },
+    "cosmx_pancreas": {
+      "n_vars": 21569,
+      "eligible": 18933,
+      "controls": 2624
+    },
+    "HumanProstateCancerPatient1_region_0": {
+      "n_vars": 500,
+      "eligible": 500,
+      "controls": 0
+    },
+    "HumanProstateCancerPatient2_region_0": {
+      "n_vars": 500,
+      "eligible": 500,
+      "controls": 0
+    },
+    "Xenium_Prime_Human_Prostate_FFPE_outs": {
+      "n_vars": 5002,
+      "eligible": 4982,
+      "controls": 0
+    },
+    "HumanMelanomaPatient1_region_0": {
+      "n_vars": 500,
+      "eligible": 500,
+      "controls": 0
+    },
+    "HumanMelanomaPatient2_region_0": {
+      "n_vars": 500,
+      "eligible": 500,
+      "controls": 0
+    },
+    "Xenium_Prime_Human_Skin_FFPE_outs": {
+      "n_vars": 4705,
+      "eligible": 4686,
+      "controls": 0
+    },
+    "Xenium_V1_hSkin_Melanoma_Base_FFPE_outs": {
+      "n_vars": 282,
+      "eligible": 282,
+      "controls": 0
+    },
+    "Xenium_V1_hSkin_nondiseased_section_1_FFPE_outs": {
+      "n_vars": 376,
+      "eligible": 374,
+      "controls": 0
+    },
+    "Xeniumranger_V1_hSkin_Melanoma_Add_on_FFPE_outs": {
+      "n_vars": 382,
+      "eligible": 381,
+      "controls": 0
+    },
+    "Xenium_V1_hTonsil_follicular_lymphoid_hyperplasia_section_FFPE_outs": {
+      "n_vars": 377,
+      "eligible": 375,
+      "controls": 0
+    },
+    "Xenium_V1_hTonsil_reactive_follicular_hyperplasia_section_FFPE_outs": {
+      "n_vars": 377,
+      "eligible": 375,
+      "controls": 0
+    },
+    "HumanUterineCancerPatient1_region_0": {
+      "n_vars": 500,
+      "eligible": 500,
+      "controls": 0
+    },
+    "HumanUterineCancerPatient2-RACostain_region_0": {
+      "n_vars": 500,
+      "eligible": 500,
+      "controls": 0
+    },
+    "HumanUterineCancerPatient2-ROCostain_region_0": {
+      "n_vars": 500,
+      "eligible": 500,
+      "controls": 0
+    },
+    "Xenium_Prime_Mouse_Brain_Coronal_FF_outs": {
+      "n_vars": 4593,
+      "eligible": 4589,
+      "controls": 0
+    },
+    "Xenium_V1_FFPE_TgCRND8_17_9_months_outs": {
+      "n_vars": 347,
+      "eligible": 347,
+      "controls": 0
+    },
+    "Xenium_V1_FFPE_TgCRND8_2_5_months_outs": {
+      "n_vars": 346,
+      "eligible": 346,
+      "controls": 0
+    },
+    "Xenium_V1_FFPE_TgCRND8_5_7_months_outs": {
+      "n_vars": 347,
+      "eligible": 347,
+      "controls": 0
+    },
+    "Xenium_V1_FFPE_wildtype_13_4_months_outs": {
+      "n_vars": 347,
+      "eligible": 347,
+      "controls": 0
+    },
+    "Xenium_V1_FFPE_wildtype_2_5_months_outs": {
+      "n_vars": 347,
+      "eligible": 347,
+      "controls": 0
+    },
+    "Xenium_V1_FFPE_wildtype_5_7_months_outs": {
+      "n_vars": 347,
+      "eligible": 347,
+      "controls": 0
+    },
+    "Xenium_V1_FF_Mouse_Brain_MultiSection_1_outs": {
+      "n_vars": 248,
+      "eligible": 248,
+      "controls": 0
+    },
+    "Xenium_V1_FF_Mouse_Brain_MultiSection_2_outs": {
+      "n_vars": 248,
+      "eligible": 248,
+      "controls": 0
+    },
+    "Xenium_V1_FF_Mouse_Brain_MultiSection_3_outs": {
+      "n_vars": 248,
+      "eligible": 248,
+      "controls": 0
+    },
+    "Xenium_V1_mouse_Colon_FF_outs": {
+      "n_vars": 378,
+      "eligible": 378,
+      "controls": 0
+    },
+    "Xenium_V1_mFemur_EDTA_3daydecal_section_outs": {
+      "n_vars": 476,
+      "eligible": 476,
+      "controls": 0
+    },
+    "Xenium_V1_mFemur_EDTA_PFA_3daydecal_section_outs": {
+      "n_vars": 474,
+      "eligible": 474,
+      "controls": 0
+    },
+    "Xenium_V1_mFemur_formic_acid_24hrdecal_section_outs": {
+      "n_vars": 477,
+      "eligible": 477,
+      "controls": 0
+    },
+    "Xenium_V1_mouse_pup_outs": {
+      "n_vars": 379,
+      "eligible": 379,
+      "controls": 0
+    }
+  }
+}

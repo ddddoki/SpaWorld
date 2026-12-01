@@ -1,0 +1,50 @@
+{
+  "revision": "db5ef366c281bec6de80e5d7f77347e879cb7dbf",
+  "source_files": 78,
+  "cells": 28909516,
+  "output_bytes": 65779309480,
+  "platform_files": {
+    "Xenium": 57,
+    "MERSCOPE": 18,
+    "CosMx": 3
+  },
+  "vocabulary_by_species": {
+    "mouse": 5017,
+    "human": 19017
+  },
+  "shards_with_donor_id": 21,
+  "shards_with_geo_accession": 3,
+  "shards_with_experimental_batch": 39,
+  "backed_reader_verified_shards": 78,
+  "backed_platforms": [
+    "Xenium",
+    "MERSCOPE",
+    "CosMx"
+  ],
+  "a12_status": "not_assessed",
+  "metadata_sha256": {
+    "manifest.tsv": "808ef93cdeae5c2121d4949db0c4c0256398d41527e1ac0f7811aa72af800e58",
+    "gene_vocab.tsv": "30adca9bcaa75ec8ebfdf8f25bb544d8aa152ea8db1510b2ca3c944c2f6a54fb",
+    "README.md": "54527821bdfd1260ad524513028583fff620c07e2a73add9379cf4c6c6c66427",
+    "inputs/audit_source.json": "5f7b66b7f56cf825d0f43bb41b1c49613789716ffd4813634eef0f6428023c39",
+    "inputs/audit_source.py": "c3df03951db2b198466cd4a826758864037dba5f7c7c4381d0c45d72c97321e0",
+    "inputs/audit_summary.json": "178a0f5e4b218701168974299be5e564115482290ce3992c50e65ad92157469f",
+    "inputs/fetch_public_runs.py": "ba86e64ecb96834369713813ce462a8e136810e5713bfbba86e69747df0e60b9",
+    "inputs/gene_build_map.py": "6a2e559dfe9f9aa8a61b42ab5640d9f0d40e30fb82c2636260226453ed5fd37e",
+    "inputs/gene_extract_axis.py": "974f32eafee334a62b21028cd5e28ece54f01703966f83359fe1211302d4f5d4",
+    "inputs/gene_features.tsv.gz": "7ad1ffdd23a540366b0dc0dd65ccb16c0eeaa47a1ec82c87dbaf8f170a0b69a1",
+    "inputs/gene_ref_human.tsv.gz": "ce92d44555947c177c93f90daa22f4fd5b13d48292bd84252d42c74ed410a81b",
+    "inputs/gene_ref_mouse.tsv.gz": "84461dd88f5d270c503f44d80e6fd2039a8026548c8ced0b5875e14354eb7238",
+    "inputs/gene_references.json": "1a7010b2ae05965c6fd6f5280a1ef5acb8d6fe231e7bd46db9171353a9f73d46",
+    "inputs/gene_source_axis.tsv": "4309d7621243dcd85013b9745b4f5b15a0a0e257a899120388d74d57588acee0",
+    "inputs/gene_summary.json": "49d5d9f88482c33c8585dfba7d0f8399f0c71cdc7090ce00d53a3dfd0e701581",
+    "inputs/prepare_provenance.py": "cec9953825a16148a304fb0c023823719eea24325e56b5867b149c64d20b77ad",
+    "inputs/provenance.tsv": "27a0875a397bb4a93d882ea8a3a77c215ea5a23bf46f19bab3cfde2e5164deb3",
+    "inputs/provenance_evidence.json": "8ac3f19d185508c8dfdd1968ae00df6c24becaca9cf10f96cd7e846bb6c2eadf",
+    "inputs/provenance_input.json": "10431e6205f7de509aefea90c9b1772faf5dbeebc0c96bc9b59cf1a007ba10bf",
+    "inputs/sources.json": "964c42b8b38b327177e36fb9342b1405795325177920d3274f2bcc4736d6eb21",
+    "inputs/xenium_archive_runs.json": "5d926411493c8771603ffb618a1a277b6be7d8a5fd5ad7cbfe09c3430e6e1aae",
+    "code/finish_pool.py": "bc76d7e0bcc80d55a6a340f4d96bad8bfe4bfb295c436b9e4a09b18c9cfc0dec",
+    "code/prepare_pool.py": "177c034357592d39e31fac9936b39ba24369e0ddec593a65a66de068c35c0155"
+  }
+}
