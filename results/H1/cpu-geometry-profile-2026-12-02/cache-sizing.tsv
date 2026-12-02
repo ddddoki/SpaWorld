@@ -1,0 +1,4 @@
+split	slides	cells	sampled_cells_per_slide	sampled_cells_total	mean_degree_est	directed_edges_est	directed_edges_95pct_sampling_half_width	id_csr_gib_est	extra_fp32_d2_gib_est	id_csr_with_d2_gib_est	min_slide_id_csr_gib_est	median_slide_id_csr_gib_est	max_slide_id_csr_gib_est
+train	65	26055245	1024	66560	1325.679	34540896334	107113002	128.8690	128.6749	257.5439	0.012	1.277	14.732
+validation	13	2854271	1024	13312	1051.656	3001710482	20716592	11.2035	11.1822	22.3858	0.078	0.215	3.598
+all	78	28909516	1024	79872	1298.625	37542606816	109097994	140.0725	139.8571	279.9296	0.012	NA	14.732

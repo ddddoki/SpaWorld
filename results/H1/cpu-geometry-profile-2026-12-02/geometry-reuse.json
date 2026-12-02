@@ -1,0 +1,34 @@
+{
+  "data_release": "Novae78-H1-v2",
+  "sample": "Xenium_V1_FFPE_Human_Brain_Healthy_With_Addon_outs",
+  "criterion": "smallest training slice by cell count",
+  "cells": 24406,
+  "blocks": 82,
+  "core_cells": 24406,
+  "slice_edges": 3314756,
+  "slice_cache_bytes": 26615676,
+  "accumulated_block_edges": 51943382,
+  "source_sha256": "4fe68f8f33eda0483ac369052ae0cea610ad3435b5224662364cf2c59df18d60",
+  "replicates": [
+    {
+      "order": "original_then_cache",
+      "original_s": 11.973586479667574,
+      "build_s": 0.8278581509366632,
+      "gather_s": 1.0431182100437582,
+      "cache_total_s": 1.8709763609804213,
+      "equal_rowptr": 82,
+      "equal_cols": 82,
+      "equal_distance2": 82
+    },
+    {
+      "order": "cache_then_original",
+      "original_s": 11.10980450361967,
+      "build_s": 0.652138905134052,
+      "gather_s": 1.1210545250214636,
+      "cache_total_s": 1.7731934301555157,
+      "equal_rowptr": 82,
+      "equal_cols": 82,
+      "equal_distance2": 82
+    }
+  ]
+}
