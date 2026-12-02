@@ -1,0 +1,131 @@
+{
+  "status": "passed",
+  "release": "Novae78-H1-v2",
+  "splits": {
+    "cpu_geometry": "train",
+    "paired_training_replays": "train",
+    "consecutive_training_window": "train",
+    "holdout_timing": "validation",
+    "tile_width_cpu": "train",
+    "adaptive_gpu_replay": "train"
+  },
+  "fixture_step": 300,
+  "checkpoint_sha256": "aebf170361aee9e4bdb94ef5be61e3f31a375a4636a6d3dc63fe2cc71e64f524",
+  "replay_steps": [
+    101,
+    102,
+    301
+  ],
+  "physical_gpus": [
+    1,
+    6
+  ],
+  "compile_warmup_s": 3.0414590928703547,
+  "cpu_affinity_limit": 2,
+  "prefetch_max_bytes": 1073741824,
+  "comparisons": {
+    "geometry": {
+      "order": [
+        "base1",
+        "grid1",
+        "grid2",
+        "base2"
+      ],
+      "code_sha256": {
+        "blocks.py": "989b307a09fd9e2a151f38a6a19557a23f6f1e514ccac7de9039163434f4f162",
+        "csr.py": "ef699f59453dee975b47d7ab45c0ae5af7955451d783373f1f3cab02ca1e802c",
+        "data.py": "7345d41038784b79f14906a80fe654b128c942a7b80dcbd8dbdef6f23e0db4e6",
+        "epochs.py": "36af26c405ab06b2cda880847136ccfd2cd00bbb8b150c82040cebccde151d24",
+        "flow.py": "979451ed31b0db1026c46aa898481c075d865dd8903d7256dc888899bb5879eb",
+        "four_gpu.py": "845b8c24b2695f69a451fe21c2bc5a58a412e1a2d3955c9b9f53931b9a98dfd8",
+        "step.py": "c59deeaf4ce9c1f82d434199375e7e9d7e2c6a1584130981726dcf2839149e77",
+        "cache78.py": "3175e9a9f736c8f4d0232dcbdf71379dc317ba05b1c14c338b9869d1b0bcc75b",
+        "model.py": "8170c8464aad1958eb55b3193eb97143c085adbe407d34623a97ff48565b2f40",
+        "prepare.py": "34cad25efa0c96363476f330a0f3328f1e5551cd0a88160a85ebc59386d68426",
+        "prepare_blocks.py": "654a6855763da94ad81ccc6aa64231644b894d01dd82354a4f1f51e38067df81",
+        "train.py": "87cf4f1380a8cc870a3ecd32781bf02dda4c06fbeb6aaf70405f1a01e95f13b0"
+      }
+    },
+    "prefetch": {
+      "order": [
+        "serial1",
+        "prefetch1",
+        "prefetch2",
+        "serial2"
+      ],
+      "code_sha256": {
+        "blocks.py": "989b307a09fd9e2a151f38a6a19557a23f6f1e514ccac7de9039163434f4f162",
+        "csr.py": "ef699f59453dee975b47d7ab45c0ae5af7955451d783373f1f3cab02ca1e802c",
+        "data.py": "3d0c1b51845743abfde32d0c542ce95838b97c06bcb53f8247977f6a71548b03",
+        "epochs.py": "0ed4dfd2de461f6b51ac5237bd8bd2d2befe5a91c7cf22cf027d7d762127e704",
+        "flow.py": "979451ed31b0db1026c46aa898481c075d865dd8903d7256dc888899bb5879eb",
+        "four_gpu.py": "384a1b2817608074fb20f5f1a17fe486a5a368baad01b9680017be2cd27f5c4f",
+        "grid_csr.py": "ee9a2d3f204cce91e3344471699cb78423417d4ffffe88b28a9fef26d739904c",
+        "prefetch.py": "9b041cad739706e21ac5761e7fdc064764e1845277f3b5035d44b3551cd3002e",
+        "step.py": "c59deeaf4ce9c1f82d434199375e7e9d7e2c6a1584130981726dcf2839149e77",
+        "cache78.py": "3175e9a9f736c8f4d0232dcbdf71379dc317ba05b1c14c338b9869d1b0bcc75b",
+        "model.py": "8170c8464aad1958eb55b3193eb97143c085adbe407d34623a97ff48565b2f40",
+        "prepare.py": "34cad25efa0c96363476f330a0f3328f1e5551cd0a88160a85ebc59386d68426",
+        "prepare_blocks.py": "654a6855763da94ad81ccc6aa64231644b894d01dd82354a4f1f51e38067df81",
+        "train.py": "5383d17d47fea009c3cfb1e97b1ab43487d432fe5d68e3e872796d2fd187dc1b"
+      }
+    }
+  },
+  "grid_sha256": "ee9a2d3f204cce91e3344471699cb78423417d4ffffe88b28a9fef26d739904c",
+  "consecutive_window": {
+    "steps": [
+      301,
+      302,
+      303,
+      304,
+      305,
+      306,
+      307,
+      308,
+      309,
+      310
+    ],
+    "prefetch": true,
+    "blocks": 17,
+    "cells": 26702,
+    "wall_s": 75.37541797570884,
+    "peaks": [
+      {
+        "physical_gpu": 1,
+        "allocated_bytes": 11094877184,
+        "reserved_bytes": 15300820992
+      },
+      {
+        "physical_gpu": 6,
+        "allocated_bytes": 9049074688,
+        "reserved_bytes": 13740539904
+      }
+    ],
+    "prepared": 11
+  },
+  "receipt_sha256": {
+    "geometry": "b42e390077006e91583cc1c828ec26ffd87f4b80ebae0fdfd107ef559763e85c",
+    "replay": "d4d9a42170ebba265ed619d9fb2b1459ad335fde4f0e5faa22a2eb16aa693ce3",
+    "prefetch": "c90c9a245f2308ba26f37c3dc96478da0fe77ac392f40a377f94eadb5b5840ec",
+    "window": "2e24e30982583c2bbe573b88513f0f242e2fa4ff1294ea9ea25002f506a21745",
+    "schedule": "0db248ed3ad36e6ea117f6f1ba4ec5fcecd991bef241b5ebefabf57a3e543b2c",
+    "validation": "b428c1edcb2b9f01890658a4f9b47a542172735e5d99c306d7c3e10f00b11ad9",
+    "width_cpu_blocks": "f591a18feee9b4dd449c9f46978fa2358bf7cd9f30e447dcc9dbdc69172a9071",
+    "width_cpu_extremes": "b05f6429b0fbae2d986e79e817bdb35f00a6c643590a678461714c1f1cd779b2",
+    "adaptive_gpu": "311749ab7fe85a8b230340c02ddaa90da3f54492e08af8ca8769948b97e4f395"
+  },
+  "validation_sample": {
+    "population_slices": 13,
+    "population_blocks": 1594,
+    "population_core_cells": 2854271,
+    "sampled_wall_s": 48.942816745489836,
+    "sample_min_s": 0.1456894432194531,
+    "sample_max_s": 5.207939484156668,
+    "estimated_validation_s": 2859.7667443742976,
+    "plan_sha256": "f75386f6c59d0d7b07491f6a1a1be5ef5bff324874706b3d970513e3d826deca",
+    "grid_sha256": "ee9a2d3f204cce91e3344471699cb78423417d4ffffe88b28a9fef26d739904c",
+    "sample_design_seed": 20261202,
+    "sampled_core_cells": 46984
+  },
+  "width_candidate_sha256": "7061ed54cbf4ccba939d11aef88a6e16d7dceef939535d88bb985dcf7b97e850"
+}
