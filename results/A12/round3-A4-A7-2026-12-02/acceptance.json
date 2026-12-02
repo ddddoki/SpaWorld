@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-02",
+  "novae_revision": "db5ef366c281bec6de80e5d7f77347e879cb7dbf",
+  "registry_keys": 3111,
+  "registered_samples": 457,
+  "reviewed": 70,
+  "decision_totals": [
+    {
+      "platform": "all",
+      "decision": "all",
+      "slices": 70,
+      "cells": 24098251
+    },
+    {
+      "platform": "all",
+      "decision": "eligible_next_split",
+      "slices": 8,
+      "cells": 1851969
+    },
+    {
+      "platform": "all",
+      "decision": "hold_review",
+      "slices": 62,
+      "cells": 22246282
+    },
+    {
+      "platform": "all",
+      "decision": "exclude_confirmed",
+      "slices": 0,
+      "cells": 0
+    }
+  ],
+  "original_v1_rows": 8,
+  "original_v1_cells": 4811265,
+  "eligible_for_next_split_only": true,
+  "seed": null,
+  "input_sha256": {
+    "A3/manifest.tsv": "808ef93cdeae5c2121d4949db0c4c0256398d41527e1ac0f7811aa72af800e58",
+    "A3/provenance.tsv": "27a0875a397bb4a93d882ea8a3a77c215ea5a23bf46f19bab3cfde2e5164deb3",
+    "A3/provenance_evidence.json": "8ac3f19d185508c8dfdd1968ae00df6c24becaca9cf10f96cd7e846bb6c2eadf",
+    "A12/round2/novae78_leakage_audit.tsv": "476f367c9435f7d90b8218653a60b5867c34232b207a05b5cab2846aa0af6019",
+    "A12/round2/stage2_registry.tsv": "8684c8c9a4af15fd07fa2cf24888a7a6ee5c8b73974198b0a0b7a4852eaf1e50",
+    "A12/round2/stage2_samples.tsv": "94a56870562207e3ce632e4987d1386c4c4efff04a34bbb906e8561865a7a2a7",
+    "A12/round2/verification.json": "b4d1e07523a55e82631fa6588270258a3517eecbb2a6ef224f12a04772bca849",
+    "A12/h1-v1/split.tsv": "f127bedc86e77694c4dd322af81465bdb274f615e20c210cd9ef6d96631a9c48",
+    "A12/h1-v1/review.tsv": "ebcb35862df3673f8c1c72cc4d8e7c1801f5183fa99897eb91dc567c754bd362",
+    "A12/h1-v1/release.json": "3c8be886fa604df1ee73fd855be38089b4d5b65ebfce2506930b5d7eb6bec032",
+    "A12/round3/evidence/zhuang_s3.xml": "b9d8f5cd26c73dfef4083fcc03c16104993a36aebfdb5f30e81da0e96a1129f3",
+    "A12/round3/evidence/bil-638850.json": "892449d3678589450ddb567d6018558f0eb7031e032899b5c49ae51a3a700b30",
+    "A12/round3/evidence/costain.html": "8ac75b9a333a8157720350f62546c0bd684e9f1f410a192ff0935e8d2cf27078",
+    "A12/round3/evidence/uterine_raw.sh": "e739e9834e9c00e62d3500bea28dc4c3d74406e6a33fe9268afc385e1a842204",
+    "A12/round3/evidence/crc.soft": "20c7e73d5cc71f5ca2656047117488a38c6feb04bd161e361ce20959712d0299",
+    "A12/round3/evidence/crc_gsm.soft": "9ceee90fd446874074670a09f910eab4d76e69b4e8c0696f60018f8d2cd4167a",
+    "A12/round3/evidence/GSM8594565.soft": "9793dc40686744ea98ed718c9bd6cadb49b1e2bcac794cd41571eb4b25f0ee4c",
+    "A12/round3/evidence/GSM8594566.soft": "901d3ebceb9ec261ee21da4052cba5d95491834aae24075e76ca7aad8d832353",
+    "A12/round3/evidence/crc_id.json": "4db2099807eb8a924685d770c7f01363b576dd7f8f66145fdeae7ca852d741a7",
+    "A12/round3/evidence/melanoma_s3.xml": "8c5f9146a587afebdd038f2c8e3393a7d23d43fb54d10da1a0801b2511dc018c",
+    "A12/round3/evidence/source_fetch.json": "fd340041d8c564e144bb6f62397e3912bce4ffc00571e2972e7da41443be6209",
+    "A12/round1/evidence/GC16_BT.experiment.json": "0bd3bd4c1bd782c35933ba1c3fef05b383c1baf01813e593d3b1de7774afc9ea",
+    "A12/round1/evidence/GC16_OT.experiment.json": "96feeb88d0cb11ad88c4cc74e74164f007aa19d22704dc577676ccb1ae6fad0c",
+    "A12/round1/evidence/GC19_BT.experiment.json": "8d4473eb5b7ea008245eab8b414f22b6f502c15e28fbf37ade8730498c69b2cd",
+    "A12/round1/evidence/GC19_OT.experiment.json": "c0927b8afbf6d55d1e1a80b8dd35d1c23edaafe94ae09f96bdf819f8837953da"
+  },
+  "output_sha256": {
+    "review.tsv": "89baf48b5a9cad1c84bb4b61c5d670aee4eb123d1f2b8469ef917643ef642cd5",
+    "counts.tsv": "da6e408e8d088952d443c05a00e7be2a73024fb94b68b7e949e61f467d2e9537"
+  }
+}
