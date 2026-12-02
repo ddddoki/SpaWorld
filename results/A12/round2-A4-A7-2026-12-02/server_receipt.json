@@ -1,0 +1,17 @@
+{
+  "release": "SpaWorld-A12-round2-A4-A7-v1",
+  "date": "2026-12-02",
+  "frozen_files_verified": 44,
+  "live_metadata_hashes_checked": 12,
+  "live_catalog_sha256": "c91fd4700a78a5146be033a05487648fde605ea86af3da907b9e414eb5b91eaf",
+  "live_benchmark_study_groups": 7,
+  "live_benchmark_catalog_rows_checked": 337,
+  "benchmark_shards_checked_for_path_and_size": 337,
+  "a3_shards_checked_for_path_and_size": 78,
+  "independent_verification_rerun_on_server": true,
+  "deterministic_rebuild": true,
+  "coverage_sha256": "ee4dbc3dc9028c35ed1c3e8efac7893af14a804c6cea78aba9723c8a63e9cb98",
+  "acceptance_sha256": "34e1d049fff265948ddf2afe04a6116d63fa220e3ee3c73231af7d2e37e35759",
+  "verifier_sha256": "2c91379a1c7cc14548d1e4832d10e79261612f7b26c2f464a1b8b2929f0d1a35",
+  "final_training_release": false
+}

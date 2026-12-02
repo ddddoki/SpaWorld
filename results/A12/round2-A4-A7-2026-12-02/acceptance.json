@@ -1,0 +1,98 @@
+{
+  "changed_cells": 889621,
+  "changed_slices": 10,
+  "confirmed_overlap_with_retain": 0,
+  "counts": [
+    {
+      "cells": 28909516,
+      "decision": "input",
+      "group": "all",
+      "slices": 78
+    },
+    {
+      "cells": 0,
+      "decision": "exclude_confirmed",
+      "group": "all",
+      "slices": 0
+    },
+    {
+      "cells": 21405028,
+      "decision": "hold_review",
+      "group": "all",
+      "slices": 61
+    },
+    {
+      "cells": 7504488,
+      "decision": "retain_provisional",
+      "group": "all",
+      "slices": 17
+    },
+    {
+      "cells": 7972451,
+      "decision": "input",
+      "group": "train",
+      "slices": 25
+    },
+    {
+      "cells": 0,
+      "decision": "exclude_confirmed",
+      "group": "train",
+      "slices": 0
+    },
+    {
+      "cells": 826448,
+      "decision": "hold_review",
+      "group": "train",
+      "slices": 9
+    },
+    {
+      "cells": 7146003,
+      "decision": "retain_provisional",
+      "group": "train",
+      "slices": 16
+    },
+    {
+      "cells": 421658,
+      "decision": "input",
+      "group": "validation",
+      "slices": 2
+    },
+    {
+      "cells": 0,
+      "decision": "exclude_confirmed",
+      "group": "validation",
+      "slices": 0
+    },
+    {
+      "cells": 63173,
+      "decision": "hold_review",
+      "group": "validation",
+      "slices": 1
+    },
+    {
+      "cells": 358485,
+      "decision": "retain_provisional",
+      "group": "validation",
+      "slices": 1
+    }
+  ],
+  "coverage_sha256": "ee4dbc3dc9028c35ed1c3e8efac7893af14a804c6cea78aba9723c8a63e9cb98",
+  "date": "2026-12-02",
+  "declared_groups_intact": true,
+  "deterministic_rebuild": true,
+  "final_training_release": false,
+  "h1_split_and_counts_reconciled": true,
+  "hold_overlap_with_retain": 0,
+  "linked_review_shards": 4,
+  "novae_revision": "db5ef366c281bec6de80e5d7f77347e879cb7dbf",
+  "partition_exhaustive_and_disjoint": true,
+  "positive_source_negative_species_namespace_and_related_source_controls": true,
+  "registry_sha256": "8684c8c9a4af15fd07fa2cf24888a7a6ee5c8b73974198b0a0b7a4852eaf1e50",
+  "round": 2,
+  "scope": [
+    "A4",
+    "A5",
+    "A6",
+    "A7"
+  ]
+}
