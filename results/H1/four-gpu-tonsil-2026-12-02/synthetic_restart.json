@@ -1,0 +1,20 @@
+{
+  "epochs_sha256": "19b980c6a7ceab52008b7498ecb0cf17d1191feea9f31a5d1ddba2cc976d8bec",
+  "status": "passed",
+  "scope": "Temporary synthetic training and checkpoint restore; no Novae updates",
+  "model_seed": 501,
+  "first_epoch": {
+    "epoch": 1,
+    "training_cells": 28,
+    "validation_cells": 14,
+    "validation_mean_loss": 2.309675097465515,
+    "steps": 2
+  },
+  "resumed_epoch": {
+    "epoch": 2,
+    "training_cells": 28,
+    "validation_cells": 14,
+    "validation_mean_loss": 2.2116209268569946,
+    "steps": 4
+  }
+}
