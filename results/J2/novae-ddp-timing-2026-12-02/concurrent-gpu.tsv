@@ -1,0 +1,5 @@
+gpu	task	device_samples	device_mean_busy_pct	process_sm_valid_samples	process_sm_samples	process_sm_mean_valid_pct	process_mem_valid_samples	process_mem_max_mib
+1	H1	23	94.17391304347827	5	20	23.6	23	18276
+1	Novae-0	23	94.17391304347827	19	20	28.36842105263158	23	2990
+6	H1	23	93.04347826086956	3	20	31.333333333333332	23	15156
+6	Novae-1	23	93.04347826086956	18	20	28.72222222222222	23	2600

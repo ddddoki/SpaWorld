@@ -1,0 +1,162 @@
+{
+  "scope": "Novae two-GPU DDP training timing",
+  "status": "passed",
+  "checks": {
+    "matches_training_input": true,
+    "both_ranks_completed": true,
+    "ddp_backend_and_sampler": true,
+    "three_full_epochs": true,
+    "rank_and_global_steps_agree": true,
+    "actual_adam_updates": true,
+    "rank_weights_match_each_epoch": true,
+    "synchronized_weights_changed": true,
+    "center_counts_agree": true,
+    "rank_centers_disjoint": true,
+    "finite_losses": true,
+    "positive_memory": true,
+    "consistent_wall_times": true
+  },
+  "configuration": {
+    "versions": {
+      "novae": "1.0.0",
+      "lightning": "2.4.0",
+      "torch": "2.5.1",
+      "torch-geometric": "2.6.1",
+      "anndata": "0.11.1",
+      "scanpy": "1.10.4"
+    },
+    "novae_commit": "820208fe5d34a9bed768d5db725e0dbf3c16363f",
+    "source_sha256": "4fe68f8f33eda0483ac369052ae0cea610ad3435b5224662364cf2c59df18d60",
+    "source_size_bytes": 49406200,
+    "split": "train",
+    "input_shape": [
+      24406,
+      313
+    ],
+    "split_sha256": "428429c986f4fa9f8cb8817c51b03fb031e55425964befc8ea40b36cfa5678ad",
+    "species": "human",
+    "tissue": "brain",
+    "platform": "Xenium",
+    "trainable_features": 312,
+    "used_genes": 156,
+    "spatial_edges": 144984,
+    "preprocessing": "source log1p and spatial_distances",
+    "total_parameters": 514011,
+    "batch_per_rank": 256,
+    "global_batch": 512,
+    "loader_workers_per_rank": 2,
+    "learning_rate": 0.001,
+    "precision": "32-true",
+    "started_from_scratch": true,
+    "sampler": "DistributedSampler",
+    "distributed_backend": "nccl",
+    "optimizer": "Adam",
+    "train_start_weight_sha256": "21fb8c0d1487a164a87d0ede59b015fc3a07c02e91c10e14c44f672725568f0a",
+    "final_weight_sha256": "4a60d467566ef0f3d3b375ef6b9a5ab96745a680cdbaece88d5dcd0e5658c7aa",
+    "dataset": "Novae78-H1-v2 / A3 Novae78",
+    "sample_id": "Xenium_V1_FFPE_Human_Brain_Healthy_With_Addon_outs",
+    "train_pool_slides": 65,
+    "seed": 20261202,
+    "start_utc": "2026-12-02T14:29:33.036+00:00",
+    "end_utc": "2026-12-02T14:31:03.933+00:00",
+    "world_size": 2,
+    "optimizer_global_steps": 141,
+    "fit_wall_s": 73.46115057077259,
+    "process_to_fit_end_s": 90.96899850806221,
+    "concurrent_gpu_window": {
+      "start": "2026-12-02T22:29:57+08:00",
+      "end": "2026-12-02T22:30:43+08:00",
+      "h1_start_step": 250,
+      "h1_end_step": 250
+    },
+    "rank_receipts": [
+      {
+        "rank": 0,
+        "physical_gpu": 1,
+        "optimizer_steps": [
+          94,
+          141
+        ],
+        "optimizer_state_entries": 78,
+        "epochs": [
+          {
+            "epoch": 1,
+            "weight_sha256": "dea4168d0cb0b6452bdbc346914138837ead4b5f52479017ff783e3ad7b67de4",
+            "center_order_sha256": "23708e9ba5cac3fca34d1fd9b34eaf9fedd5fae4556eaa60ae710ff2726dc3cf",
+            "optimizer_steps": [
+              47
+            ]
+          },
+          {
+            "epoch": 2,
+            "weight_sha256": "f6cf5440e179e0a285ad4e154bd5a05fbf6019c153d84a8be5a93c12e19c9c92",
+            "center_order_sha256": "0d0472c9dbe7457e0411857304e330274ba634e0cdf763125e8f58b969e9fb76",
+            "optimizer_steps": [
+              47,
+              94
+            ]
+          },
+          {
+            "epoch": 3,
+            "weight_sha256": "4a60d467566ef0f3d3b375ef6b9a5ab96745a680cdbaece88d5dcd0e5658c7aa",
+            "center_order_sha256": "527059899487bef534355843ac1576bae5014a4893db75d003a9565b94ff4c97",
+            "optimizer_steps": [
+              94,
+              141
+            ]
+          }
+        ]
+      },
+      {
+        "rank": 1,
+        "physical_gpu": 6,
+        "optimizer_steps": [
+          94,
+          141
+        ],
+        "optimizer_state_entries": 78,
+        "epochs": [
+          {
+            "epoch": 1,
+            "weight_sha256": "dea4168d0cb0b6452bdbc346914138837ead4b5f52479017ff783e3ad7b67de4",
+            "center_order_sha256": "6e38537e330fada28f9b9e5028bbec19ec5f3ca10bf2e4210431407dc513217b",
+            "optimizer_steps": [
+              47
+            ]
+          },
+          {
+            "epoch": 2,
+            "weight_sha256": "f6cf5440e179e0a285ad4e154bd5a05fbf6019c153d84a8be5a93c12e19c9c92",
+            "center_order_sha256": "8dda5315442abf0ee3b2d38a8a764fad1ce0f2ee7427f262c93462e48f24fa18",
+            "optimizer_steps": [
+              47,
+              94
+            ]
+          },
+          {
+            "epoch": 3,
+            "weight_sha256": "4a60d467566ef0f3d3b375ef6b9a5ab96745a680cdbaece88d5dcd0e5658c7aa",
+            "center_order_sha256": "21e12a615a0d45427937276d310dc5bcf01c94702f73d8db1f4f732861cfbdf9",
+            "optimizer_steps": [
+              94,
+              141
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "source_sha256": {
+    "timing_receipt": "4c94418e4e4487db7ff3dbef596ba74b9c7ff7692d9b2401b50ea07140498ab1",
+    "concurrent_gpu_sampling": "f9d2dac04a92acbba68795dc28f103b5ea3bba5944fd78ec14a2abb2808791f6"
+  },
+  "output_sha256": {
+    "epochs.tsv": "7e2bbf3e30e68c6b7583cd9e5f09c094a0a40b9777909f4a89add791f23e78c0",
+    "rank-epochs.tsv": "3f6db92861abc7d1dbf26f89fb2b681fc6ff820a72fde5c521cb7c26ebfe09ec",
+    "rank-wall-time.tsv": "fc35f1b1406f63e79ce49b47147b7bf32201f0dca6e9493e1bf7cbd5bba493df",
+    "rank-memory.tsv": "f97085e0fdab09e54612a53e1881a91a3542a897475858992a1eba3e83d28b85",
+    "epoch-time.png": "1c142839337cef38527a6828e451666b8178634b008809ae9adb92c25713e4c6",
+    "README.md": "5cf6c6737c15c71e3b93feaf48c706a8cb8e104262a20cdeb1a84d98b1aa7de0",
+    "concurrent-gpu.tsv": "12ff279601095f45612876025d8c95d66eb4fdf0ed2b033b874b21bbfc647621"
+  }
+}
