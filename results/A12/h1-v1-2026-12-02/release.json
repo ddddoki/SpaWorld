@@ -1,0 +1,38 @@
+{
+  "release": "H1-A12-v1",
+  "novae_revision": "db5ef366c281bec6de80e5d7f77347e879cb7dbf",
+  "groups": {
+    "train": {
+      "slices": 7,
+      "cells": 4452780,
+      "platforms": {
+        "MERSCOPE": 6,
+        "Xenium": 1
+      }
+    },
+    "validation": {
+      "slices": 1,
+      "cells": 358485,
+      "platforms": {
+        "MERSCOPE": 1
+      }
+    }
+  },
+  "round2_hold": 61,
+  "new_hold": 9,
+  "seed": null,
+  "split_policy": "deterministic holdout of Vizgen ovarian donor 1, declared before the gradient check",
+  "scope": "Registered A4-A7 evidence only. Reassess if benchmark membership or donor links change.",
+  "limitations": "Vendor patient IDs are study-local. Unknown batches cannot be tested. Validation is one human MERSCOPE donor.",
+  "sha256": {
+    "A12/h1-v1/evidence/c93938c4b2d3.txt": "eab919586c2ee6ab22d8baa8e6b50a79c205434ae2b411a0daf710aff8c5bea9",
+    "A12/h1-v1/evidence/3f77c33eaf8e.txt": "71c0dddadf8405eaad6e4c2c38b8d9d84a27587c050fd2c7f2e6b8f0f0f3ef02",
+    "A12/round2/stage2_registry.tsv": "8684c8c9a4af15fd07fa2cf24888a7a6ee5c8b73974198b0a0b7a4852eaf1e50",
+    "A12/round2/stage2_samples.tsv": "94a56870562207e3ce632e4987d1386c4c4efff04a34bbb906e8561865a7a2a7",
+    "A12/round2/verification.json": "b4d1e07523a55e82631fa6588270258a3517eecbb2a6ef224f12a04772bca849",
+    "A3/provenance_evidence.json": "8ac3f19d185508c8dfdd1968ae00df6c24becaca9cf10f96cd7e846bb6c2eadf",
+    "A12/h1-v1/split.tsv": "f127bedc86e77694c4dd322af81465bdb274f615e20c210cd9ef6d96631a9c48",
+    "A12/h1-v1/review.tsv": "ebcb35862df3673f8c1c72cc4d8e7c1801f5183fa99897eb91dc567c754bd362",
+    "A12/h1-v1/freeze.py": "44e371ffd2462265e7d3ced14cf5d04e5a6aeca95c66d6844497acaa225b1ac8"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "status": "passed",
+  "scope": "one training block; zero optimizer updates",
+  "seed": 20261202,
+  "slide": "HumanOvarianCancerPatient2Slice2_region_0",
+  "shard_sha256": "739c16c8275c49e83107ba636484fb5f44dd5ff197aecae33a79e832e7b6f31c",
+  "block": 11,
+  "core_cells": 2150,
+  "context_including_core": 17225,
+  "core_radius_um": 395.9298147682481,
+  "core_ids_sha256": "148070fcc38d753a9de283dacfb9ed4b1a6dea8af6607a54a3cff1d150da0af3",
+  "contact_edges": 93320,
+  "macro_edges": 11628110,
+  "lr": [
+    {
+      "panel_genes": 330,
+      "pairs": 52,
+      "positive_edges": 51954
+    },
+    {
+      "panel_genes": 398,
+      "pairs": 87,
+      "positive_edges": 58191
+    }
+  ],
+  "head_mse": {
+    "v_z": 5.775325917056762e-05,
+    "v_p": 0.011683635413646698,
+    "g": 0.00013023641076870263
+  },
+  "steady_gradient_l2": {
+    "v_z": 0.010740444995462894,
+    "v_p": 34.377891540527344,
+    "g": 0.1819739043712616,
+    "layer_1_paracrine_projection": 11.428237915039062,
+    "layer_2_paracrine_projection": 9.45431900024414,
+    "layer_3_paracrine_projection": 10.626306533813477,
+    "layer_4_paracrine_projection": 12.754778861999512,
+    "layer_1_adaln": 0.02999953366816044,
+    "layer_2_adaln": 0.029640095308423042,
+    "layer_3_adaln": 0.030764609575271606,
+    "layer_4_adaln": 0.026288192719221115
+  },
+  "objective": 1.5909054279327393,
+  "terms": {
+    "zinb": 0.7974346280097961,
+    "contrast": 5.455137252807617,
+    "variance": 0.9176785945892334,
+    "covariance": 3.892789391102269e-05,
+    "branch_hsic": 8.459492164547555e-06,
+    "pseudo_batch_hsic": 3.6607394577004015e-05,
+    "kernel_l1": 0.12146838009357452
+  },
+  "teacher_no_grad": true,
+  "optimizer_steps": 0,
+  "peak_gpu_gib": 7.8799729347229,
+  "seconds": 3.0139774549752474,
+  "gpu": "NVIDIA L20",
+  "torch_version": "2.5.1+cu124",
+  "provenance": {
+    "split": "f127bedc86e77694c4dd322af81465bdb274f615e20c210cd9ef6d96631a9c48",
+    "semantic": "5cbece6d20864eb73fbea3da152a052273060928f8a73c8ae997b573aaa0c10d",
+    "lr": "52ee6a4633eb72e407f95c923a9e000d960e6c468beec337017e0753437b2b93",
+    "code": {
+      "data.py": "f0603ae31c5155a8318f26fc1b6f57032ea9b36b70bdbcdec68d42c11640ca8b",
+      "epochs.py": "a5f871c686babe26f3480cafc31b04a59edf7bd0cfbaa024a37b2a1606bba06f",
+      "flow.py": "687135f389a20614836486827331a6486999eb0d0eab0c5ae8d4fc13873e2f7c",
+      "step.py": "2d975b54ba22c9d17d82ab98cb84d804a4d7d7816377f68c5eb244a0523cde2a",
+      "model.py": "302c420a44186ed01139578383faeec8bc905e86c7ccfd58759c52724e100ca0",
+      "train.py": "2ff4e765f2a8b267f37bcbda7951347cc4f74cb3aea5d1c909b09435e3cd340f"
+    }
+  }
+}

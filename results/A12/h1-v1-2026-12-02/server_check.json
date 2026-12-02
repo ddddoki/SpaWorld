@@ -1,0 +1,48 @@
+{
+  "all_shards": [
+    {
+      "sample_id": "HumanOvarianCancerPatient1_region_0",
+      "sha256": "d93eeeab446a70eddd5fd2d3ecb2d5228a20fb2c6d60d380094a7838f5b035c9",
+      "size": 1072014438
+    },
+    {
+      "sample_id": "HumanOvarianCancerPatient2Slice1_region_0",
+      "sha256": "a6a01405090d2ace90877eb671b506ac02ec918b18728995b38a9ec381e3262a",
+      "size": 694237007
+    },
+    {
+      "sample_id": "HumanOvarianCancerPatient2Slice2_region_0",
+      "sha256": "739c16c8275c49e83107ba636484fb5f44dd5ff197aecae33a79e832e7b6f31c",
+      "size": 194189014
+    },
+    {
+      "sample_id": "HumanOvarianCancerPatient2Slice3_region_0",
+      "sha256": "284f25fa4a9bcab0293c91f8527d5400396e2d202de04ea6fe5ca5826c8024c6",
+      "size": 628185001
+    },
+    {
+      "sample_id": "HumanProstateCancerPatient1_region_0",
+      "sha256": "f45f8070a8be5fb56b73ceaefdf8564fd7dd5f831bffad17136946bd8dcac062",
+      "size": 1738067261
+    },
+    {
+      "sample_id": "HumanProstateCancerPatient2_region_0",
+      "sha256": "8755bd273e5f05ed8041298a0c97b9cffb2c91ede2890d0baa9f878e3959345b",
+      "size": 2114118224
+    },
+    {
+      "sample_id": "HumanUterineCancerPatient1_region_0",
+      "sha256": "52c6c80e99dbc4b9b5b559ef337b72cd4ec521e70758f11daaad7186c59abc36",
+      "size": 2393283782
+    },
+    {
+      "sample_id": "Xenium_V1_mouse_pup_outs",
+      "sha256": "6d73b3ced39f43e57c9243611e548b84dce6167d2eb971d7bbe5d67e94fe7ddb",
+      "size": 2088543357
+    }
+  ],
+  "split_sha256": "f127bedc86e77694c4dd322af81465bdb274f615e20c210cd9ef6d96631a9c48",
+  "semantic_sha256": "5cbece6d20864eb73fbea3da152a052273060928f8a73c8ae997b573aaa0c10d",
+  "lr_sha256": "52ee6a4633eb72e407f95c923a9e000d960e6c468beec337017e0753437b2b93",
+  "vocab_sha256": "30adca9bcaa75ec8ebfdf8f25bb544d8aa152ea8db1510b2ca3c944c2f6a54fb"
+}
