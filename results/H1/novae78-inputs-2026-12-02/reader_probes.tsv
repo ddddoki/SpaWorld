@@ -1,0 +1,7 @@
+split	platform	sample_id	block	core_cells	context_cells	macro_edges	view1_tokens	view2_tokens
+train	CosMx	cosmx_cancer_liver	4	2385	17390	10181584	2071204	2115066
+train	MERSCOPE	HumanOvarianCancerPatient2Slice2_region_0	0	2478	18332	12266426	1030094	1169968
+train	Xenium	Xenium_V1_Human_Ductal_Adenocarcinoma_FFPE_outs	1	2048	14267	11692730	243791	91391
+validation	CosMx	cosmx_pancreas	14	2048	20720	23889490	5890668	1917103
+validation	MERSCOPE	HumanOvarianCancerPatient1_region_0	219	2937	10003	6101658	576664	644029
+validation	Xenium	Xenium_V1_Human_Brain_GBM_FFPE_outs	192	2163	25706	25048318	1037120	930579

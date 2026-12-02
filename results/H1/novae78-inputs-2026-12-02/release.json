@@ -1,0 +1,26 @@
+{
+  "release": "Novae78-H1-v2",
+  "revision": "db5ef366c281bec6de80e5d7f77347e879cb7dbf",
+  "cells": 28909516,
+  "split_sha256": "428429c986f4fa9f8cb8817c51b03fb031e55425964befc8ea40b36cfa5678ad",
+  "manifest_sha256": "808ef93cdeae5c2121d4949db0c4c0256398d41527e1ac0f7811aa72af800e58",
+  "vocab_sha256": "30adca9bcaa75ec8ebfdf8f25bb544d8aa152ea8db1510b2ca3c944c2f6a54fb",
+  "semantic_sha256": "5cbece6d20864eb73fbea3da152a052273060928f8a73c8ae997b573aaa0c10d",
+  "lr_sha256": "52ee6a4633eb72e407f95c923a9e000d960e6c468beec337017e0753437b2b93",
+  "anchors": [
+    "HumanLungCancerPatient1_region_0",
+    "HumanOvarianCancerPatient1_region_0",
+    "Xenium_V1_FFPE_wildtype_5_7_months_outs",
+    "Xenium_V1_Human_Brain_GBM_FFPE_outs",
+    "Xenium_V1_Human_Colon_Cancer_P1_CRC_Add_on_FFPE_outs",
+    "cosmx_pancreas"
+  ],
+  "split_seed": null,
+  "scope": "All 78 by request; prior A12 decisions retained.",
+  "source_hashes": {
+    "A3/manifest.tsv": "808ef93cdeae5c2121d4949db0c4c0256398d41527e1ac0f7811aa72af800e58",
+    "A3/provenance.tsv": "27a0875a397bb4a93d882ea8a3a77c215ea5a23bf46f19bab3cfde2e5164deb3",
+    "A12/h1-v1/split.tsv": "f127bedc86e77694c4dd322af81465bdb274f615e20c210cd9ef6d96631a9c48",
+    "SpaWorld/results/A12/round3-A4-A7-2026-12-02/review.tsv": "89baf48b5a9cad1c84bb4b61c5d670aee4eb123d1f2b8469ef917643ef642cd5"
+  }
+}

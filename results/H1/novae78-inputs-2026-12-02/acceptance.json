@@ -1,0 +1,49 @@
+{
+  "status": "passed",
+  "release": "Novae78-H1-v2",
+  "slices": 78,
+  "cells": 28909516,
+  "groups": {
+    "train": {
+      "slices": 65,
+      "cells": 26055245
+    },
+    "validation": {
+      "slices": 13,
+      "cells": 2854271
+    }
+  },
+  "reader_probes": 6,
+  "seed": 20261202,
+  "device": "cpu",
+  "training_blocks": 13590,
+  "epoch_plan_steps": 8658,
+  "optimizer_steps": 0,
+  "cache_origins": {
+    "built": 51,
+    "reused": 27
+  },
+  "b1_core_assignment": "Every A3 row occurs exactly once per slide",
+  "algorithm_sha256": "989b307a09fd9e2a151f38a6a19557a23f6f1e514ccac7de9039163434f4f162",
+  "split_sha256": "428429c986f4fa9f8cb8817c51b03fb031e55425964befc8ea40b36cfa5678ad",
+  "semantic_sha256": "5cbece6d20864eb73fbea3da152a052273060928f8a73c8ae997b573aaa0c10d",
+  "lr_sha256": "52ee6a4633eb72e407f95c923a9e000d960e6c468beec337017e0753437b2b93",
+  "code_sha256": {
+    "blocks.py": "989b307a09fd9e2a151f38a6a19557a23f6f1e514ccac7de9039163434f4f162",
+    "data.py": "70c91144a2e048b73fd0c3007e0484718e38f6f1818a67ffee24a8652acfcf06",
+    "epochs.py": "a02d84ee4ff31d41f9c54743fc86a7fa89c32c6b85a3abfc62b1163d4068e730",
+    "flow.py": "687135f389a20614836486827331a6486999eb0d0eab0c5ae8d4fc13873e2f7c",
+    "step.py": "2d975b54ba22c9d17d82ab98cb84d804a4d7d7816377f68c5eb244a0523cde2a",
+    "cache78.py": "3175e9a9f736c8f4d0232dcbdf71379dc317ba05b1c14c338b9869d1b0bcc75b",
+    "model.py": "302c420a44186ed01139578383faeec8bc905e86c7ccfd58759c52724e100ca0",
+    "prepare.py": "34cad25efa0c96363476f330a0f3328f1e5551cd0a88160a85ebc59386d68426",
+    "prepare_blocks.py": "654a6855763da94ad81ccc6aa64231644b894d01dd82354a4f1f51e38067df81",
+    "train.py": "8f0cf7cd4e5c43ae12ca276f6bcc93c78b507b86b80407e660408973b5cfe9c2",
+    "validate_inputs.py": "922c858fa64f70093ad343fd29ab41f37d373d0fb023b2ea048d420e758b3064"
+  },
+  "outputs_sha256": {
+    "coverage.tsv": "b00ff76f763de948d9f69cc6be6f94cb99385ea322ef5fd5b0ce0fac6fd0e272",
+    "cache.tsv": "97a46e5341c6b47e3f3480ba2cf29ad11833a65e171d85dd92c6500623b50237",
+    "reader_probes.tsv": "c7aae915cdeb21ba5a1f7c5c2f4aadd8edcdd205c955c6b91a0b69c35ad9616f"
+  }
+}
