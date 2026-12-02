@@ -1,0 +1,732 @@
+{
+  "status": "passed",
+  "date": "2026-12-02",
+  "data_release": "Novae78-H1-v2",
+  "checkpoint_sha256": "2ef5bd848eebe99211543f0430fc79cea722c134d1dd3ed3e8619461d0dc4862",
+  "source_summary_sha256": "5b23dc23481b4243e341f458c5d766d09d2e7796840c536360ccaacf497ed71d",
+  "next_contiguous_steps": 2,
+  "trials": [
+    {
+      "label": "trial-01-1-6-largest",
+      "layout": [
+        1,
+        6
+      ],
+      "phase": "largest",
+      "status": "passed",
+      "source_sha256": "459c98e8fcaa36b28a7c5436b0b036b4b7b0f4c576f231c927b573113e5065e5",
+      "checkpoint_step": 100,
+      "epoch": 0,
+      "epoch_cursor": 100,
+      "warmup_job": null,
+      "wall_s": 111.24078789632767,
+      "steps": [
+        {
+          "step_in_epoch": 7882,
+          "cells": 3380,
+          "loss": 1.304305260250983,
+          "grad_norm": 4.9588303565979,
+          "wall_s": 111.24078789632767,
+          "blocks": [
+            {
+              "slide": "Xenium_V1_hTonsil_reactive_follicular_hyperplasia_section_FFPE_outs",
+              "platform": "Xenium",
+              "block": 24,
+              "seed": 20875920,
+              "core": 3380,
+              "context": 167376,
+              "macro_edges": 537904694,
+              "tokens": [
+                3277865,
+                2946895
+              ]
+            }
+          ],
+          "phase_s": {
+            "batch_cpu_and_h2d_s": 97.3130929581821,
+            "forward_s": 5.721667699981481,
+            "backward_s": 7.786652860231698,
+            "mixed_platform_s": 4.095397889614105e-05,
+            "optimizer_ema_s": 0.4033286012709141
+          }
+        }
+      ],
+      "peaks": [
+        {
+          "physical_gpu": 1,
+          "peak_allocated_bytes": 12629912064,
+          "peak_reserved_bytes": 13878951936
+        },
+        {
+          "physical_gpu": 6,
+          "peak_allocated_bytes": 10296159744,
+          "peak_reserved_bytes": 11651776512
+        }
+      ]
+    },
+    {
+      "label": "trial-02-1-3-5-6-timed",
+      "layout": [
+        1,
+        3,
+        5,
+        6
+      ],
+      "phase": "timed",
+      "status": "passed",
+      "source_sha256": "b9312477b9e706e3d086a932aa4c486491249f77d69798eb91ffb09c3da93ed9",
+      "checkpoint_step": 100,
+      "epoch": 0,
+      "epoch_cursor": 100,
+      "warmup_job": 101,
+      "wall_s": 48.401346664410084,
+      "steps": [
+        {
+          "step_in_epoch": 101,
+          "cells": 2287,
+          "loss": 0.8825102315232837,
+          "grad_norm": 54.7593994140625,
+          "wall_s": 26.888260554056615,
+          "blocks": [
+            {
+              "slide": "Xenium_V1_hTonsil_follicular_lymphoid_hyperplasia_section_FFPE_outs",
+              "platform": "Xenium",
+              "block": 127,
+              "seed": 20269002,
+              "core": 2287,
+              "context": 57768,
+              "macro_edges": 125410800,
+              "tokens": [
+                948116,
+                857199
+              ]
+            }
+          ]
+        },
+        {
+          "step_in_epoch": 102,
+          "cells": 6893,
+          "loss": 3.7406543414434545,
+          "grad_norm": 28.057584762573242,
+          "wall_s": 21.51308611035347,
+          "blocks": [
+            {
+              "slide": "Xenium_V1_FFPE_Human_Breast_IDC_Big_1_outs",
+              "platform": "Xenium",
+              "block": 417,
+              "seed": 20269080,
+              "core": 2398,
+              "context": 41083,
+              "macro_edges": 28160556,
+              "tokens": [
+                885845,
+                575407
+              ]
+            },
+            {
+              "slide": "HumanLiverCancerPatient1_region_0",
+              "platform": "MERSCOPE",
+              "block": 202,
+              "seed": 20269081,
+              "core": 2746,
+              "context": 41404,
+              "macro_edges": 28544136,
+              "tokens": [
+                558265,
+                916551
+              ]
+            },
+            {
+              "slide": "cosmx_cancer_liver",
+              "platform": "CosMx",
+              "block": 206,
+              "seed": 20269082,
+              "core": 1749,
+              "context": 29841,
+              "macro_edges": 16827616,
+              "tokens": [
+                3178713,
+                4146877
+              ]
+            }
+          ]
+        }
+      ],
+      "peaks": [
+        {
+          "physical_gpu": 1,
+          "peak_allocated_bytes": 3842661888,
+          "peak_reserved_bytes": 4309647360
+        },
+        {
+          "physical_gpu": 3,
+          "peak_allocated_bytes": 2883133952,
+          "peak_reserved_bytes": 3353346048
+        },
+        {
+          "physical_gpu": 5,
+          "peak_allocated_bytes": 2883133952,
+          "peak_reserved_bytes": 3353346048
+        },
+        {
+          "physical_gpu": 6,
+          "peak_allocated_bytes": 2941875200,
+          "peak_reserved_bytes": 3420454912
+        }
+      ]
+    },
+    {
+      "label": "trial-03-1-6-timed",
+      "layout": [
+        1,
+        6
+      ],
+      "phase": "timed",
+      "status": "passed",
+      "source_sha256": "1e50d9e5052abc32e2ed9591fdb84eba7e1e0021c435fd9d66cc78f0617f9e1b",
+      "checkpoint_step": 100,
+      "epoch": 0,
+      "epoch_cursor": 100,
+      "warmup_job": 101,
+      "wall_s": 47.143330642487854,
+      "steps": [
+        {
+          "step_in_epoch": 101,
+          "cells": 2287,
+          "loss": 0.8825101409294402,
+          "grad_norm": 54.7593994140625,
+          "wall_s": 26.27341449772939,
+          "blocks": [
+            {
+              "slide": "Xenium_V1_hTonsil_follicular_lymphoid_hyperplasia_section_FFPE_outs",
+              "platform": "Xenium",
+              "block": 127,
+              "seed": 20269002,
+              "core": 2287,
+              "context": 57768,
+              "macro_edges": 125410800,
+              "tokens": [
+                948116,
+                857199
+              ]
+            }
+          ]
+        },
+        {
+          "step_in_epoch": 102,
+          "cells": 6893,
+          "loss": 3.7406542721611493,
+          "grad_norm": 28.057584762573242,
+          "wall_s": 20.869916144758463,
+          "blocks": [
+            {
+              "slide": "Xenium_V1_FFPE_Human_Breast_IDC_Big_1_outs",
+              "platform": "Xenium",
+              "block": 417,
+              "seed": 20269080,
+              "core": 2398,
+              "context": 41083,
+              "macro_edges": 28160556,
+              "tokens": [
+                885845,
+                575407
+              ]
+            },
+            {
+              "slide": "HumanLiverCancerPatient1_region_0",
+              "platform": "MERSCOPE",
+              "block": 202,
+              "seed": 20269081,
+              "core": 2746,
+              "context": 41404,
+              "macro_edges": 28544136,
+              "tokens": [
+                558265,
+                916551
+              ]
+            },
+            {
+              "slide": "cosmx_cancer_liver",
+              "platform": "CosMx",
+              "block": 206,
+              "seed": 20269082,
+              "core": 1749,
+              "context": 29841,
+              "macro_edges": 16827616,
+              "tokens": [
+                3178713,
+                4146877
+              ]
+            }
+          ]
+        }
+      ],
+      "peaks": [
+        {
+          "physical_gpu": 1,
+          "peak_allocated_bytes": 3877592576,
+          "peak_reserved_bytes": 4362076160
+        },
+        {
+          "physical_gpu": 6,
+          "peak_allocated_bytes": 3066900480,
+          "peak_reserved_bytes": 3552575488
+        }
+      ]
+    },
+    {
+      "label": "trial-04-1-6-timed",
+      "layout": [
+        1,
+        6
+      ],
+      "phase": "timed",
+      "status": "passed",
+      "source_sha256": "42d86fad35bfbc1ee1d0f3fdcbf5dc4f1fe053540372331895b04a80cef49009",
+      "checkpoint_step": 100,
+      "epoch": 0,
+      "epoch_cursor": 100,
+      "warmup_job": 101,
+      "wall_s": 48.50491090491414,
+      "steps": [
+        {
+          "step_in_epoch": 101,
+          "cells": 2287,
+          "loss": 0.8825101409294402,
+          "grad_norm": 54.759395599365234,
+          "wall_s": 26.957612589932978,
+          "blocks": [
+            {
+              "slide": "Xenium_V1_hTonsil_follicular_lymphoid_hyperplasia_section_FFPE_outs",
+              "platform": "Xenium",
+              "block": 127,
+              "seed": 20269002,
+              "core": 2287,
+              "context": 57768,
+              "macro_edges": 125410800,
+              "tokens": [
+                948116,
+                857199
+              ]
+            }
+          ]
+        },
+        {
+          "step_in_epoch": 102,
+          "cells": 6893,
+          "loss": 3.740654269180917,
+          "grad_norm": 28.057586669921875,
+          "wall_s": 21.547298314981163,
+          "blocks": [
+            {
+              "slide": "Xenium_V1_FFPE_Human_Breast_IDC_Big_1_outs",
+              "platform": "Xenium",
+              "block": 417,
+              "seed": 20269080,
+              "core": 2398,
+              "context": 41083,
+              "macro_edges": 28160556,
+              "tokens": [
+                885845,
+                575407
+              ]
+            },
+            {
+              "slide": "HumanLiverCancerPatient1_region_0",
+              "platform": "MERSCOPE",
+              "block": 202,
+              "seed": 20269081,
+              "core": 2746,
+              "context": 41404,
+              "macro_edges": 28544136,
+              "tokens": [
+                558265,
+                916551
+              ]
+            },
+            {
+              "slide": "cosmx_cancer_liver",
+              "platform": "CosMx",
+              "block": 206,
+              "seed": 20269082,
+              "core": 1749,
+              "context": 29841,
+              "macro_edges": 16827616,
+              "tokens": [
+                3178713,
+                4146877
+              ]
+            }
+          ]
+        }
+      ],
+      "peaks": [
+        {
+          "physical_gpu": 1,
+          "peak_allocated_bytes": 3877760000,
+          "peak_reserved_bytes": 4362076160
+        },
+        {
+          "physical_gpu": 6,
+          "peak_allocated_bytes": 3066900480,
+          "peak_reserved_bytes": 3552575488
+        }
+      ]
+    },
+    {
+      "label": "trial-05-1-3-5-6-timed",
+      "layout": [
+        1,
+        3,
+        5,
+        6
+      ],
+      "phase": "timed",
+      "status": "passed",
+      "source_sha256": "2e92deef8e7b341af6caa01d217c49108bbccba0d0dcc7f240a9e9c124c5a6b3",
+      "checkpoint_step": 100,
+      "epoch": 0,
+      "epoch_cursor": 100,
+      "warmup_job": 101,
+      "wall_s": 47.55506475782022,
+      "steps": [
+        {
+          "step_in_epoch": 101,
+          "cells": 2287,
+          "loss": 0.8825102315232837,
+          "grad_norm": 54.759395599365234,
+          "wall_s": 24.848095148801804,
+          "blocks": [
+            {
+              "slide": "Xenium_V1_hTonsil_follicular_lymphoid_hyperplasia_section_FFPE_outs",
+              "platform": "Xenium",
+              "block": 127,
+              "seed": 20269002,
+              "core": 2287,
+              "context": 57768,
+              "macro_edges": 125410800,
+              "tokens": [
+                948116,
+                857199
+              ]
+            }
+          ]
+        },
+        {
+          "step_in_epoch": 102,
+          "cells": 6893,
+          "loss": 3.7406543641717507,
+          "grad_norm": 28.057586669921875,
+          "wall_s": 22.706969609018415,
+          "blocks": [
+            {
+              "slide": "Xenium_V1_FFPE_Human_Breast_IDC_Big_1_outs",
+              "platform": "Xenium",
+              "block": 417,
+              "seed": 20269080,
+              "core": 2398,
+              "context": 41083,
+              "macro_edges": 28160556,
+              "tokens": [
+                885845,
+                575407
+              ]
+            },
+            {
+              "slide": "HumanLiverCancerPatient1_region_0",
+              "platform": "MERSCOPE",
+              "block": 202,
+              "seed": 20269081,
+              "core": 2746,
+              "context": 41404,
+              "macro_edges": 28544136,
+              "tokens": [
+                558265,
+                916551
+              ]
+            },
+            {
+              "slide": "cosmx_cancer_liver",
+              "platform": "CosMx",
+              "block": 206,
+              "seed": 20269082,
+              "core": 1749,
+              "context": 29841,
+              "macro_edges": 16827616,
+              "tokens": [
+                3178713,
+                4146877
+              ]
+            }
+          ]
+        }
+      ],
+      "peaks": [
+        {
+          "physical_gpu": 1,
+          "peak_allocated_bytes": 3842661888,
+          "peak_reserved_bytes": 4309647360
+        },
+        {
+          "physical_gpu": 3,
+          "peak_allocated_bytes": 2883133952,
+          "peak_reserved_bytes": 3353346048
+        },
+        {
+          "physical_gpu": 5,
+          "peak_allocated_bytes": 2883133952,
+          "peak_reserved_bytes": 3353346048
+        },
+        {
+          "physical_gpu": 6,
+          "peak_allocated_bytes": 2941875200,
+          "peak_reserved_bytes": 3420454912
+        }
+      ]
+    },
+    {
+      "label": "trial-06-1-3-5-6-profile",
+      "layout": [
+        1,
+        3,
+        5,
+        6
+      ],
+      "phase": "profile",
+      "status": "passed",
+      "source_sha256": "2834fb68d96c72dc8c0d370732914a0942882287df702b2c37305951c41b36d4",
+      "checkpoint_step": 100,
+      "epoch": 0,
+      "epoch_cursor": 100,
+      "warmup_job": 101,
+      "wall_s": 47.40472021093592,
+      "steps": [
+        {
+          "step_in_epoch": 101,
+          "cells": 2287,
+          "loss": 0.8825101409294402,
+          "grad_norm": 54.7593994140625,
+          "wall_s": 26.795767278876156,
+          "blocks": [
+            {
+              "slide": "Xenium_V1_hTonsil_follicular_lymphoid_hyperplasia_section_FFPE_outs",
+              "platform": "Xenium",
+              "block": 127,
+              "seed": 20269002,
+              "core": 2287,
+              "context": 57768,
+              "macro_edges": 125410800,
+              "tokens": [
+                948116,
+                857199
+              ]
+            }
+          ],
+          "phase_s": {
+            "batch_cpu_and_h2d_s": 23.875851513817906,
+            "forward_s": 1.1435564495623112,
+            "backward_s": 1.7529095788486302,
+            "mixed_platform_s": 8.128676563501358e-05,
+            "optimizer_ema_s": 0.01791624305769801
+          }
+        },
+        {
+          "step_in_epoch": 102,
+          "cells": 6893,
+          "loss": 3.7406542721611493,
+          "grad_norm": 28.057584762573242,
+          "wall_s": 20.608952932059765,
+          "blocks": [
+            {
+              "slide": "Xenium_V1_FFPE_Human_Breast_IDC_Big_1_outs",
+              "platform": "Xenium",
+              "block": 417,
+              "seed": 20269080,
+              "core": 2398,
+              "context": 41083,
+              "macro_edges": 28160556,
+              "tokens": [
+                885845,
+                575407
+              ]
+            },
+            {
+              "slide": "HumanLiverCancerPatient1_region_0",
+              "platform": "MERSCOPE",
+              "block": 202,
+              "seed": 20269081,
+              "core": 2746,
+              "context": 41404,
+              "macro_edges": 28544136,
+              "tokens": [
+                558265,
+                916551
+              ]
+            },
+            {
+              "slide": "cosmx_cancer_liver",
+              "platform": "CosMx",
+              "block": 206,
+              "seed": 20269082,
+              "core": 1749,
+              "context": 29841,
+              "macro_edges": 16827616,
+              "tokens": [
+                3178713,
+                4146877
+              ]
+            }
+          ],
+          "phase_s": {
+            "batch_cpu_and_h2d_s": 17.812528567854315,
+            "forward_s": 1.2529937690123916,
+            "backward_s": 1.4228640110231936,
+            "mixed_platform_s": 0.0768058579415083,
+            "optimizer_ema_s": 0.028020320925861597
+          }
+        }
+      ],
+      "peaks": [
+        {
+          "physical_gpu": 1,
+          "peak_allocated_bytes": 3842661888,
+          "peak_reserved_bytes": 4309647360
+        },
+        {
+          "physical_gpu": 3,
+          "peak_allocated_bytes": 2883133952,
+          "peak_reserved_bytes": 3353346048
+        },
+        {
+          "physical_gpu": 5,
+          "peak_allocated_bytes": 2883133952,
+          "peak_reserved_bytes": 3353346048
+        },
+        {
+          "physical_gpu": 6,
+          "peak_allocated_bytes": 2941875200,
+          "peak_reserved_bytes": 3420454912
+        }
+      ]
+    },
+    {
+      "label": "trial-07-1-6-profile",
+      "layout": [
+        1,
+        6
+      ],
+      "phase": "profile",
+      "status": "passed",
+      "source_sha256": "cb8b6632e5118c668f3e91991651404b42ace2fd59c354c3577a8c353bee3d6c",
+      "checkpoint_step": 100,
+      "epoch": 0,
+      "epoch_cursor": 100,
+      "warmup_job": 101,
+      "wall_s": 45.2527642683126,
+      "steps": [
+        {
+          "step_in_epoch": 101,
+          "cells": 2287,
+          "loss": 0.8825101409294402,
+          "grad_norm": 54.7593994140625,
+          "wall_s": 24.395721927285194,
+          "blocks": [
+            {
+              "slide": "Xenium_V1_hTonsil_follicular_lymphoid_hyperplasia_section_FFPE_outs",
+              "platform": "Xenium",
+              "block": 127,
+              "seed": 20269002,
+              "core": 2287,
+              "context": 57768,
+              "macro_edges": 125410800,
+              "tokens": [
+                948116,
+                857199
+              ]
+            }
+          ],
+          "phase_s": {
+            "batch_cpu_and_h2d_s": 21.171188042033464,
+            "forward_s": 1.2273477166891098,
+            "backward_s": 1.9792615389451385,
+            "mixed_platform_s": 0.0002133101224899292,
+            "optimizer_ema_s": 0.012852821964770555
+          }
+        },
+        {
+          "step_in_epoch": 102,
+          "cells": 6893,
+          "loss": 3.7406542721611493,
+          "grad_norm": 28.057584762573242,
+          "wall_s": 20.85704234102741,
+          "blocks": [
+            {
+              "slide": "Xenium_V1_FFPE_Human_Breast_IDC_Big_1_outs",
+              "platform": "Xenium",
+              "block": 417,
+              "seed": 20269080,
+              "core": 2398,
+              "context": 41083,
+              "macro_edges": 28160556,
+              "tokens": [
+                885845,
+                575407
+              ]
+            },
+            {
+              "slide": "HumanLiverCancerPatient1_region_0",
+              "platform": "MERSCOPE",
+              "block": 202,
+              "seed": 20269081,
+              "core": 2746,
+              "context": 41404,
+              "macro_edges": 28544136,
+              "tokens": [
+                558265,
+                916551
+              ]
+            },
+            {
+              "slide": "cosmx_cancer_liver",
+              "platform": "CosMx",
+              "block": 206,
+              "seed": 20269082,
+              "core": 1749,
+              "context": 29841,
+              "macro_edges": 16827616,
+              "tokens": [
+                3178713,
+                4146877
+              ]
+            }
+          ],
+          "phase_s": {
+            "batch_cpu_and_h2d_s": 17.471180433407426,
+            "forward_s": 1.3342544566839933,
+            "backward_s": 1.9530443125404418,
+            "mixed_platform_s": 0.07370875729247928,
+            "optimizer_ema_s": 0.013602524064481258
+          }
+        }
+      ],
+      "peaks": [
+        {
+          "physical_gpu": 1,
+          "peak_allocated_bytes": 3877760000,
+          "peak_reserved_bytes": 4362076160
+        },
+        {
+          "physical_gpu": 6,
+          "peak_allocated_bytes": 3066900480,
+          "peak_reserved_bytes": 3552575488
+        }
+      ]
+    }
+  ],
+  "output_sha256": {
+    "trials.tsv": "1fa81270a4bcbfd4fe9872ea07ef9dae27e9f838915da533d039e01b87bbec69",
+    "updates.tsv": "58101856b1d6229681eca9cbae77ae16d72cf4a9b324c5996e77a851319f1cf5",
+    "memory.tsv": "3ccd5273cb2ba95cf47f57b9c8af3fa635105eb1fca2d009624a2cf18ae9acb9",
+    "wall-time.png": "f660793df594da0fee98a4c577a680f2083c1746980c1c114a77a92c7bc03718"
+  }
+}

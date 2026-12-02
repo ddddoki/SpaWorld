@@ -1,0 +1,8 @@
+trial	gpu_ids	phase	status	failure	steps	wall_s
+trial-01-1-6-largest	1,6	largest	passed		1	111.24078789632767
+trial-02-1-3-5-6-timed	1,3,5,6	timed	passed		2	48.401346664410084
+trial-03-1-6-timed	1,6	timed	passed		2	47.143330642487854
+trial-04-1-6-timed	1,6	timed	passed		2	48.50491090491414
+trial-05-1-3-5-6-timed	1,3,5,6	timed	passed		2	47.55506475782022
+trial-06-1-3-5-6-profile	1,3,5,6	profile	passed		2	47.40472021093592
+trial-07-1-6-profile	1,6	profile	passed		2	45.2527642683126
