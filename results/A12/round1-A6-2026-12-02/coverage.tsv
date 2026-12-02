@@ -1,0 +1,5 @@
+decision	slices	cells
+input	78	28909516
+exclude_confirmed	0	0
+hold_review	51	20515407
+retain_provisional	27	8394109

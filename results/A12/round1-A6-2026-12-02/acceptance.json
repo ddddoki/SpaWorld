@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-02",
+  "round": 1,
+  "benchmark_scope": "A6",
+  "other_benchmarks_pending": [
+    "A4",
+    "A5",
+    "A7"
+  ],
+  "final_training_release": false,
+  "novae_revision": "db5ef366c281bec6de80e5d7f77347e879cb7dbf",
+  "counts": [
+    {
+      "decision": "input",
+      "slices": 78,
+      "cells": 28909516
+    },
+    {
+      "decision": "exclude_confirmed",
+      "slices": 0,
+      "cells": 0
+    },
+    {
+      "decision": "hold_review",
+      "slices": 51,
+      "cells": 20515407
+    },
+    {
+      "decision": "retain_provisional",
+      "slices": 27,
+      "cells": 8394109
+    }
+  ],
+  "paired_cohorts": 7,
+  "patients": 30,
+  "samples": 66,
+  "pairs": 36,
+  "matrix_verified_pairs": 7,
+  "coverage_known_A3": {
+    "donor_id": 21,
+    "geo_accession": 3,
+    "experimental_batch_id": 39
+  },
+  "strong_intersection_in_provisional": 0,
+  "review_intersection_in_provisional": 0,
+  "partition_recounted_from_A3_manifest": true,
+  "direct_site_and_adjacent_review": {
+    "direct_adjacent_only": 13,
+    "direct_site": 34,
+    "linked_by_run": 4
+  },
+  "unscoped_donor_also_with_site_clue": 1,
+  "unscoped_donor_only": 0,
+  "propagated_review_links_verified": 4,
+  "identical_files_on_clean_rerun": 9,
+  "synthetic_controls": {
+    "known_GSM_direct_exclusion": "pass",
+    "shared_run_exclusion": "pass",
+    "paper_only_review": "pass",
+    "superseries_only_review": "pass",
+    "related_study_only_review": "pass"
+  },
+  "coverage_sha256": "1dca516f6128091512bdf70bbdf5e982e9b513e68c4a1a5f132f352236bba37c"
+}
