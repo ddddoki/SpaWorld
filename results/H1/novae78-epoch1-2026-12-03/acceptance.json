@@ -1,0 +1,53 @@
+{
+  "epoch": 1,
+  "steps": 8658,
+  "training_slides": 65,
+  "training_cells": 26055245,
+  "validation_slides": 13,
+  "validation_cells": 2854271,
+  "validation_loss": 1.1000108635057237,
+  "validation_zinb": 0.586508143935177,
+  "checkpoint_written": "2026-12-03T16:42:03+08:00",
+  "checkpoint_sha256": "bc55b6fafee9a12bfe7181b84ab161cb7246868a3e7891a017fd4b18282f7ba5",
+  "split_sha256": "428429c986f4fa9f8cb8817c51b03fb031e55425964befc8ea40b36cfa5678ad",
+  "epoch_report_sha256": "51fa9d0abfda878dd46b6b99b6488b43fdce3c8c1df8805e449ecae3bafa6deb",
+  "model_and_ema_loaded_strict": true,
+  "all_model_and_ema_tensors_finite": true,
+  "sample_windows": [
+    {
+      "first": 4900,
+      "last": 5800,
+      "n": 10,
+      "sampled_step_loss_mean": 1.7077261913412785
+    },
+    {
+      "first": 7700,
+      "last": 8600,
+      "n": 10,
+      "sampled_step_loss_mean": 0.992383282406886
+    }
+  ],
+  "platforms": [
+    {
+      "platform": "CosMx",
+      "slices": 1,
+      "cells": 48944,
+      "mean_loss": 1.2942600305191867,
+      "mean_zinb": 0.626455090762198
+    },
+    {
+      "platform": "MERSCOPE",
+      "slices": 2,
+      "cells": 712247,
+      "mean_loss": 1.1687248230816403,
+      "mean_zinb": 0.7053757979343346
+    },
+    {
+      "platform": "Xenium",
+      "slices": 10,
+      "cells": 2093080,
+      "mean_loss": 1.0720861579061411,
+      "mean_zinb": 0.545124970180022
+    }
+  ]
+}
