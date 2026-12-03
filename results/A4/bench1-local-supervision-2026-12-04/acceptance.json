@@ -1,0 +1,223 @@
+{
+  "prepared": {
+    "version": 1,
+    "fish": {
+      "rows": 154418,
+      "genes": 154,
+      "single_label_tumor": 3827,
+      "explicit_control_tumor": 3415,
+      "candidate_tcells": 37521,
+      "endpoint_rows": 7241,
+      "train_labels": 27,
+      "test_labels": 7,
+      "verified_section_rows": 0,
+      "verified_micron_rows": 0,
+      "verified_clone_rows": 0,
+      "original_sha256": "02aae1834a71f9e0bc98d317951be63c4f193e14893196779bf98e805cc35103",
+      "matrix_sha256": "c265141ebf2e2f7a6b69d42e2fd84abbc65f7e2fa107b81fc7b077df29c61c1d"
+    },
+    "visium": {
+      "spots": 7627,
+      "genes": 32289,
+      "mice": 3,
+      "sections": 4,
+      "annotated": 6363,
+      "endpoint_spots": 945,
+      "named_candidate_sections": 3,
+      "registered_sections": 0,
+      "section_summary": [
+        {
+          "sample": "GSM5808054",
+          "geo_title": "KP day28 mouse 4.1",
+          "mouse": "mouse4",
+          "spots": 1906,
+          "annotated": 1903,
+          "eligible": 1903,
+          "prior_endpoint_spots": 245,
+          "array_pitch_um": 100,
+          "max_pixel_to_array_residual_um": 1.4035017160250445,
+          "name_only_candidate_frames": "KP4_lobe1/Lymphoid|KP4_lobe1/Myeloid",
+          "registered_image_frame": "",
+          "matrix_sha256": "8a6bcce60664b94caabc4ec115d332c72fb900aa7420daf4b9c5fd62c2d6fa40"
+        },
+        {
+          "sample": "GSM5808055",
+          "geo_title": "KP day 28 mouse 4.3",
+          "mouse": "mouse4",
+          "spots": 1931,
+          "annotated": 1872,
+          "eligible": 1872,
+          "prior_endpoint_spots": 297,
+          "array_pitch_um": 100,
+          "max_pixel_to_array_residual_um": 1.4071485585210484,
+          "name_only_candidate_frames": "KP4_lobe3/Lymphoid|KP4_lobe3/Myeloid",
+          "registered_image_frame": "",
+          "matrix_sha256": "e1da498fa30f1c42899d34fcbcd186d0f589e28eaa78471899ef10559241da0b"
+        },
+        {
+          "sample": "GSM5808056",
+          "geo_title": "KP day 28 mouse 5.1",
+          "mouse": "mouse5",
+          "spots": 1244,
+          "annotated": 1233,
+          "eligible": 1233,
+          "prior_endpoint_spots": 212,
+          "array_pitch_um": 100,
+          "max_pixel_to_array_residual_um": 1.4038711900834902,
+          "name_only_candidate_frames": "KP5_lobe1/Lymphoid|KP5_lobe1/Myeloid",
+          "registered_image_frame": "",
+          "matrix_sha256": "da7cfdf04a90384a6e6b28a2daffb2fca67454365a420f603ea4159e034042d5"
+        },
+        {
+          "sample": "GSM5808057",
+          "geo_title": "KP day 28 mouse 7.2",
+          "mouse": "mouse7",
+          "spots": 2546,
+          "annotated": 1355,
+          "eligible": 1355,
+          "prior_endpoint_spots": 191,
+          "array_pitch_um": 100,
+          "max_pixel_to_array_residual_um": 1.4134367904792122,
+          "name_only_candidate_frames": "",
+          "registered_image_frame": "",
+          "matrix_sha256": "0ba704598d9f030d15b529c275370b52c8e4ffd6361c941c502b6bccf5ceb919"
+        }
+      ]
+    },
+    "imaging": {
+      "frames": 82,
+      "types": {
+        "Polygon": 4038,
+        "MultiPolygon": 27,
+        "LineString": 2
+      },
+      "panels": [
+        {
+          "frame": "KP4_lobe1/Lymphoid",
+          "centers": 262747,
+          "inside_one": 124290,
+          "inside_multiple": 11389,
+          "outside": 127068,
+          "ambiguous_nearest_feature": 0,
+          "finite_distances": 262747,
+          "direct_distance_checks": 32,
+          "max_check_difference_px": 0.0,
+          "author_code_columns": true
+        },
+        {
+          "frame": "KP4_lobe1/Myeloid",
+          "centers": 298569,
+          "inside_one": 129275,
+          "inside_multiple": 11551,
+          "outside": 157743,
+          "ambiguous_nearest_feature": 0,
+          "finite_distances": 298569,
+          "direct_distance_checks": 32,
+          "max_check_difference_px": 0.0,
+          "author_code_columns": true
+        },
+        {
+          "frame": "KP4_lobe3/Lymphoid",
+          "centers": 29141,
+          "inside_one": 16611,
+          "inside_multiple": 1156,
+          "outside": 11374,
+          "ambiguous_nearest_feature": 0,
+          "finite_distances": 29141,
+          "direct_distance_checks": 32,
+          "max_check_difference_px": 0.0,
+          "author_code_columns": true
+        },
+        {
+          "frame": "KP4_lobe3/Myeloid",
+          "centers": 32464,
+          "inside_one": 17476,
+          "inside_multiple": 1251,
+          "outside": 13737,
+          "ambiguous_nearest_feature": 0,
+          "finite_distances": 32464,
+          "direct_distance_checks": 32,
+          "max_check_difference_px": 0.0,
+          "author_code_columns": true
+        },
+        {
+          "frame": "KP5_lobe1/Lymphoid",
+          "centers": 264973,
+          "inside_one": 40695,
+          "inside_multiple": 3420,
+          "outside": 220858,
+          "ambiguous_nearest_feature": 0,
+          "finite_distances": 264973,
+          "direct_distance_checks": 32,
+          "max_check_difference_px": 0.0,
+          "author_code_columns": true
+        },
+        {
+          "frame": "KP5_lobe1/Myeloid",
+          "centers": 309299,
+          "inside_one": 43629,
+          "inside_multiple": 3530,
+          "outside": 262140,
+          "ambiguous_nearest_feature": 0,
+          "finite_distances": 309299,
+          "direct_distance_checks": 32,
+          "max_check_difference_px": 0.0,
+          "author_code_columns": false
+        }
+      ]
+    },
+    "strict_local_supervision_ready": false,
+    "verified_cross_assay_registrations": 0,
+    "missing": {
+      "fish": [
+        "cell-to-section and field identifiers",
+        "tumor-specific pixel calibration and segmentation outlines or masks linked to cell IDs"
+      ],
+      "pmap": [
+        "matched adjacent-section Hyperion images or clone contours plus a verified transform to each Visium section",
+        "cell-resolved RNA endpoints for single-cell bystander expression"
+      ]
+    },
+    "sources": {
+      "bil_status.html": "347900915f7c89bf19c310abc0aa2e3be1a9dac4ca546229c957b7e89ad7c0b3",
+      "ebi.json": "8b20d590e2f22221e5d4eba9125321ad366fad3cc95c10ebef7d6a158517b8ed",
+      "fish_article.json": "98a45ff6853fa8726ae13791a5b80bc81265defdb48709327371fbaf6342ba4b",
+      "pmap_article.json": "2822b0024ffea8b7f4f0027e670f8b670b4bbe594cf4f545ce824faef81005fa",
+      "series.soft.gz": "8ad73b7df86e253d41b6182cb3bf0f65a512870ecf02fd74cdc7ddd7dfe927cd"
+    },
+    "code_sha256": "ba69cf05df5bedaf864c087b106e20909f066e0b985872e7d2697b5a3181e696",
+    "output_sha256": {
+      "fish_cells.tsv.gz": "31f6958c8c5022a0979037f46d541763e70e2e3fe06f2654043ae4d962e88161",
+      "imaging_boundaries.geojsonl.gz": "2967aa03f9357112a4ed6919b709a4e04b245ead8a9bcb008acbb0fa1658d8a4",
+      "imaging_frames.tsv": "07f5d8133e3bdcb18b9c155cf43869cacbbd6ccba2a118859cf72440eb0c48d4",
+      "imaging_geometry/KP4_lobe1_Lymphoid_segData.tsv.gz": "26f8a61224798ae563931c398d5ba9e7a248940708ceddb1eed2b648dec348e1",
+      "imaging_geometry/KP4_lobe1_Myeloid_segData.tsv.gz": "8e67acc9777e9962ee3ba9fcf3d88203de84400cf80b9f0cd94bda5c0f6f7063",
+      "imaging_geometry/KP4_lobe3_Lymphoid_segData.tsv.gz": "46d7984cd71e5bcf4d6ef1fec41ac9bde0c83d13e559330a3f0b51771ee1bea9",
+      "imaging_geometry/KP4_lobe3_Myeloid_segData.tsv.gz": "be840850b528e02a4bd9017133f93b4039cb5ef4c7a7150c93908d65e799692d",
+      "imaging_geometry/KP5_lobe1_Lymphoid_segData.tsv.gz": "2e5cecb0f55b5f6775d46f8abf76e00cae8160c5e31709e0d161515260b077b6",
+      "imaging_geometry/KP5_lobe1_Myeloid_segData.tsv.gz": "dd951af64e944d57fa96bf351749da7441ff1f2acb9045929b0af3f0c03df77b",
+      "imaging_geometry_qc.tsv": "188b1f174b343d38128b75417f8465a5eae3de4b7e66ae9e8ff28f8ec409843d",
+      "visium_sections.tsv": "4579d1d737d3815fbee08b0cab0fe922fb60ae34db7529b8baa42e5b27edbc38",
+      "visium_spots.tsv.gz": "904fdbb492fa4b58c477f7fd094e5fef0480888ef3cc5b9a4bd5ffe7ff11a812"
+    }
+  },
+  "fold_audit": {
+    "folds": 4,
+    "ring_cells": 16,
+    "observable_ring_cells": 0,
+    "parent_acceptance_sha256": "48577c4263e9e349e39a7aee05da020be941a6835bae94d1c49792134f091121",
+    "code_sha256": "84e192691f62b8dbea8a5abed006ff4b8ed64becdf08a0a0bb7aac468aae0966",
+    "output_sha256": {
+      "heldout_coverage.tsv": "404853ee9bcdfa6bb0ff0402ede7a8c43f81ec649e0d328ecfd0ec3414285c3a",
+      "ring_observability.tsv": "a79a9e2327485eca9dd18b305f491df3e7a66c0220ae772f60f671d77a0a0d3f"
+    }
+  },
+  "imaging_totals": {
+    "centers": 1197193,
+    "inside_one": 371976,
+    "inside_multiple": 32297,
+    "outside": 792920,
+    "finite_distances": 1197193,
+    "direct_distance_checks": 192
+  }
+}

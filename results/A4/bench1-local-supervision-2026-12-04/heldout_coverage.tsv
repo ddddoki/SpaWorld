@@ -1,0 +1,5 @@
+dataset	fold	holdout_unit	held_groups	rna_unit	held_reference_rows	held_target_rows	rows_with_verified_clone_distance	missing
+Perturb-FISH	unseen_perturbation	perturbation	7	cell	1707	771	0	tumor section, scale, clone boundary and an independently specified local action mask
+Perturb-Map	held_mouse_1	mouse	1	spot	343	199	0	cross-assay section registration; cell-resolved RNA required for individual bystanders
+Perturb-Map	held_mouse_2	mouse	1	spot	148	64	0	cross-assay section registration; cell-resolved RNA required for individual bystanders
+Perturb-Map	held_mouse_3	mouse	1	spot	104	87	0	cross-assay section registration; cell-resolved RNA required for individual bystanders

@@ -29,6 +29,7 @@
 | [J2 · 黑色素瘤三折全中心训练](results/J2/novae-icb-fullcoverage-2026-12-03/README.md) | 三折各 12 轮，全中心覆盖、患者等权。336 个基因的患者平均 RMSE 为 0.1690。 |
 | [H3 · 四套基准首轮表达预测](results/H3/four-benchmark-pilot-2026-12-03/README.md) | 四项主实验、三项补充实验，12 次微调及 34 条留出预测均已复算。MOSTA 单时点优于两项简单基线，黑色素瘤长随访出现外推失稳。 |
 | [A4 · Bench 1 原位扰动数据准备](results/A4/bench1-spatial-inputs-2026-12-03/README.md) | 8 个计数矩阵。Perturb-FISH 含 154,418 个细胞，Perturb-Map 核对 6,363 个注释点位，外部验证集含 229,775 个细胞。 |
+| [A4 · Bench 1 局部扰动数据覆盖](results/A4/bench1-local-supervision-2026-12-04/README.md) | 逐行核对 154,418 个 Perturb-FISH 细胞和 7,627 个 Visium 点位。六个成像面板的 1,197,193 个细胞中心已计算同图边界距离。四折的微米距离环均待补足局部监督。 |
 | [H3 · Bench 1 原位扰动正式评测](results/H3/bench1-formal-2026-12-03/README.md) | Perturb-FISH 留出 7 种扰动，H3 RMSE 为 0.06548。Perturb-Map 逐鼠三折为 0.09859。两项平均误差均高于训练组平均变化基线。 |
 | [H3 · Bench 1 四模块与五项损失](results/H3/bench1-fourmodules-2026-12-03/README.md) | 7 种扰动和逐鼠三折的 RMSE 分别为 0.07602、0.12820，均高于上轮。四折权重回放通过。 |
 | [H3 · Bench 1 细胞表达组成旁路](results/H3/bench1-composition-2026-12-03/README.md) | 同机配对重训后，旁路使 Perturb-Map 的 RMSE 从 0.09652 降到 0.09146，Perturb-FISH 从 0.06222 升到 0.06453。8 份权重回放通过。 |

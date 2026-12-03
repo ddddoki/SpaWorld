@@ -1,0 +1,7 @@
+frame	centers	inside_one	inside_multiple	outside	ambiguous_nearest_feature	finite_distances	direct_distance_checks	max_check_difference_px	author_code_columns
+KP4_lobe1/Lymphoid	262747	124290	11389	127068	0	262747	32	0.0	True
+KP4_lobe1/Myeloid	298569	129275	11551	157743	0	298569	32	0.0	True
+KP4_lobe3/Lymphoid	29141	16611	1156	11374	0	29141	32	0.0	True
+KP4_lobe3/Myeloid	32464	17476	1251	13737	0	32464	32	0.0	True
+KP5_lobe1/Lymphoid	264973	40695	3420	220858	0	264973	32	0.0	True
+KP5_lobe1/Myeloid	309299	43629	3530	262140	0	309299	32	0.0	False

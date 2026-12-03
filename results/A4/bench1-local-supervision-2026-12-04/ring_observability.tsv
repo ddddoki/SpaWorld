@@ -1,0 +1,17 @@
+dataset	fold	ring_lower_um	ring_upper_um	bystanders_observed	clones_observed	animals_observed	status	reason
+Perturb-FISH	unseen_perturbation	0	20				not_estimable	tumor section, scale, clone boundary and an independently specified local action mask
+Perturb-FISH	unseen_perturbation	20	50				not_estimable	tumor section, scale, clone boundary and an independently specified local action mask
+Perturb-FISH	unseen_perturbation	50	100				not_estimable	tumor section, scale, clone boundary and an independently specified local action mask
+Perturb-FISH	unseen_perturbation	100	200				not_estimable	tumor section, scale, clone boundary and an independently specified local action mask
+Perturb-Map	held_mouse_1	0	20				not_estimable	cross-assay section registration; cell-resolved RNA required for individual bystanders
+Perturb-Map	held_mouse_1	20	50				not_estimable	cross-assay section registration; cell-resolved RNA required for individual bystanders
+Perturb-Map	held_mouse_1	50	100				not_estimable	cross-assay section registration; cell-resolved RNA required for individual bystanders
+Perturb-Map	held_mouse_1	100	200				not_estimable	cross-assay section registration; cell-resolved RNA required for individual bystanders
+Perturb-Map	held_mouse_2	0	20				not_estimable	cross-assay section registration; cell-resolved RNA required for individual bystanders
+Perturb-Map	held_mouse_2	20	50				not_estimable	cross-assay section registration; cell-resolved RNA required for individual bystanders
+Perturb-Map	held_mouse_2	50	100				not_estimable	cross-assay section registration; cell-resolved RNA required for individual bystanders
+Perturb-Map	held_mouse_2	100	200				not_estimable	cross-assay section registration; cell-resolved RNA required for individual bystanders
+Perturb-Map	held_mouse_3	0	20				not_estimable	cross-assay section registration; cell-resolved RNA required for individual bystanders
+Perturb-Map	held_mouse_3	20	50				not_estimable	cross-assay section registration; cell-resolved RNA required for individual bystanders
+Perturb-Map	held_mouse_3	50	100				not_estimable	cross-assay section registration; cell-resolved RNA required for individual bystanders
+Perturb-Map	held_mouse_3	100	200				not_estimable	cross-assay section registration; cell-resolved RNA required for individual bystanders
