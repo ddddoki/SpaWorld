@@ -1,0 +1,20 @@
+{
+  "checkpoint": "bc55b6fafee9a12bfe7181b84ab161cb7246868a3e7891a017fd4b18282f7ba5",
+  "step": 8658,
+  "metric_source_sha256": "ae3d79d57e878c2e810a1d1f78654e59c7bfe4d19a20d4c32758c493ed20cd11",
+  "encoder_gpu": 1,
+  "encoder_peak_gib": 0.25486135482788086,
+  "scoring_seconds": 326.46487078629434,
+  "completed_unix": 1796290249.5731432,
+  "all_embeddings_finite": true,
+  "embedding_dimensions": 128,
+  "shared_genes": 4952,
+  "eligibility_exclusions": {
+    "Atera": 3,
+    "Xenium Prime": 5
+  },
+  "tissue_blocks": 1,
+  "reference_index_hashes_verified": true,
+  "scorer_matches_sfa014_final_provenance": true,
+  "scoring_completed_at": "2026-12-03T17:30:49+08:00"
+}
