@@ -31,3 +31,4 @@
 | [A4 · Bench 1 原位扰动数据准备](results/A4/bench1-spatial-inputs-2026-12-03/README.md) | 8 个计数矩阵。Perturb-FISH 含 154,418 个细胞，Perturb-Map 核对 6,363 个注释点位，外部验证集含 229,775 个细胞。 |
 | [H3 · Bench 1 原位扰动正式评测](results/H3/bench1-formal-2026-12-03/README.md) | Perturb-FISH 留出 7 种扰动，H3 RMSE 为 0.06548。Perturb-Map 逐鼠三折为 0.09859。两项平均误差均高于训练组平均变化基线。 |
 | [H3 · Bench 1 四模块与五项损失](results/H3/bench1-fourmodules-2026-12-03/README.md) | 7 种扰动和逐鼠三折的 RMSE 分别为 0.07602、0.12820，均高于上轮。四折权重回放通过。 |
+| [H3 · Bench 1 细胞表达组成旁路](results/H3/bench1-composition-2026-12-03/README.md) | 同机配对重训后，旁路使 Perturb-Map 的 RMSE 从 0.09652 降到 0.09146，Perturb-FISH 从 0.06222 升到 0.06453。8 份权重回放通过。 |
