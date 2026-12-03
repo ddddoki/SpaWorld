@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "scope": "interim H2 and K7 pilot",
+  "checkpoint_step": 4800,
+  "checkpoint_sha256": "d06e70f991ff5078eb98c095203446f9e6fc4c96dac826e4699dbf4d877b2617",
+  "release": "Novae78-H1-v2",
+  "split_sha256": "428429c986f4fa9f8cb8817c51b03fb031e55425964befc8ea40b36cfa5678ad",
+  "input_script_sha256": "fea74a4ac4c65baccaa591fbb866ca82b09d4b54df578d70bc5408748e8ec1a1",
+  "device_count": 1,
+  "physical_gpu": 0,
+  "peak_torch_allocated_gib": 0.14844322204589844,
+  "slides": 13,
+  "blocks": 26,
+  "core_cells": 39206,
+  "mask_comparisons": 78,
+  "optimizer_updates": 0
+}

@@ -1,0 +1,6 @@
+fold	track	held_patient	train_patients	train_pairs	test_pairs	train_samples	test_samples	train_common_genes	also_measured_all_test
+melanoma_primary_1	melanoma_primary	P01	2	2	2	4	3	360	336
+melanoma_primary_2	melanoma_primary	P02	2	3	1	5	2	336	336
+melanoma_primary_3	melanoma_primary	P03	2	3	1	5	2	336	336
+breast_confounded_1	breast_confounded	P04	1	1	2	2	3	960	960
+breast_confounded_2	breast_confounded	P05	1	2	1	3	2	960	960

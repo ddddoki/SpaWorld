@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "source_sha256": "d32932480fa6cf0f52d7d52ff1e5391f62d12977a6401036601aa3b52e0043e5",
+  "sample_manifest_sha256": "9ad37f9c7eee8ad45422c84570835f32692ccab80c14c1fda383f8a4dd4034e9",
+  "patients": 5,
+  "specimens": 12,
+  "pairs": 7,
+  "tracks": 2,
+  "folds": 5,
+  "train_test_patient_overlap": 0,
+  "train_test_specimen_overlap": 0,
+  "all_specimen_common_features": 174,
+  "local_fold_manifest_sha256": "4dfb6779aecb5774150a06451fd32a0fe403e2119fbdb41f6a4fbfd016330205",
+  "local_gene_masks_sha256": "de896e569587c8f8931ab2c9d4c5702e5916280103bad6cc3d16c8f8a77e2c1b"
+}
