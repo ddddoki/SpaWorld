@@ -1,0 +1,23 @@
+benchmark	role	dataset	method	scoring_unit	rmse	pcc_delta50	direction50	pcc_delta200	direction200
+1	main	Perturb-FISH	h3	7 held-out perturbations	0.0654853417	0.347269189	0.677142857	NA	NA
+1	main	Perturb-FISH	persistence	7 held-out perturbations	0.0642393389	NA	0	NA	NA
+1	main	Perturb-FISH	training_change	7 held-out perturbations	0.0578908883	0.459380614	0.737142857	NA	NA
+2	main	MOSTA	h3	1 held-out developmental stage	0.035676863	0.688246393	0.92	0.663940361	0.815
+2	main	MOSTA	persistence	1 held-out developmental stage	0.0467511798	NA	0	NA	0
+2	main	MOSTA	training_change	1 held-out developmental stage	0.0399810107	0.659116414	0.92	0.640333854	0.87
+3	main	Melanoma ICB	h3	3 held-out patients	2.98865297	0.165209809	0.55	0.107982889	0.503333333
+3	main	Melanoma ICB	persistence	3 held-out patients	0.109582555	NA	0	NA	0
+3	main	Melanoma ICB	training_change	3 held-out patients	0.292685129	0.229744785	0.606666667	0.188743558	0.585833333
+4	main	OMIX010136 to SCP3359	h3	1 external cohort contrast, 9 vs 9 donors	0.0821092561	0.369863332	0.38	0.302094723	0.415
+4	main	OMIX010136 to SCP3359	persistence	1 external cohort contrast, 9 vs 9 donors	0.077070875	NA	0	NA	0
+4	main	OMIX010136 to SCP3359	training_change	1 external cohort contrast, 9 vs 9 donors	0.120125585	0.342269346	0.5	0.307051115	0.53
+1	secondary	Perturb-Map	h3	3 held-out mice	0.0976311546	0.776211909	0.883333333	0.728360152	0.762083333
+1	secondary	Perturb-Map	persistence	3 held-out mice	0.127848909	NA	0	NA	0
+1	secondary	Perturb-Map	training_change	3 held-out mice	0.086075787	0.823482799	0.913333333	0.784501784	0.79375
+2	secondary	Allen adult MERFISH	h3	3 held-out sections, 1 specimen	0.0829793344	0.138252436	0.606666667	0.133607109	0.6
+2	secondary	Allen adult MERFISH	persistence	3 held-out sections, 1 specimen	0.0818161776	NA	0	NA	0
+2	secondary	Allen adult MERFISH	training_change	3 held-out sections, 1 specimen	0.0901774066	-0.165953391	0.453333333	-0.106408787	0.473333333
+2	secondary	Allen adult MERFISH	two_flank_linear_interpolation	3 held-out sections, 1 specimen	0.0752455582	NA	NA	NA	NA
+3	secondary	Breast SMMART	h3	2 held-out patients	0.0560434495	-0.084400145	0.34	-0.137551503	0.36
+3	secondary	Breast SMMART	persistence	2 held-out patients	0.0426573661	NA	0	NA	0
+3	secondary	Breast SMMART	training_change	2 held-out patients	0.0621663215	-0.0769923444	0.355	-0.145988488	0.31375

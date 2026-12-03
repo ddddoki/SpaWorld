@@ -1,0 +1,37 @@
+benchmark	dataset	fold	method	aggregation	score_genes	input_genes	prepared_observations	selected_patch_observations	distinct_training_source_patch_observations	distinct_heldout_endpoint_observations	train_conditions	test_conditions	training_groups	test_groups	updates	seed	rmse	pcc_delta50	direction50	pcc_delta200	direction200
+1	Perturb-FISH	1	h3	within-group then across groups	154	154	7241	7241	1708	771	27	7	27	7	2592	20261203	0.0654853417	0.347269189	0.677142857	NA	NA
+1	Perturb-FISH	1	persistence	within-group then across groups	154	154	7241	7241	1708	771	27	7	27	7	2592	20261203	0.0642393389	NA	0	NA	NA
+1	Perturb-FISH	1	training_change	within-group then across groups	154	154	7241	7241	1708	771	27	7	27	7	2592	20261203	0.0578908883	0.459380614	0.737142857	NA	NA
+2	MOSTA	1	h3	within-group then across groups	512	512	30224	7445	1041	4872	2	1	2	1	192	20261203	0.035676863	0.688246393	0.92	0.663940361	0.815
+2	MOSTA	1	persistence	within-group then across groups	512	512	30224	7445	1041	4872	2	1	2	1	192	20261203	0.0467511798	NA	0	NA	0
+2	MOSTA	1	training_change	within-group then across groups	512	512	30224	7445	1041	4872	2	1	2	1	192	20261203	0.0399810107	0.659116414	0.92	0.640333854	0.87
+3	Melanoma ICB	1	h3	within-group then across groups	336	360	164364	16042	4597	48811	2	2	2	1	96	20261203	8.6928781	0.431452145	0.57	0.322455904	0.485
+3	Melanoma ICB	1	persistence	within-group then across groups	336	360	164364	16042	4597	48811	2	2	2	1	96	20261203	0.101694143	NA	0	NA	0
+3	Melanoma ICB	1	training_change	within-group then across groups	336	360	164364	16042	4597	48811	2	2	2	1	96	20261203	0.567273382	0.608835453	0.78	0.536010128	0.6975
+3	Melanoma ICB	2	h3	within-group then across groups	336	336	164364	15946	5402	25620	3	1	2	1	96	20261220	0.112069531	0.0407138054	0.48	0.0385754856	0.515
+3	Melanoma ICB	2	persistence	within-group then across groups	336	336	164364	15946	5402	25620	3	1	2	1	96	20261220	0.0701154057	NA	0	NA	0
+3	Melanoma ICB	2	training_change	within-group then across groups	336	336	164364	15946	5402	25620	3	1	2	1	96	20261220	0.139978811	0.0509201657	0.46	0.0486052396	0.505
+3	Melanoma ICB	3	h3	within-group then across groups	336	336	164364	15946	4715	19712	3	1	2	1	96	20261237	0.161011287	0.0234634763	0.6	-0.0370827224	0.51
+3	Melanoma ICB	3	persistence	within-group then across groups	336	336	164364	15946	4715	19712	3	1	2	1	96	20261237	0.156938116	NA	0	NA	0
+3	Melanoma ICB	3	training_change	within-group then across groups	336	336	164364	15946	4715	19712	3	1	2	1	96	20261237	0.170803192	0.0294787371	0.58	-0.0183846952	0.555
+4	OMIX010136 to SCP3359	1	h3	per-control-source mean	436	436	771620	39603	4379	400580	14	9	7	9	672	20261203	0.0973049966	0.329532855	0.42	0.266425502	0.430555556
+4	OMIX010136 to SCP3359	1	persistence	per-control-source mean	436	436	771620	39603	4379	400580	14	9	7	9	672	20261203	0.0905627084	NA	0	NA	0
+4	OMIX010136 to SCP3359	1	training_change	per-control-source mean	436	436	771620	39603	4379	400580	14	9	7	9	672	20261203	0.127408831	0.335367943	0.52	0.286752298	0.512222222
+1	Perturb-Map	1	h3	within-group then across groups	512	512	945	945	252	199	3	4	2	1	48	20261203	0.0984559368	0.797071	0.92	0.738827802	0.75625
+1	Perturb-Map	1	persistence	within-group then across groups	512	512	945	945	252	199	3	4	2	1	48	20261203	0.127481531	NA	0	NA	0
+1	Perturb-Map	1	training_change	within-group then across groups	512	512	945	945	252	199	3	4	2	1	48	20261203	0.0883906876	0.784763822	0.9	0.734989671	0.79375
+1	Perturb-Map	2	h3	within-group then across groups	512	512	945	945	447	64	6	1	2	1	48	20261204	0.0978475959	0.78897243	0.92	0.771041812	0.775
+1	Perturb-Map	2	persistence	within-group then across groups	512	512	945	945	447	64	6	1	2	1	48	20261204	0.134197199	NA	0	NA	0
+1	Perturb-Map	2	training_change	within-group then across groups	512	512	945	945	447	64	6	1	2	1	48	20261204	0.0867003481	0.85770704	0.96	0.836544104	0.785
+1	Perturb-Map	3	h3	within-group then across groups	512	512	945	945	491	87	5	2	2	1	96	20261205	0.096589931	0.742592298	0.81	0.675210842	0.755
+1	Perturb-Map	3	persistence	within-group then across groups	512	512	945	945	491	87	5	2	2	1	96	20261205	0.121867996	NA	0	NA	0
+1	Perturb-Map	3	training_change	within-group then across groups	512	512	945	945	491	87	5	2	2	1	96	20261205	0.0831363254	0.827977535	0.88	0.781971576	0.8025
+2	Allen adult MERFISH	1	h3	within-group then across groups	352	352	609062	6814	3911	222365	5	3	5	3	480	20261203	0.0829793344	0.138252436	0.606666667	0.133607109	0.6
+2	Allen adult MERFISH	1	persistence	within-group then across groups	352	352	609062	6814	3911	222365	5	3	5	3	480	20261203	0.0818161776	NA	0	NA	0
+2	Allen adult MERFISH	1	training_change	within-group then across groups	352	352	609062	6814	3911	222365	5	3	5	3	480	20261203	0.0901774066	-0.165953391	0.453333333	-0.106408787	0.473333333
+3	Breast SMMART	1	h3	within-group then across groups	957	957	179858	8024	1696	74607	1	2	1	1	96	20261203	0.0660306734	-0.133900789	0.34	-0.129363603	0.4
+3	Breast SMMART	1	persistence	within-group then across groups	957	957	179858	8024	1696	74607	1	2	1	1	96	20261203	0.0615079032	NA	0	NA	0
+3	Breast SMMART	1	training_change	within-group then across groups	957	957	179858	8024	1696	74607	1	2	1	1	96	20261203	0.0693199224	-0.140993706	0.41	-0.147153857	0.3525
+3	Breast SMMART	2	h3	within-group then across groups	957	957	179858	8024	1520	49956	2	1	1	1	96	20261204	0.0460562257	-0.0348995006	0.34	-0.145739403	0.32
+3	Breast SMMART	2	persistence	within-group then across groups	957	957	179858	8024	1520	49956	2	1	1	1	96	20261204	0.0238068289	NA	0	NA	0
+3	Breast SMMART	2	training_change	within-group then across groups	957	957	179858	8024	1520	49956	2	1	1	1	96	20261204	0.0550127207	-0.0129909831	0.3	-0.144823119	0.275

@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-03",
+  "status": "expression-pilot-completed-and-replayed",
+  "h1_step": 8658,
+  "h1_sha256": "bc55b6fafee9a12bfe7181b84ab161cb7246868a3e7891a017fd4b18282f7ba5",
+  "independent_fits": 12,
+  "epochs_per_fit": 12,
+  "optimizer_updates": 4608,
+  "heldout_prediction_records": 34,
+  "validation": {
+    "all_fold_train_samples_disjoint_from_heldout_targets": true,
+    "all_recorded_epoch_losses_and_gradients_finite": true,
+    "all_flow_velocity_weights_updated": true,
+    "reloaded_weights_reproduced_all_three_heldout_rmses": true,
+    "replay_absolute_tolerance": 3e-05,
+    "replay_relative_tolerance": 0.0002
+  },
+  "base_seed": 20261203,
+  "external_liver": {
+    "rmse": {
+      "h3": 0.08210925608997782,
+      "persistence": 0.0770708750415428,
+      "training_change": 0.12012558518866318
+    },
+    "difference_h3_minus_persistence": 0.005038381048435028,
+    "bootstrap_95": [
+      -0.005666164892755553,
+      0.019738457513040916
+    ],
+    "target_donors": 9,
+    "control_donors": 9
+  },
+  "code_sha256": {
+    "prepare_pilot.py": "ecd141afd6b729684b637f805b667dc1d601be317642f6f32ecb2c9b694e4625",
+    "fit_pilot.py": "698243028f0dbcecbd0e1c74c40edf2a177cf3e53baee3c51b0eb60907034d56",
+    "export_breast.R": "8e845375e8382e2eb65d65d8b1874ca0890539f38dcae833dc26b3789e6077fe",
+    "prepare_aux.py": "7954401e819e23512a9aed14253c0e7e202afe30a73f2682648f6394e96ef3be",
+    "fit_aux.py": "e5c45e0105b00c56a25ef490cd9d9d7fe94aa0625babc1b1b9584f625eaabf40",
+    "audit_pilot.py": "b6845add95bc9293c1c1ff03e17633a76d7f1fa487b5345615f15273f5fbe5e2",
+    "collect_pilot.py": "28803103f8b2871c9d6212fdf8f8672804626eca56d42422ed86dd5132f79e03"
+  },
+  "fold_checks": [
+    {
+      "benchmark": 1,
+      "dataset": "Perturb-FISH",
+      "fold": 1,
+      "manifest_sha256": "dad038ca46e0df3b9eda428d8ba2fea559b0a50c6611fbc8f2967cbb39663bcf",
+      "weights_sha256": "fdb5230d037859bd1e4595768eebbea1e4c61d5e39dc7e80eae4e587381bec58",
+      "heldout_profiles_sha256": "b12e5cfe609a900e172c7aa0cdd79a2b7466d9735105bae085e7c2b6127bf2ac",
+      "flow_velocity_weight_update_norm": 3.271014928817749
+    },
+    {
+      "benchmark": 2,
+      "dataset": "MOSTA",
+      "fold": 1,
+      "manifest_sha256": "d71d745e9145c94edf8475dd7da191628bff3f3fe264b3150b660a77605e87de",
+      "weights_sha256": "ffa6b70bb41611ac5599b782311efebe7d3980c435b4d4294a62e25b00a8b5d6",
+      "heldout_profiles_sha256": "963e5fbdfce3ae59b3d3cad07a849252d00009beda370c4857d8f515bddbbbb1",
+      "flow_velocity_weight_update_norm": 1.9301327466964722
+    },
+    {
+      "benchmark": 3,
+      "dataset": "Melanoma ICB",
+      "fold": 1,
+      "manifest_sha256": "91a3e8c88bfb7330c513a2c7b385c4bdcce70ab9bd203b3e387ecd68bbed4089",
+      "weights_sha256": "1565b15bbfe8f1234fb6df2289436bf4ffd305bcc2159b7e6b39a5e49ffc9350",
+      "heldout_profiles_sha256": "fb353af50617025a9cd680f3e661369b785b794ee38c4b739ebb4c1abf9bd478",
+      "flow_velocity_weight_update_norm": 1.4523218870162964
+    },
+    {
+      "benchmark": 3,
+      "dataset": "Melanoma ICB",
+      "fold": 2,
+      "manifest_sha256": "83d28391ce4e24eeb7ca24cd76f4bd8ba2b2b0f47240edeaba90c3dc3701621c",
+      "weights_sha256": "0c87a2d3865999eca05d76fbb517278d60c354171e1ecefd30747e64b9412f6f",
+      "heldout_profiles_sha256": "65dc006907804df2bd889920166b4264933356a3b7979826a71f24f5ebe9c7ba",
+      "flow_velocity_weight_update_norm": 1.2492339611053467
+    },
+    {
+      "benchmark": 3,
+      "dataset": "Melanoma ICB",
+      "fold": 3,
+      "manifest_sha256": "afda7c315b94cb38f968d1e5c7245cde5e527da52c8d1e739e8e557906572592",
+      "weights_sha256": "54d1e9ad53a66243bef20fc616cece5e1ae96cde33834345006d5be5a500b444",
+      "heldout_profiles_sha256": "6026dcf305d99367cb8c1aa30ac94018a0abd3cdeadf5fb6a922149aa9375cd1",
+      "flow_velocity_weight_update_norm": 1.324588656425476
+    },
+    {
+      "benchmark": 4,
+      "dataset": "OMIX010136 to SCP3359",
+      "fold": 1,
+      "manifest_sha256": "c33df526fa7be01d4b548a7d3e9f71ee0fb1fe636cbb032dfc951abec360fb66",
+      "weights_sha256": "26cfb07789ae58f5b20ac32925d5627947e680c1b91224e1aeea01e889d418ea",
+      "heldout_profiles_sha256": "dde9f649612c02e60ee50a73d00e830e2babf158193fc9868050edc29e8bff7a",
+      "flow_velocity_weight_update_norm": 2.905764102935791
+    },
+    {
+      "benchmark": 1,
+      "dataset": "Perturb-Map",
+      "fold": 1,
+      "manifest_sha256": "172a8c96e7e4ce6ea1580de92f9b537e62a12219156d03136a6266b563847e8f",
+      "weights_sha256": "e6399a98483133bba58daa7155f5bd47f29c6146d4f2e2e19146f2f5f639eae2",
+      "heldout_profiles_sha256": "eb0dc211cc3616db62085c61b93f70ce18c8a684858399d49bc3337a045f42f1",
+      "flow_velocity_weight_update_norm": 0.5719752907752991
+    },
+    {
+      "benchmark": 1,
+      "dataset": "Perturb-Map",
+      "fold": 2,
+      "manifest_sha256": "172a8c96e7e4ce6ea1580de92f9b537e62a12219156d03136a6266b563847e8f",
+      "weights_sha256": "bd1f3c84811b52948d3be9753d2ee45aa947e827f0b32a89447fd9dc32d3294b",
+      "heldout_profiles_sha256": "46cbe94006233a326cfabf513898c1b87b3e3866fa1a36a2550a5a0727793b2f",
+      "flow_velocity_weight_update_norm": 0.6608385443687439
+    },
+    {
+      "benchmark": 1,
+      "dataset": "Perturb-Map",
+      "fold": 3,
+      "manifest_sha256": "172a8c96e7e4ce6ea1580de92f9b537e62a12219156d03136a6266b563847e8f",
+      "weights_sha256": "eaeada5fa5ddb6f3d579ffbdd463b18bea1793ead2bae2b2f8a9d7d2bbb512d1",
+      "heldout_profiles_sha256": "7c233f21f804f51cf1973691b7edeff1493199146f0b6e370bd50f25b9d099ad",
+      "flow_velocity_weight_update_norm": 0.9025880098342896
+    },
+    {
+      "benchmark": 2,
+      "dataset": "Allen adult MERFISH",
+      "fold": 1,
+      "manifest_sha256": "1153765eecbe276a593875679a9a12e0aa49fcfb9a4905a01f8d00d371d5efa2",
+      "weights_sha256": "1ea225f38ae8fb057c753991656a123892e5691b723ea240a5c559b4fe94c71c",
+      "heldout_profiles_sha256": "8aa197c6fac0f455e71c4efd88c5ecf7e18e0be68d9838c717fc968633e5cd1e",
+      "flow_velocity_weight_update_norm": 2.183335304260254
+    },
+    {
+      "benchmark": 3,
+      "dataset": "Breast SMMART",
+      "fold": 1,
+      "manifest_sha256": "4bcf8bc9d5b0fe7418c4b987731e77d3516eb2832e7eed31b23477adb3f667de",
+      "weights_sha256": "bb7514da1d1fecb2eeae13bace9aff6571967fe519b96461b7f3dc8c257fb92c",
+      "heldout_profiles_sha256": "b5f8c9636279bcba7f1ee91756fd2941779519116c6e7ef5b8eaf35725fcccbe",
+      "flow_velocity_weight_update_norm": 1.2849133014678955
+    },
+    {
+      "benchmark": 3,
+      "dataset": "Breast SMMART",
+      "fold": 2,
+      "manifest_sha256": "4bcf8bc9d5b0fe7418c4b987731e77d3516eb2832e7eed31b23477adb3f667de",
+      "weights_sha256": "5ce24b48a4667c352e28cdeb325a6059304d5506dfaa613e2d887a86564dd2e7",
+      "heldout_profiles_sha256": "ec138a88b6bdcbaa63741bc2eec3dcbdd4f10d5832ab00c41e4ccb2ef5d3c902",
+      "flow_velocity_weight_update_norm": 1.2929844856262207
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+benchmark	dataset	node	gpu_index	fitting_and_scoring_seconds	peak_torch_allocated_GiB
+1	Perturb-FISH	node2	1	425.533542	0.102396965
+2	MOSTA	node2	2	37.942296	0.104881763
+3	Melanoma ICB	node2	4	166.532678	0.183981895
+4	OMIX010136 to SCP3359	node2	6	179.52153	0.112800121
+1	Perturb-Map	node2	2	65.706105	0.0799880028
+2	Allen adult MERFISH	node2	4	72.1737845	0.0932831764
+3	Breast SMMART	node2	6	53.8990233	0.128023624
