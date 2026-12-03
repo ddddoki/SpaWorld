@@ -1,0 +1,5 @@
+dataset	epochs	fold	seed	steps	score_genes	train_pairs	test_pairs	total_observations	selected_patch_observations	source_patch_obs_per_epoch	endpoint_observations
+Perturb-FISH	12	1	20261203	2592	154	27	7	7241	7241	1708	771
+Perturb-Map	12	1	20261203	48	512	3	4	945	945	252	199
+Perturb-Map	12	2	20261204	48	512	6	1	945	945	447	64
+Perturb-Map	12	3	20261205	96	512	5	2	945	945	491	87

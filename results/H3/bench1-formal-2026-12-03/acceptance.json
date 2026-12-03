@@ -1,0 +1,90 @@
+{
+  "h1_step": 8658,
+  "h1_sha256": "bc55b6fafee9a12bfe7181b84ab161cb7246868a3e7891a017fd4b18282f7ba5",
+  "code_sha256": {
+    "compare.py": "e5dd240679b476dc647f36666979e4957f43eaa94887529fa0019c1ae6577fbe",
+    "formal.py": "2410b8ecec7de9d68c7a9eaa8b159e71eb174743eae6f75af7c9d94a0197e6d2",
+    "prepare_formal.py": "7e990ba790846c41214807be913d8b46ec96f805dd6e07ad2f82f77a08596553",
+    "fit_pilot.py": "698243028f0dbcecbd0e1c74c40edf2a177cf3e53baee3c51b0eb60907034d56",
+    "prepare_pilot.py": "ecd141afd6b729684b637f805b667dc1d601be317642f6f32ecb2c9b694e4625",
+    "audit_pilot.py": "b6845add95bc9293c1c1ff03e17633a76d7f1fa487b5345615f15273f5fbe5e2",
+    "collect_pilot.py": "28803103f8b2871c9d6212fdf8f8672804626eca56d42422ed86dd5132f79e03"
+  },
+  "benchmarks": {
+    "fish": {
+      "a4_matrices_sha256": {
+        "full_counts.h5ad": "c265141ebf2e2f7a6b69d42e2fd84abbc65f7e2fa107b81fc7b077df29c61c1d"
+      },
+      "manifest_sha256": "184cd3c1737fc3db1edf72dc89551eb380ce6d5fe0071731e27adf150755e09e",
+      "membership_sha256": "e1ce860e4191aaec0ec5fa6db56ebac039277a53dc5951bcc1f1de32600b06f7",
+      "fold_membership_and_gene_order_match_pilot": true,
+      "exact_same_source_row_indices_and_block_boundaries": true,
+      "baseline_and_ground_truth_matched_at_absolute_tolerance": 1e-05,
+      "max_abs_input_difference_vs_pilot": {
+        "x": 2.384185791015625e-07,
+        "xy": 0.0,
+        "mean": 1.1920928955078125e-07
+      },
+      "gpu_index": 1,
+      "fit_score_seconds": 454.35425877571106,
+      "peak_torch_allocated_gib": 0.10239696502685547,
+      "folds": [
+        {
+          "fold": 1,
+          "weights_sha256": "36d4fbc6e8bfb097eb817355520a1193088f09d0cad81c9ac569b30e96c21998",
+          "profile_sha256": "226c9bd28fe60daebd14faf9ae669b0c92a1d3cfa507a21409f95564da46751f",
+          "split_disjoint": true,
+          "seed": 20261203,
+          "weight_change": 3.2716128826141357
+        }
+      ]
+    },
+    "pmap": {
+      "a4_matrices_sha256": {
+        "GSM5808054.h5ad": "8a6bcce60664b94caabc4ec115d332c72fb900aa7420daf4b9c5fd62c2d6fa40",
+        "GSM5808055.h5ad": "e1da498fa30f1c42899d34fcbcd186d0f589e28eaa78471899ef10559241da0b",
+        "GSM5808056.h5ad": "da7cfdf04a90384a6e6b28a2daffb2fca67454365a420f603ea4159e034042d5",
+        "GSM5808057.h5ad": "0ba704598d9f030d15b529c275370b52c8e4ffd6361c941c502b6bccf5ceb919"
+      },
+      "manifest_sha256": "03a34917a96d6678c8ff55878c19efb0f534816b7d56c1ff211cba854c2d4acd",
+      "membership_sha256": "f45ee861a095d09c10a01e49d28fcd80a0b0f863b4b75635972b3235235b77b5",
+      "fold_membership_and_gene_order_match_pilot": true,
+      "exact_same_source_row_indices_and_block_boundaries": true,
+      "baseline_and_ground_truth_matched_at_absolute_tolerance": 1e-05,
+      "max_abs_input_difference_vs_pilot": {
+        "x": 0.0,
+        "xy": 0.0,
+        "mean": 0.0
+      },
+      "gpu_index": 2,
+      "fit_score_seconds": 63.27922201156616,
+      "peak_torch_allocated_gib": 0.07998800277709961,
+      "folds": [
+        {
+          "fold": 1,
+          "weights_sha256": "36b622c9bfb53fa903f35c26c03a649a2d833e6eb6e9151046262addcc52d100",
+          "profile_sha256": "9e6a3cc56946f3d7c1d436a483b814cf98e2c7bc07e829708331cd9f228ac67e",
+          "split_disjoint": true,
+          "seed": 20261203,
+          "weight_change": 0.5603368282318115
+        },
+        {
+          "fold": 2,
+          "weights_sha256": "71d92044ca481a69f9831d265385ba7bf0fbf089becc27aecb616f145b4cabcd",
+          "profile_sha256": "0796b62be482ee3256da3a5fb5d570f181120f21b71a384015234a4bf004d0c7",
+          "split_disjoint": true,
+          "seed": 20261204,
+          "weight_change": 0.6509912610054016
+        },
+        {
+          "fold": 3,
+          "weights_sha256": "06503a6743833c3ef7584cc0c3fd11405469076f7bb57907eaccd62b9faa8b63",
+          "profile_sha256": "295232773bbaf495f29becb66dce1b6065cbd5178a7826524ece6ea77cdfef3c",
+          "split_disjoint": true,
+          "seed": 20261205,
+          "weight_change": 0.9164415597915649
+        }
+      ]
+    }
+  }
+}
