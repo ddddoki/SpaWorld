@@ -1,0 +1,567 @@
+{
+  "bench1": {
+    "fish_cells": 154418,
+    "visium_spots": 7627,
+    "supported_ring_strata": 0,
+    "ring_strata": 16,
+    "registered_sections": 0
+  },
+  "actions": {
+    "local_labeled_positive": 16,
+    "local_explicit_control": 16,
+    "unknown_local_support_rejected": true,
+    "source_mask_is_independent_for_formal_B1": false,
+    "held_animals": [
+      [
+        "mouse4"
+      ],
+      [
+        "mouse5"
+      ],
+      [
+        "mouse7"
+      ]
+    ],
+    "held_perturbations": 7,
+    "ring_folds_checked": 16,
+    "readable_rings": 0,
+    "rollout_start": "E9.5",
+    "rollout_steps": 4,
+    "rollout_source_bins": 32,
+    "followup_files_read_by_rollout": 0,
+    "all_predicted_states_finite": true,
+    "uniform_and_method_gradient_field_check": true,
+    "virtual_growth_bias_matches_mask": true,
+    "virtual_measured_ligand_gate_matches_senders": true,
+    "optimizer_steps": 0
+  },
+  "h1": {
+    "verified_inputs": 8,
+    "cells": {
+      "train": 4452780,
+      "validation": 358485
+    },
+    "split_sha256": "f127bedc86e77694c4dd322af81465bdb274f615e20c210cd9ef6d96631a9c48",
+    "finished_epoch": false
+  },
+  "datasets": {
+    "development": {
+      "distinct_samples": 8,
+      "distinct_rows": 520815,
+      "physical_samples": 8,
+      "physical_rows": 520815,
+      "strict_size_radius_rows": 0,
+      "folds": [
+        {
+          "fold": "hold_E11.5",
+          "inner": {
+            "pairs": 5,
+            "contributing_samples": 6,
+            "profile_rows": 368924,
+            "genes": 491,
+            "deg_genes": 50,
+            "gamma": 0.31988145003949353,
+            "sha256": "4eec58fa12be38357791ff23eb2a617d89696461aca9393b356026c2fb94c096"
+          },
+          "outer": {
+            "pairs": 6,
+            "contributing_samples": 7,
+            "profile_rows": 490691,
+            "genes": 491,
+            "deg_genes": 50,
+            "gamma": 0.37059218805093785,
+            "sha256": "7d7c4ef44f11b54509dc3b6984f7dc6169fd02e57f2c872ce20f7de341e4c891"
+          },
+          "test_contrasts": 1
+        },
+        {
+          "fold": "rollout_E9.5_4steps",
+          "inner": {
+            "pairs": 1,
+            "contributing_samples": 2,
+            "profile_rows": 215869,
+            "genes": 491,
+            "deg_genes": 50,
+            "gamma": 0.5567601781865401,
+            "sha256": "7ee0937c4c773523793f3693a81991459c838096c021b897947beb30b7690678"
+          },
+          "outer": {
+            "pairs": 2,
+            "contributing_samples": 3,
+            "profile_rows": 337636,
+            "genes": 491,
+            "deg_genes": 50,
+            "gamma": 0.8220400768146492,
+            "sha256": "4596bbbf6ff33fe00cb917c79c00c26b89fb233dff06f5bd589794279c9b7dca"
+          },
+          "test_contrasts": 4
+        }
+      ],
+      "runtime_checks": [
+        {
+          "fold": "hold_E11.5",
+          "device": "cpu",
+          "train_pairs": 6,
+          "samples_opened": [
+            "E9.5",
+            "E10.5"
+          ],
+          "training_common_genes": 4787,
+          "checked_genes": 192,
+          "rows_per_input": 32,
+          "action": "development",
+          "G1_to_G5": [
+            151.65133666992188,
+            9.71314811706543,
+            23.137855529785156,
+            3.935222864151001,
+            0.001856907270848751
+          ],
+          "gradient_l2": [
+            130.4674072265625,
+            839.565673828125,
+            87.89450073242188,
+            2.4231302738189697,
+            18.258684158325195
+          ],
+          "source_contact_edges": 0,
+          "source_macro_edges": 968,
+          "valid": {
+            "state": 32,
+            "position": 0,
+            "growth": 0,
+            "platform_hsic": 0
+          },
+          "independent_of_outcome_labels": true,
+          "optimizer_steps": 0
+        },
+        {
+          "fold": "rollout_E9.5_4steps",
+          "device": "cpu",
+          "train_pairs": 2,
+          "samples_opened": [
+            "E14.5",
+            "E15.5"
+          ],
+          "training_common_genes": 4787,
+          "checked_genes": 192,
+          "rows_per_input": 32,
+          "action": "development",
+          "G1_to_G5": [
+            63.81584930419922,
+            11.77292251586914,
+            7.295993804931641,
+            3.226961851119995,
+            0.0012799759861081839
+          ],
+          "gradient_l2": [
+            43.96443557739258,
+            1510.097900390625,
+            35.507408142089844,
+            1.7346361875534058,
+            0.3772534132003784
+          ],
+          "source_contact_edges": 100,
+          "source_macro_edges": 992,
+          "valid": {
+            "state": 32,
+            "position": 0,
+            "growth": 0,
+            "platform_hsic": 0
+          },
+          "independent_of_outcome_labels": true,
+          "optimizer_steps": 0
+        }
+      ],
+      "manifest_sha256": "f2bc4f3ec0a0bff6478225e6da884f2970e2a8f88540d1fb1d5bb4fd8a9d1e02",
+      "segmented_midbrain": {
+        "frames": 5,
+        "cells": 30224,
+        "timepoints": [
+          "E12.5",
+          "E14.5",
+          "E16.5"
+        ]
+      }
+    },
+    "clinical": {
+      "distinct_samples": 7,
+      "distinct_rows": 164364,
+      "physical_samples": 4,
+      "physical_rows": 85538,
+      "strict_size_radius_rows": 57911,
+      "folds": [
+        {
+          "fold": "melanoma_primary_1",
+          "inner": {
+            "pairs": 1,
+            "contributing_samples": 2,
+            "profile_rows": 58862,
+            "genes": 336,
+            "deg_genes": 50,
+            "gamma": 0.658585152567335,
+            "sha256": "36ce373117a0c30ca8d008924f632cd9e9db7f6534841d0264ebe27cf77df5c9"
+          },
+          "outer": {
+            "pairs": 2,
+            "contributing_samples": 4,
+            "profile_rows": 85538,
+            "genes": 336,
+            "deg_genes": 50,
+            "gamma": 0.22871854505617234,
+            "sha256": "5ace7fa716f0ccd9723410abd1e3a920995ea101cb61c08ba970b0445cca565c"
+          },
+          "test_contrasts": 2
+        },
+        {
+          "fold": "melanoma_primary_2",
+          "inner": {
+            "pairs": 2,
+            "contributing_samples": 3,
+            "profile_rows": 78826,
+            "genes": 336,
+            "deg_genes": 50,
+            "gamma": 0.296950055070421,
+            "sha256": "ce43885ae7d3e82ffb5e8a8d6394bcffa13996b7feb7bd9b831ab1c8f6128ac6"
+          },
+          "outer": {
+            "pairs": 3,
+            "contributing_samples": 5,
+            "profile_rows": 105502,
+            "genes": 336,
+            "deg_genes": 50,
+            "gamma": 0.19276482288518432,
+            "sha256": "9dbdd74267ea6bf85997b824ef0d546d769d79251c33858264ed1fed378a307e"
+          },
+          "test_contrasts": 1
+        },
+        {
+          "fold": "melanoma_primary_3",
+          "inner": {
+            "pairs": 2,
+            "contributing_samples": 3,
+            "profile_rows": 78826,
+            "genes": 336,
+            "deg_genes": 50,
+            "gamma": 0.296950055070421,
+            "sha256": "ce43885ae7d3e82ffb5e8a8d6394bcffa13996b7feb7bd9b831ab1c8f6128ac6"
+          },
+          "outer": {
+            "pairs": 3,
+            "contributing_samples": 5,
+            "profile_rows": 137688,
+            "genes": 336,
+            "deg_genes": 50,
+            "gamma": 0.4234116095684031,
+            "sha256": "580e35a3f0bb6ced43fd746349e30d882be6e4a7ffb39a4114d4df368d25452c"
+          },
+          "test_contrasts": 1
+        }
+      ],
+      "runtime_checks": [
+        {
+          "fold": "melanoma_primary_1",
+          "device": "cpu",
+          "train_pairs": 2,
+          "samples_opened": [
+            "melanoma_primary_1__GC16_BT",
+            "melanoma_primary_1__GC16_OT"
+          ],
+          "training_common_genes": 360,
+          "checked_genes": 192,
+          "rows_per_input": 32,
+          "action": "anti_PD1",
+          "G1_to_G5": [
+            147.5302734375,
+            40.70851516723633,
+            12.395978927612305,
+            2.373718023300171,
+            0.0015796711668372154
+          ],
+          "gradient_l2": [
+            63.92445373535156,
+            2501.749267578125,
+            53.32048416137695,
+            2.5673251152038574,
+            0.1896592378616333
+          ],
+          "source_contact_edges": 112,
+          "source_macro_edges": 992,
+          "valid": {
+            "state": 32,
+            "position": 0,
+            "growth": 0,
+            "platform_hsic": 0
+          },
+          "independent_of_outcome_labels": true,
+          "optimizer_steps": 0
+        },
+        {
+          "fold": "melanoma_primary_2",
+          "device": "cpu",
+          "train_pairs": 3,
+          "samples_opened": [
+            "melanoma_primary_2__GSM6657935",
+            "melanoma_primary_2__GSM6657936"
+          ],
+          "training_common_genes": 336,
+          "checked_genes": 192,
+          "rows_per_input": 32,
+          "action": "anti_PD1",
+          "G1_to_G5": [
+            106.70509338378906,
+            10.517655372619629,
+            8.716059684753418,
+            3.7383148670196533,
+            0.001207960769534111
+          ],
+          "gradient_l2": [
+            87.02654266357422,
+            862.3377075195312,
+            50.76339340209961,
+            1.4628286361694336,
+            0.3259929418563843
+          ],
+          "source_contact_edges": 0,
+          "source_macro_edges": 0,
+          "valid": {
+            "state": 32,
+            "position": 0,
+            "growth": 0,
+            "platform_hsic": 0
+          },
+          "independent_of_outcome_labels": true,
+          "optimizer_steps": 0
+        },
+        {
+          "fold": "melanoma_primary_3",
+          "device": "cpu",
+          "train_pairs": 3,
+          "samples_opened": [
+            "melanoma_primary_3__GSM6657935",
+            "melanoma_primary_3__GSM6657936"
+          ],
+          "training_common_genes": 336,
+          "checked_genes": 192,
+          "rows_per_input": 32,
+          "action": "anti_PD1",
+          "G1_to_G5": [
+            106.70726013183594,
+            10.517655372619629,
+            8.177591323852539,
+            3.524052381515503,
+            0.0011712312698364258
+          ],
+          "gradient_l2": [
+            76.18771362304688,
+            862.3377685546875,
+            48.867313385009766,
+            1.8798656463623047,
+            0.31516802310943604
+          ],
+          "source_contact_edges": 0,
+          "source_macro_edges": 0,
+          "valid": {
+            "state": 32,
+            "position": 0,
+            "growth": 0,
+            "platform_hsic": 0
+          },
+          "independent_of_outcome_labels": true,
+          "optimizer_steps": 0
+        }
+      ],
+      "manifest_sha256": "7a85cb9e4a63cc08a54bf53523eae52d55b705793c7ff57b6abd28d17bde89f2",
+      "test_patients": 3,
+      "response_counts": {
+        "R": 1,
+        "NR": 2
+      },
+      "followups": 4
+    },
+    "liver": {
+      "distinct_samples": 53,
+      "distinct_rows": 771620,
+      "physical_samples": 53,
+      "physical_rows": 771620,
+      "strict_size_radius_rows": 466420,
+      "folds": [
+        {
+          "fold": "external_SCP3359",
+          "inner": {
+            "pairs": 258,
+            "contributing_samples": 29,
+            "profile_rows": 42069,
+            "genes": 436,
+            "deg_genes": 50,
+            "gamma": 0.16101503959919958,
+            "sha256": "28c227e5a0115a363e8c1048881393b81daa13dd55590d01747567d36177f3b5"
+          },
+          "outer": {
+            "pairs": 376,
+            "contributing_samples": 35,
+            "profile_rows": 48154,
+            "genes": 436,
+            "deg_genes": 50,
+            "gamma": 0.1658562373745268,
+            "sha256": "e37d64be2ebb486b2b70df3e8b098b48f785497206c6ef6d5c0a0b8f322312de"
+          },
+          "test_contrasts": 81
+        }
+      ],
+      "runtime_checks": [
+        {
+          "fold": "external_SCP3359",
+          "device": "cpu",
+          "train_pairs": 376,
+          "samples_opened": [
+            "CTRL-161",
+            "MASL-0966"
+          ],
+          "training_common_genes": 15537,
+          "checked_genes": 192,
+          "rows_per_input": 32,
+          "action": "disease_stage",
+          "G1_to_G5": [
+            114.6106948852539,
+            4.8877716064453125,
+            15.034794807434082,
+            4.177914142608643,
+            0.0013366215862333775
+          ],
+          "gradient_l2": [
+            108.15986633300781,
+            410.35772705078125,
+            67.1660385131836,
+            2.6137940883636475,
+            7.079989910125732
+          ],
+          "source_contact_edges": 0,
+          "source_macro_edges": 366,
+          "valid": {
+            "state": 32,
+            "position": 0,
+            "growth": 0,
+            "platform_hsic": 0
+          },
+          "independent_of_outcome_labels": true,
+          "optimizer_steps": 0
+        }
+      ],
+      "manifest_sha256": "c66c18f3dc2f9ef3bcb11d090908c3665b69a21d2a790cf90b71ae940261426e",
+      "training_donors": 35,
+      "external_donors": 18,
+      "clinical_table_sha256": "6242b91c16c3feb47a7d52436894c3ac67bfe5342373d7aefc006e67a8c1487b"
+    }
+  },
+  "preparation_seed": 20261204,
+  "formal_optimizer_steps_performed": 0,
+  "code_sha256": {
+    "action_checks.py": "3660cd3e256bca60dc761031b022f31247ef4f7db25836d6261105a0091b6c72",
+    "anchors.py": "9b8971f4702e268132f58f1da03b9df28ae8f7e0b4c3c04a1fb94d449ff3ffd8",
+    "build_inputs.py": "b5441d5ada022302635d4db8f8b49459303ce14121ea39945faa6b9008f098c2",
+    "calibrate.py": "dcb23d7615b3c545df15a32e930e6003f5840461c59a95c7aa8c7a19dd0a0d1f",
+    "clean_h1.py": "0b9f792a4d434771650ba71cdbd418e14370c1a9ec9fe239871bb00969af15b7",
+    "fit_fold.py": "2bd4924d0b09e525ae9cb9fb304cfb7f4413ba4f32c442c01a806d77987a2dce",
+    "full_core_check.py": "e249cda3ac329090a9c8b909be4e1b5f3dfdba0aa635e4ce0d299c8897f37485",
+    "local_actions.py": "e836daa83cb173c085115ea3886257d3547e78da7b0643f721cb5c286b76e74d",
+    "mosta_cellbin.py": "3c2100d770c35e71a2e2a9e3663f8c2dc1d8ca084e9dc8a6fe650637dbede0ad",
+    "parallel_preflight.py": "176296db22da79a362518ec17ca2264616a9dbab7c437f8087b57b510043504d",
+    "parallel_train.py": "59ec0c351b1c2c026b789dd934a5c6993bb73e0704fc4114c446e37cd36258f6",
+    "preflight.py": "6c554b29089b57f4eca9ee6cb06a16a8425c7b8753c5b3590684399fd9379bb8",
+    "readiness.py": "3107e08add50692bb53daaa2ad896eadce09a8adafdbab3a12377f9a1bfd6d2e",
+    "stage2.py": "06fe2179bcf15ddde71badc851cbba0f694388895a86ff94339a506d157b9272"
+  },
+  "full_core_checks": [
+    {
+      "dataset": "development",
+      "fold": "hold_E11.5",
+      "source_core": 106,
+      "source_with_context": 1610,
+      "endpoint_core": 217,
+      "endpoint_with_context": 3282,
+      "native_static_genes": 4787,
+      "query_panel": 491,
+      "G1_to_G5": [
+        86.63619995117188,
+        2.474985361099243,
+        1.9534218311309814,
+        4.451829433441162,
+        0.0010683031287044287
+      ],
+      "support": {
+        "state": 106,
+        "position": 0,
+        "growth": 0,
+        "platform_hsic": 0
+      },
+      "source_unit": "Stereo-seq bin50",
+      "optimizer_steps": 0,
+      "device": "cpu"
+    },
+    {
+      "dataset": "clinical",
+      "fold": "melanoma_primary_2",
+      "source_core": 508,
+      "source_with_context": 508,
+      "endpoint_core": 511,
+      "endpoint_with_context": 511,
+      "native_static_genes": 336,
+      "query_panel": 336,
+      "G1_to_G5": [
+        53.00909423828125,
+        1.611051321029663,
+        8.743453979492188,
+        5.2539143562316895,
+        0.0011179510038346052
+      ],
+      "support": {
+        "state": 508,
+        "position": 0,
+        "growth": 0,
+        "platform_hsic": 0
+      },
+      "source_unit": "bead",
+      "optimizer_steps": 0,
+      "device": "cpu"
+    },
+    {
+      "dataset": "liver",
+      "fold": "external_SCP3359",
+      "source_core": 21,
+      "source_with_context": 249,
+      "endpoint_core": 25,
+      "endpoint_with_context": 141,
+      "native_static_genes": 15537,
+      "query_panel": 436,
+      "G1_to_G5": [
+        100.12017822265625,
+        2.56007719039917,
+        1.7085607051849365,
+        4.762696743011475,
+        0.0012617113534361124
+      ],
+      "support": {
+        "state": 21,
+        "position": 0,
+        "growth": 0,
+        "platform_hsic": 0
+      },
+      "source_unit": "Visium spot",
+      "optimizer_steps": 0,
+      "device": "cpu"
+    }
+  ],
+  "four_parallel_cpu_preflights": [
+    "clinical",
+    "development",
+    "liver",
+    "local_KO"
+  ],
+  "simultaneous_formal_ready_at_check": false,
+  "gpu_snapshot": {
+    "at_utc": "2026-12-03T18:08:40.221597+00:00",
+    "gpu_count": 8,
+    "unused_for_compute": 0
+  }
+}

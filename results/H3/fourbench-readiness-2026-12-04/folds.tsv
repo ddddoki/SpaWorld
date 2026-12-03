@@ -1,0 +1,7 @@
+dataset	fold	distinct_dataset_rows	data_unit	outer_train_pairs	inner_train_pairs	outer_training_samples	outer_training_rows	test_contrasts	G2_panel_genes	training_DEGs
+development	hold_E11.5	520815	bin50	6	5	7	490691	1	491	50
+development	rollout_E9.5_4steps	520815	bin50	2	1	3	337636	4	491	50
+clinical	melanoma_primary_1	164364	cells or beads	2	1	4	85538	2	336	50
+clinical	melanoma_primary_2	164364	cells or beads	3	2	5	105502	1	336	50
+clinical	melanoma_primary_3	164364	cells or beads	3	2	5	137688	1	336	50
+liver	external_SCP3359	771620	spots or cells	376	258	35	48154	81	436	50
