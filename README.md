@@ -20,3 +20,4 @@
 | [J2 · Novae 双卡训练计时](results/J2/novae-ddp-timing-2026-12-02/README.md) | 两张 NVIDIA L20 在一张含 24,406 个细胞的人脑切片上完成 3 轮、141 次同步更新，完整训练轮耗时中位数 20.73 秒。 |
 | [H2/K7 · 第 4,800 步预检](results/H2/step4800-panel-2026-12-03/README.md) | 13 张验证切片，26 个块，39,206 个核心细胞；配对评估半 panel 下的表示与重建。 |
 | [B7 · 临床患者留出预检](results/B7/icb-patient-folds-2026-12-03/README.md) | 5 名患者、7 条配对，3 个黑色素瘤折和 2 个乳腺癌探索折。 |
+| [J2 · Novae + PerturbMLP 黑色素瘤三折](results/J2/novae-icb-2026-12-03/README.md) | 3 名留出患者、4 条配对，336 个共同基因。患者等权 RMSE 为 0.1142。 |
