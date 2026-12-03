@@ -1,0 +1,238 @@
+{
+  "temporal_checkpoint_step": 8658,
+  "compute": "node2 CPU, 2 threads per fold",
+  "inputs": {
+    "fish": {
+      "go_source": "human.gaf.gz",
+      "go_source_sha256": "db472faff1785878521693af62646546cea6af4a386609dd01c72c0554a46a30",
+      "go_date": [
+        "!date-generated: 2026-05-21T08:10",
+        "!date-generated: 2026-05-20T11:45",
+        "!date-generated: 2026-04-30 09:29",
+        "!date-generated: 2026-01-05"
+      ],
+      "go_rows": 34,
+      "annotation_range": [
+        9,
+        99
+      ],
+      "go_vectors_sha256": "6e305fdf9d04ed43adfe8e265c98f5b7bdb1da607d88f7b2d2209ae4bfd852b3",
+      "membership_sha256": "e1ce860e4191aaec0ec5fa6db56ebac039277a53dc5951bcc1f1de32600b06f7",
+      "manifest_sha256": "184cd3c1737fc3db1edf72dc89551eb380ce6d5fe0071731e27adf150755e09e",
+      "raw_groups": 36
+    },
+    "pmap": {
+      "go_source": "mouse.gaf.gz",
+      "go_source_sha256": "9b7613f786f9f805531a8f6768f310220d28c82095f938e1212c86f39596ce30",
+      "go_date": [
+        "!date-generated: 2026-05-21T08:34",
+        "!date-generated: 2026-05-20T10:18",
+        "!date-generated: 2026-04-30 09:34",
+        "!date-generated: 2026-01-05"
+      ],
+      "go_rows": 3,
+      "annotation_range": [
+        9,
+        150
+      ],
+      "go_vectors_sha256": "05783be4c3661412c39d49dbddab71dea736cfa7980176e39ddec9788669a17b",
+      "membership_sha256": "f45ee861a095d09c10a01e49d28fcd80a0b0f863b4b75635972b3235235b77b5",
+      "manifest_sha256": "03a34917a96d6678c8ff55878c19efb0f534816b7d56c1ff211cba854c2d4acd",
+      "raw_groups": 11
+    }
+  },
+  "code_sha256": {
+    "audit.py": "26283754ff374ff23cc02a959ae20c51c6bdcae190d57f7946ef5063a4b2af5e",
+    "model_b1.py": "f332abe7d35755903dd9a2d06b5fb3bf7d650bb67ffbeb3c76c9d694d6d65391",
+    "prepare.py": "6a9ef05a8bb46a18a3f6cc035bb55fb446753d998d4eee1db92d28fbd0ef0de0",
+    "train.py": "f32cf59e7fe77ef854de7ae041253bd442e661185c9c9aa36f822e3e91cd09d0"
+  },
+  "folds": {
+    "fish": [
+      {
+        "fold": "unseen_perturbation",
+        "h1": "bc55b6fafee9a12bfe7181b84ab161cb7246868a3e7891a017fd4b18282f7ba5",
+        "seed": 20261203,
+        "steps": 2592,
+        "train_pairs": 27,
+        "test_pairs": 7,
+        "scoring_genes": 154,
+        "train_groups": 27,
+        "seconds": 213.3583891862072,
+        "loss_weights": [
+          1.0,
+          0.04,
+          0.05,
+          0.015,
+          0.05
+        ],
+        "checks": {
+          "local_support": true,
+          "empty_support": true,
+          "analytic_uot": true,
+          "synthetic_three_head_gradients": true,
+          "real_dynamic_position_mass_masks": false,
+          "empty_graph_flow_equivalent": true,
+          "deg_direction_check": true,
+          "first_batch_G1_to_G5_gradient_norms": [
+            0.19516146183013916,
+            814.9442749023438,
+            0.5379424095153809,
+            1.1863138675689697,
+            8.326463216690172e-07
+          ],
+          "initial_G2_to_action_grad_norm": 0.0,
+          "second_update_action_grad_norm": 0.00011054010246880352
+        },
+        "weights_sha256": "9f921d6e7e28ff57039e26c70f39ede33086ff1aa66475eb49dc0672065af811",
+        "replay_max_abs": 0.0,
+        "train_source_centers_per_epoch": 1708,
+        "matched_manifest_sha256": "184cd3c1737fc3db1edf72dc89551eb380ce6d5fe0071731e27adf150755e09e",
+        "profile_sha256": "2a8ad5ed13a8d871ea1328dc60019cdb99c692f6536b17d26da7845159973f9d"
+      }
+    ],
+    "pmap": [
+      {
+        "fold": "held_mouse_1",
+        "h1": "bc55b6fafee9a12bfe7181b84ab161cb7246868a3e7891a017fd4b18282f7ba5",
+        "seed": 20261203,
+        "steps": 48,
+        "train_pairs": 3,
+        "test_pairs": 4,
+        "scoring_genes": 512,
+        "train_groups": 2,
+        "seconds": 12.66722843889147,
+        "loss_weights": [
+          1.0,
+          0.04,
+          0.05,
+          0.015,
+          0.05
+        ],
+        "checks": {
+          "local_support": true,
+          "empty_support": true,
+          "analytic_uot": true,
+          "synthetic_three_head_gradients": true,
+          "real_dynamic_position_mass_masks": false,
+          "empty_graph_flow_equivalent": true,
+          "deg_direction_check": true,
+          "first_batch_G1_to_G5_gradient_norms": [
+            0.3244151473045349,
+            649.88134765625,
+            0.6226045489311218,
+            0.6748760342597961,
+            2.691944928301382e-06
+          ],
+          "initial_G2_to_action_grad_norm": 0.0,
+          "second_update_action_grad_norm": 0.0007521628285758197
+        },
+        "weights_sha256": "e85d02412f0e5a19c49f39517932d56566b5c072cc92bfad1d0c2a5d89d7526b",
+        "replay_max_abs": 0.0,
+        "train_source_centers_per_epoch": 252,
+        "matched_manifest_sha256": "03a34917a96d6678c8ff55878c19efb0f534816b7d56c1ff211cba854c2d4acd",
+        "profile_sha256": "d8bb5042bc23394d8246db27bd2a096cf4ee4a98ad9da640a027fcc854ff0e55"
+      },
+      {
+        "fold": "held_mouse_2",
+        "h1": "bc55b6fafee9a12bfe7181b84ab161cb7246868a3e7891a017fd4b18282f7ba5",
+        "seed": 20261204,
+        "steps": 48,
+        "train_pairs": 6,
+        "test_pairs": 1,
+        "scoring_genes": 512,
+        "train_groups": 2,
+        "seconds": 25.166577893774956,
+        "loss_weights": [
+          1.0,
+          0.04,
+          0.05,
+          0.015,
+          0.05
+        ],
+        "checks": {
+          "local_support": true,
+          "empty_support": true,
+          "analytic_uot": true,
+          "synthetic_three_head_gradients": true,
+          "real_dynamic_position_mass_masks": false,
+          "empty_graph_flow_equivalent": true,
+          "deg_direction_check": true,
+          "first_batch_G1_to_G5_gradient_norms": [
+            0.2767104208469391,
+            1023.7721557617188,
+            0.332885205745697,
+            0.7083634734153748,
+            2.342949528610916e-06
+          ],
+          "initial_G2_to_action_grad_norm": 0.0,
+          "second_update_action_grad_norm": 0.0006134152063168585
+        },
+        "weights_sha256": "360efcf82dc1efadac80124959418c6ef1a5cacafd9dbacde13e0c52fd493770",
+        "replay_max_abs": 0.0,
+        "train_source_centers_per_epoch": 447,
+        "matched_manifest_sha256": "03a34917a96d6678c8ff55878c19efb0f534816b7d56c1ff211cba854c2d4acd",
+        "profile_sha256": "8aeb53985a5d03270cda5913a5ab7b9106d20c1fe554609dc91fa31d1bf63753"
+      },
+      {
+        "fold": "held_mouse_3",
+        "h1": "bc55b6fafee9a12bfe7181b84ab161cb7246868a3e7891a017fd4b18282f7ba5",
+        "seed": 20261205,
+        "steps": 96,
+        "train_pairs": 5,
+        "test_pairs": 2,
+        "scoring_genes": 512,
+        "train_groups": 2,
+        "seconds": 46.705016216263175,
+        "loss_weights": [
+          1.0,
+          0.04,
+          0.05,
+          0.015,
+          0.05
+        ],
+        "checks": {
+          "local_support": true,
+          "empty_support": true,
+          "analytic_uot": true,
+          "synthetic_three_head_gradients": true,
+          "real_dynamic_position_mass_masks": false,
+          "empty_graph_flow_equivalent": true,
+          "deg_direction_check": true,
+          "first_batch_G1_to_G5_gradient_norms": [
+            0.2963672876358032,
+            610.3734741210938,
+            0.6924132108688354,
+            0.547809362411499,
+            3.7478755530173657e-06
+          ],
+          "initial_G2_to_action_grad_norm": 0.0,
+          "second_update_action_grad_norm": 0.00137053313665092
+        },
+        "weights_sha256": "b0237c3499544e78778ff8ee81ef220c7aa3fdf2ad8431fcb7fb6e926f9f056f",
+        "replay_max_abs": 0.0,
+        "train_source_centers_per_epoch": 491,
+        "matched_manifest_sha256": "03a34917a96d6678c8ff55878c19efb0f534816b7d56c1ff211cba854c2d4acd",
+        "profile_sha256": "1c4acb905503b3575265b459398e2f30f6d3f342711433e59cab6fe95c7e6b17"
+      }
+    ]
+  },
+  "dynamic_position_supervision": false,
+  "dynamic_mass_supervision": false,
+  "real_local_edit_mask_available": false,
+  "action_scope": "planned population condition",
+  "target_derived_source_mask_used": false,
+  "spatial_geometry": {
+    "fish": "unavailable; empty graph",
+    "pmap": "physical source spot geometry"
+  },
+  "weights": {
+    "G1": 1,
+    "G2": 0.04,
+    "G3": 0.05,
+    "G4": 0.015,
+    "G5": 0.05
+  },
+  "G2_magnitude_coefficient": 50,
+  "baseline_and_truth_crosscheck_atol": 1e-06
+}
