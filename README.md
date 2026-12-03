@@ -26,3 +26,4 @@
 | [A7 · SCP3359 肝病端点输入](results/A7/scp3359-endpoints-2026-12-03/README.md) | 18 位供体、320,694 个肝细胞，发现与留出供体各为 10、8 位。 |
 | [H1 · Novae78 一轮正式预训练](results/H1/novae78-epoch1-2026-12-03/README.md) | 8,658 步覆盖 26,055,245 个训练细胞。13 张留出切片的核心细胞加权验证损失为 1.1000。 |
 | [H2 · 最终 H1 宫颈同块跨平台评测](results/H2/cervix-final-8658-2026-12-03/README.md) | 两平台各 10,000 个中心，原生面板 iLISI 为 1.0297，MMD² 为 0.3690。 |
+| [J2 · 黑色素瘤三折全中心训练](results/J2/novae-icb-fullcoverage-2026-12-03/README.md) | 三折各 12 轮，全中心覆盖、患者等权。336 个基因的患者平均 RMSE 为 0.1690。 |

@@ -1,0 +1,43 @@
+{
+  "status": "passed",
+  "folds": 3,
+  "pairs": 4,
+  "genes": 336,
+  "patient_macro": {
+    "rmse": 0.16904572397470474,
+    "unchanged_rmse": 0.10893166934450467,
+    "pcc_delta_50": 0.47167606609663326,
+    "diracc_50": 0.63,
+    "pcc_delta_200": 0.37033701440419126,
+    "diracc_200": 0.5633333333333334
+  },
+  "membership_sha": "4dfb6779aecb5774150a06451fd32a0fe403e2119fbdb41f6a4fbfd016330205",
+  "masks_sha": "de896e569587c8f8931ab2c9d4c5702e5916280103bad6cc3d16c8f8a77e2c1b",
+  "epochs_per_fold": 12,
+  "fold_epochs_validated": 36,
+  "patient_weight_per_epoch": 0.5,
+  "fold_protocol": [
+    {
+      "fold": 1,
+      "centers_per_epoch": 39280,
+      "updates_per_epoch": 1228,
+      "total_updates": 14736,
+      "seed": 20261204
+    },
+    {
+      "fold": 2,
+      "centers_per_epoch": 36753,
+      "updates_per_epoch": 1149,
+      "total_updates": 13788,
+      "seed": 20261205
+    },
+    {
+      "fold": 3,
+      "centers_per_epoch": 62257,
+      "updates_per_epoch": 1946,
+      "total_updates": 23352,
+      "seed": 20261206
+    }
+  ],
+  "metrics_recomputed_from_heldout_pairs": true
+}

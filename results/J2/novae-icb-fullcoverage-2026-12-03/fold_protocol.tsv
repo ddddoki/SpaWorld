@@ -1,0 +1,4 @@
+fold	centers_per_epoch	updates_per_epoch	total_updates	seed
+1	39280	1228	14736	20261204
+2	36753	1149	13788	20261205
+3	62257	1946	23352	20261206
