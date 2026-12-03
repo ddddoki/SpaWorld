@@ -21,3 +21,6 @@
 | [H2/K7 · 第 4,800 步预检](results/H2/step4800-panel-2026-12-03/README.md) | 13 张验证切片，26 个块，39,206 个核心细胞；配对评估半 panel 下的表示与重建。 |
 | [B7 · 临床患者留出预检](results/B7/icb-patient-folds-2026-12-03/README.md) | 5 名患者、7 条配对，3 个黑色素瘤折和 2 个乳腺癌探索折。 |
 | [J2 · Novae + PerturbMLP 黑色素瘤三折](results/J2/novae-icb-2026-12-03/README.md) | 3 名留出患者、4 条配对，336 个共同基因。患者等权 RMSE 为 0.1142。 |
+| [H2 · 宫颈跨平台评测输入](results/H2/cervix-inputs-2026-12-03/README.md) | 原生面板各 10,000 个评分中心，共同面板 4,952 个基因。 |
+| [H3 · 黑色素瘤三折数据输入](results/H3/melanoma-inputs-2026-12-03/README.md) | 7 个样本、164,364 个观测，三折均保留 336 个共同评分基因。 |
+| [A7 · SCP3359 肝病端点输入](results/A7/scp3359-endpoints-2026-12-03/README.md) | 18 位供体、320,694 个肝细胞，发现与留出供体各为 10、8 位。 |

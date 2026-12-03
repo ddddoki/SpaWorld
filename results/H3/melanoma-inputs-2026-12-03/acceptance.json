@@ -1,0 +1,37 @@
+{
+  "h3_folds": [
+    {
+      "fold": "melanoma_primary_1",
+      "train_pairs": 2,
+      "test_pairs": 2,
+      "panel": 360,
+      "score": 336,
+      "mapped": 360,
+      "mapped_score": 336
+    },
+    {
+      "fold": "melanoma_primary_2",
+      "train_pairs": 3,
+      "test_pairs": 1,
+      "panel": 336,
+      "score": 336,
+      "mapped": 336,
+      "mapped_score": 336
+    },
+    {
+      "fold": "melanoma_primary_3",
+      "train_pairs": 3,
+      "test_pairs": 1,
+      "panel": 336,
+      "score": 336,
+      "mapped": 336,
+      "mapped_score": 336
+    }
+  ],
+  "h3_observations": 164364,
+  "h3_samples": 7,
+  "checked_sample_folds": 21,
+  "max_moment_abs_error": 8.72510819149852e-09,
+  "vocab": "30adca9bcaa75ec8ebfdf8f25bb544d8aa152ea8db1510b2ca3c944c2f6a54fb",
+  "reference_sha256": "ce92d44555947c177c93f90daa22f4fd5b13d48292bd84252d42c74ed410a81b"
+}

@@ -1,0 +1,7 @@
+sample	reference	centers
+atera-wta-ff-human-breast-cancer	Azimuth	469395
+atera-wta-ff-human-crc	Azimuth	420414
+atera-wta-ff-human-nd-brain	Azimuth	86694
+atera-wta-ffpe-human-breast-cancer	10x custom	170037
+atera-wta-ffpe-human-cervical-cancer	10x custom	715412
+atera-wta-ffpe-human-nd-kidney	Azimuth	382277

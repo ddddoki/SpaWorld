@@ -1,0 +1,40 @@
+{
+  "donors": 18,
+  "cells": 723466,
+  "hepatocytes": 320694,
+  "mapped": [
+    476
+  ],
+  "zero_depth": 2,
+  "discovery": 10,
+  "holdout": 8,
+  "h1_liver_train": 6,
+  "unknown_h1_liver_donor": 4,
+  "eligible_hepatocytes": 320694,
+  "groups": {
+    "control_discovery": {
+      "donors": 5,
+      "cells": 185309,
+      "hepatocytes": 113241
+    },
+    "control_holdout": {
+      "donors": 4,
+      "cells": 137577,
+      "hepatocytes": 79496
+    },
+    "mash_holdout": {
+      "donors": 4,
+      "cells": 154046,
+      "hepatocytes": 59810
+    },
+    "mash_discovery": {
+      "donors": 5,
+      "cells": 246534,
+      "hepatocytes": 68147
+    }
+  },
+  "native_smoke_centers": 144,
+  "checkpoint_step": 4800,
+  "checkpoint": "d06e70f991ff5078eb98c095203446f9e6fc4c96dac826e4699dbf4d877b2617",
+  "vocab": "30adca9bcaa75ec8ebfdf8f25bb544d8aa152ea8db1510b2ca3c944c2f6a54fb"
+}

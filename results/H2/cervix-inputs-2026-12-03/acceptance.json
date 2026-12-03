@@ -1,0 +1,11 @@
+{
+  "shared": 4952,
+  "native_smoke_centers": 16,
+  "shared_smoke_centers": 16,
+  "embedding_width": 128,
+  "reference_centers": 2244229,
+  "checkpoint_step": 4800,
+  "checkpoint": "d06e70f991ff5078eb98c095203446f9e6fc4c96dac826e4699dbf4d877b2617",
+  "vocab": "30adca9bcaa75ec8ebfdf8f25bb544d8aa152ea8db1510b2ca3c944c2f6a54fb",
+  "reference_sha256": "ce92d44555947c177c93f90daa22f4fd5b13d48292bd84252d42c74ed410a81b"
+}

@@ -1,0 +1,4 @@
+fold	train_pairs	test_pairs	panel	score	mapped	mapped_score
+melanoma_primary_1	2	2	360	336	360	336
+melanoma_primary_2	3	1	336	336	336	336
+melanoma_primary_3	3	1	336	336	336	336

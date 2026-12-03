@@ -1,0 +1,5 @@
+condition	split	donors	cells	hepatocytes
+control	discovery	5	185309	113241
+control	holdout	4	137577	79496
+mash	discovery	5	246534	68147
+mash	holdout	4	154046	59810
