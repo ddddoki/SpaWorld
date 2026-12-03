@@ -1,0 +1,4 @@
+sample	chip	paper_chip_number	sections_in_paper	rows	genes	guide_features	reported_barcode_positive	all_native_guide_positive	single_guide	multiple_guides	guide_undetected	um_per_grid	empty_zero_placeholders	gene_summary_wraps
+GSM8449354	C02943C3	1	2 from mouse 1	39862	26262	18	176	176	165	11	39686	0.5	0	21
+GSM9659883	B03018A2	2	1 each from mouse 2, 3	123921	28443	18	4257	4257	3203	1054	119664	0.5	832	448
+GSM9659884	A03599E2	3	2 from mouse 4	65992	22847	18	322	322	301	21	65670	0.5	1431	10

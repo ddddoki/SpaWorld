@@ -1,0 +1,107 @@
+{
+  "all_h5ad_reopened": true,
+  "images_verified_against_author_md5": 8,
+  "physical_fish_scale": false,
+  "visium_imaging_alignment": false,
+  "polygons": {
+    "files": 82,
+    "features": 4067,
+    "geometry_types": {
+      "Polygon": 4038,
+      "MultiPolygon": 27,
+      "LineString": 2
+    },
+    "valid": 4067,
+    "named": 4020,
+    "native_unit": "imaging pixels",
+    "verified_transform_to_visium": false
+  },
+  "source_manifest_sha256": "70e3ba9949b1a7e34bbd9219ca9531b491d70fd229d9aeb02ec6a75d5dbac379",
+  "reused_manifest_sha256": "83bec84d192aefb2dd088c01a223eaf28f9f96c58e4cd422f2a9734727db5fa6",
+  "split_manifest_sha256": "d44ff2a93137cc1545916d59860594aae659094726230c396ce8e99b9597b76b",
+  "stage": "A4",
+  "raw_dataset_versions": [
+    "Perturb-FISH / BIL ace-gem-get (local working H5AD)",
+    "GSE193460",
+    "S-BIAD267",
+    "GSE274447"
+  ],
+  "h1_vocab_sha256": "30adca9bcaa75ec8ebfdf8f25bb544d8aa152ea8db1510b2ca3c944c2f6a54fb",
+  "h1_common": {
+    "fish": 154,
+    "pmap": 4913,
+    "stereo": 4700
+  },
+  "matrices": [
+    {
+      "sample": "Perturb-FISH",
+      "sha256": "c265141ebf2e2f7a6b69d42e2fd84abbc65f7e2fa107b81fc7b077df29c61c1d"
+    },
+    {
+      "sample": "GSM5808054",
+      "sha256": "8a6bcce60664b94caabc4ec115d332c72fb900aa7420daf4b9c5fd62c2d6fa40"
+    },
+    {
+      "sample": "GSM5808055",
+      "sha256": "e1da498fa30f1c42899d34fcbcd186d0f589e28eaa78471899ef10559241da0b"
+    },
+    {
+      "sample": "GSM5808056",
+      "sha256": "da7cfdf04a90384a6e6b28a2daffb2fca67454365a420f603ea4159e034042d5"
+    },
+    {
+      "sample": "GSM5808057",
+      "sha256": "0ba704598d9f030d15b529c275370b52c8e4ffd6361c941c502b6bccf5ceb919"
+    },
+    {
+      "sample": "GSM8449354",
+      "sha256": "cf2a89e78bfe0ad7ceebbd636b18483dd9261d26cdfa6732a31ca4ce456136fe"
+    },
+    {
+      "sample": "GSM9659883",
+      "sha256": "82a1710c7a4d9af21b9d5fffdf6c09ab2bff6b1e2a73acc800a2f861b2d5a341"
+    },
+    {
+      "sample": "GSM9659884",
+      "sha256": "0c0445a87cdc79e76b848c8281e6ecd0b2187e56c172b319fdaf557c60b723f7"
+    }
+  ],
+  "segmentation_tables": [
+    {
+      "frame": "KP4_lobe1/Lymphoid",
+      "seg_sha256": "7f4e1590a1f3822b6b9abae7fffc28f2bd209cdf8022bd42c3e143424d46ddc9",
+      "boundary_sha256": "8179ded8fb69cc0cc01030d868af33b27e8e1619dec47055af48c162e474553d",
+      "prepared_sha256": "2b3aefe1cf03203cb5c4d54323a54eec6e3d96f9137a35aefaa87e30351fe202"
+    },
+    {
+      "frame": "KP4_lobe1/Myeloid",
+      "seg_sha256": "73beefe12e57e8b50544dd870de0e70d7619d7c98d35af76f3f31311903526f6",
+      "boundary_sha256": "4a95f0881a20ddcea072c997303d33eaac8ba9478e7689b57d8f99c8e59e626c",
+      "prepared_sha256": "74b1fe725cf624e1763d0bd4832533a69f00db7cdd6bb53340685975c52724c2"
+    },
+    {
+      "frame": "KP4_lobe3/Lymphoid",
+      "seg_sha256": "a84d65cb14c4e97253d47a70d97a07a2d9fe128e804065af39cadc9123a871eb",
+      "boundary_sha256": "1526ed09cbb417d1ecd6a4fd3efd847ba6170ee7539afd4a689f0684dd2c988e",
+      "prepared_sha256": "f7ef951aa738b12022f80e45099d82e2734e70620ef6e68b1aeea2c7ea96247e"
+    },
+    {
+      "frame": "KP4_lobe3/Myeloid",
+      "seg_sha256": "4efe86e6bce5e3fd7eb853a24751451ff2aebd1159bd628412bd748029cc40ed",
+      "boundary_sha256": "f28a1048c17bb373c235cc5d02057d918bb7613362224881c6a7a27aaa5329e2",
+      "prepared_sha256": "472aee91cd3d9769022758d4601ffde37740f7cbaf8027978ecd79d9c5935717"
+    },
+    {
+      "frame": "KP5_lobe1/Lymphoid",
+      "seg_sha256": "e989696916f9d4ad51ee3086926528c0f5d90e90440d31056824f011a704505a",
+      "boundary_sha256": "27cae14907f5b23e9c5060a0d0400b24226337eb7088f9bc905d2d0d2d648d23",
+      "prepared_sha256": "abd8bf8ab4a4a3ab8d556a24683961712d49e334badb4895f0d959fc0f0a530b"
+    },
+    {
+      "frame": "KP5_lobe1/Myeloid",
+      "seg_sha256": "d49a13efd6edadf44e398fd2d701f4b5dd4f2bd4be878524bb9534ae8b026bbd",
+      "boundary_sha256": "4e68925b8cfd68ecd8a0ea45fce138d4f0507483fddca336bd16d8245097e238",
+      "prepared_sha256": "1f6f43310c1a969950aeee51310694cd428365da7f524628da4106323386c12f"
+    }
+  ]
+}

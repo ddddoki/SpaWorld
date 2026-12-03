@@ -1,0 +1,7 @@
+frame	rows	inside_one	overlapping	outside	author_code_and_gene_columns_present	author_gene_and_procode	features_with_unique_code_mapping
+KP4_lobe1/Lymphoid	262747	124290	11389	127068	True	31572	151
+KP4_lobe1/Myeloid	298569	129275	11551	157743	True	32829	134
+KP4_lobe3/Lymphoid	29141	16611	1156	11374	True	2219	14
+KP4_lobe3/Myeloid	32464	17476	1251	13737	True	2305	13
+KP5_lobe1/Lymphoid	264973	40695	3420	220858	True	11069	74
+KP5_lobe1/Myeloid	309299	43629	3530	262140	False	0	0

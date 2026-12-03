@@ -28,3 +28,4 @@
 | [H2 · 最终 H1 宫颈同块跨平台评测](results/H2/cervix-final-8658-2026-12-03/README.md) | 两平台各 10,000 个中心，原生面板 iLISI 为 1.0297，MMD² 为 0.3690。 |
 | [J2 · 黑色素瘤三折全中心训练](results/J2/novae-icb-fullcoverage-2026-12-03/README.md) | 三折各 12 轮，全中心覆盖、患者等权。336 个基因的患者平均 RMSE 为 0.1690。 |
 | [H3 · 四套基准首轮表达预测](results/H3/four-benchmark-pilot-2026-12-03/README.md) | 四项主实验、三项补充实验，12 次微调及 34 条留出预测均已复算。MOSTA 单时点优于两项简单基线，黑色素瘤长随访出现外推失稳。 |
+| [A4 · Bench 1 原位扰动数据准备](results/A4/bench1-spatial-inputs-2026-12-03/README.md) | 8 个计数矩阵。Perturb-FISH 含 154,418 个细胞，Perturb-Map 核对 6,363 个注释点位，外部验证集含 229,775 个细胞。 |
