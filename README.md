@@ -41,3 +41,5 @@
 | [J2 · 蓝图预训练编码器基线](results/J2/blueprint-baselines-2026-12-04/README.md) | 收录冻结 TERRA、Novae 和 CellWorld 的已验收结果，逐折保留输入覆盖与权重校验。 |
 | [J3 · 蓝图空间动力学基线](results/J3/blueprint-baselines-2026-12-04/README.md) | 收录动作条件 moscot 与 NRDO 启发的反应扩散对照。 |
 | [J4 · 蓝图图生成与传输基线](results/J4/blueprint-baselines-2026-12-04/README.md) | 收录 Graph Transformer + DDPM 和标准 OT-CFM 项目实现的已验收划分。 |
+| [H3 · SpaWorld 四个基准的冻结检验](results/H3/paused-checkpoints-2026-12-04/README.md) | 9/10 个划分已有分数。Bench 1 和 Bench 3 各折完成 12 轮，MOSTA 为第 6 轮，SCP3359 肝病外部检验为第 5 轮。 |
+| [J6 · 十种 baseline 的冻结检验](results/J6/paused-checkpoints-2026-12-04/README.md) | 共 43 份逐折评分，包括此前完成的 40 份，以及暂停后用现有检查点评估的 3 份。各方法采用本项目的适配配置。 |

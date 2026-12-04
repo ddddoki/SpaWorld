@@ -1,0 +1,32 @@
+{
+  "kind": "heldout_evaluation_at_user_pause",
+  "task": "H3",
+  "release": "Novae78 fourbench 2026-12-04",
+  "paused_utc": "2026-12-04T04:36:27.625571+00:00",
+  "verified_utc": "2026-12-04T05:01:40.560696+00:00",
+  "h1_reference_sha256": "bc55b6fafee9a12bfe7181b84ab161cb7246868a3e7891a017fd4b18282f7ba5",
+  "evaluation_optimizer_updates": 0,
+  "scored_folds": 9,
+  "additional_scores": 2,
+  "checkpoint_epochs": {
+    "12": 7,
+    "6": 1,
+    "5": 1
+  },
+  "source_evaluator_sha256": "86a95cfb50898f959a85bef894790feead8537e4a9f126edec3c3c419237c141",
+  "frozen_evaluator_sha256": "677543ebd1d5b043d9744857818f78d7557f57c17b7ad38ca4771cd290533aee",
+  "checks": [
+    "Checkpoint digest checked during frozen inference, or independently verified against the saved artifact for prior scores.",
+    "split identity and held-out unit multiplicities verified",
+    "metric ranges and finite observed values verified",
+    "existing accepted B1/B3 SpaWorld summaries reproduced",
+    "held-out outcomes accessed for this interim evaluation"
+  ],
+  "files": {
+    "coverage.tsv": "8f84bba69e1acd09cf773443a8a448aaaf848ff7073f5d2b73ff0d965f033ab3",
+    "effects.png": "8c549c23fca1ad8b6444679c990f6a0d9ec7331069ba39ee33410624f1b8ccb2",
+    "folds.tsv": "b222843678df27b07a7e0a6df06e52e7b2aef8b0b89e47892f5fc2108ae25764",
+    "README.md": "4f0a27d9a75469a951dee05fd9eeef9aa87ecbb6673995024cd7a1359166624f",
+    "scores.tsv": "dabaae9eb85c88d5d13280444fd168b6ffdbb87c822b780554a2e3f0495f7865"
+  }
+}
