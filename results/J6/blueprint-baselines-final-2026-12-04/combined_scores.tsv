@@ -1,0 +1,507 @@
+task	assay	method	contrast	analysis	family	metric	value	biological_units	unit_kind	source_donors	target_donors
+J1	fish	GEARS	fish	primary	expression_effect	PCC_delta_50	0.14780889755325805	7	held-out perturbations		
+J1	fish	GEARS	fish	primary	expression_effect	DirAcc_delta_50	0.5257142857142857	7	held-out perturbations		
+J1	fish	CPA	fish	primary	expression_effect	PCC_delta_50	0.09602793873419047	7	held-out perturbations		
+J1	fish	CPA	fish	primary	expression_effect	DirAcc_delta_50	0.5771428571428572	7	held-out perturbations		
+J1	fish	CellOT	fish	primary	expression_effect	PCC_delta_50	-0.019382241659256543	7	held-out perturbations		
+J1	fish	CellOT	fish	primary	expression_effect	DirAcc_delta_50	0.54	7	held-out perturbations		
+J1	pmap	GEARS	pmap	primary	expression_effect	PCC_delta_50	0.04265078287600236	3	held-out mice		
+J1	pmap	GEARS	pmap	primary	expression_effect	DirAcc_delta_50	0.5033333333333333	3	held-out mice		
+J1	pmap	GEARS	pmap	primary	expression_effect	PCC_delta_200	0.0197033200749979	3	held-out mice		
+J1	pmap	GEARS	pmap	primary	expression_effect	DirAcc_delta_200	0.48458333333333337	3	held-out mice		
+J1	pmap	GEARS	pmap	primary	spatial_structure	Moran_agreement_component	0.8895684978391419	3	held-out mice		
+J1	pmap	GEARS	pmap	primary	spatial_structure	LR_CoLoc_F1	0.3417394009499273	3	held-out mice		
+J1	pmap	CPA	pmap	primary	expression_effect	PCC_delta_50	0.2723641822388014	3	held-out mice		
+J1	pmap	CPA	pmap	primary	expression_effect	DirAcc_delta_50	0.6533333333333333	3	held-out mice		
+J1	pmap	CPA	pmap	primary	expression_effect	PCC_delta_200	0.2561339874660647	3	held-out mice		
+J1	pmap	CPA	pmap	primary	expression_effect	DirAcc_delta_200	0.5679166666666667	3	held-out mice		
+J1	pmap	CPA	pmap	primary	spatial_structure	Moran_agreement_component	0.8757670340074201	3	held-out mice		
+J1	pmap	CPA	pmap	primary	spatial_structure	LR_CoLoc_F1	0.5992063492063492	3	held-out mice		
+J1	pmap	CellOT	pmap	primary	expression_effect	PCC_delta_50	0.1474681780349895	3	held-out mice		
+J1	pmap	CellOT	pmap	primary	expression_effect	DirAcc_delta_50	0.5	3	held-out mice		
+J1	pmap	CellOT	pmap	primary	expression_effect	PCC_delta_200	0.060500856311271965	3	held-out mice		
+J1	pmap	CellOT	pmap	primary	expression_effect	DirAcc_delta_200	0.4920833333333334	3	held-out mice		
+J1	pmap	CellOT	pmap	primary	spatial_structure	Moran_agreement_component	0.7702584625652681	3	held-out mice		
+J1	pmap	CellOT	pmap	primary	spatial_structure	LR_CoLoc_F1	0.3586787639032221	3	held-out mice		
+J2	fish	CellWorld	fish	primary	expression_effect	PCC_delta_50	0.14929015158562073	7	held-out perturbations		
+J2	fish	CellWorld	fish	primary	expression_effect	DirAcc_delta_50	0.5514285714285714	7	held-out perturbations		
+J2	pmap	TERRA	pmap	primary	expression_effect	PCC_delta_50	0.8222460940518291	3	held-out mice		
+J2	pmap	TERRA	pmap	primary	expression_effect	DirAcc_delta_50	0.895	3	held-out mice		
+J2	pmap	TERRA	pmap	primary	expression_effect	PCC_delta_200	0.7787247158454546	3	held-out mice		
+J2	pmap	TERRA	pmap	primary	expression_effect	DirAcc_delta_200	0.7404166666666666	3	held-out mice		
+J2	pmap	TERRA	pmap	primary	spatial_structure	Moran_agreement_component	0.8842316358566086	3	held-out mice		
+J2	pmap	TERRA	pmap	primary	spatial_structure	LR_CoLoc_F1	0.5607769423558896	3	held-out mice		
+J2	pmap	Novae	pmap	primary	expression_effect	PCC_delta_50	0.8110671912295776	3	held-out mice		
+J2	pmap	Novae	pmap	primary	expression_effect	DirAcc_delta_50	0.9	3	held-out mice		
+J2	pmap	Novae	pmap	primary	expression_effect	PCC_delta_200	0.7599433363043652	3	held-out mice		
+J2	pmap	Novae	pmap	primary	expression_effect	DirAcc_delta_200	0.7454166666666667	3	held-out mice		
+J2	pmap	Novae	pmap	primary	spatial_structure	Moran_agreement_component	0.8814378098536833	3	held-out mice		
+J2	pmap	Novae	pmap	primary	spatial_structure	LR_CoLoc_F1	0.5575088438629965	3	held-out mice		
+J2	pmap	CellWorld	pmap	primary	expression_effect	PCC_delta_50	0.8099695445989114	3	held-out mice		
+J2	pmap	CellWorld	pmap	primary	expression_effect	DirAcc_delta_50	0.8983333333333333	3	held-out mice		
+J2	pmap	CellWorld	pmap	primary	expression_effect	PCC_delta_200	0.7606404217929206	3	held-out mice		
+J2	pmap	CellWorld	pmap	primary	expression_effect	DirAcc_delta_200	0.7566666666666667	3	held-out mice		
+J2	pmap	CellWorld	pmap	primary	spatial_structure	Moran_agreement_component	0.8861697965725086	3	held-out mice		
+J2	pmap	CellWorld	pmap	primary	spatial_structure	LR_CoLoc_F1	0.5525155481295831	3	held-out mice		
+J2	development	TERRA	hold_E11.5	primary	expression_effect	PCC_delta_50	0.7149004339731492	1	developmental contrasts		
+J2	development	TERRA	hold_E11.5	primary	expression_effect	DirAcc_delta_50	0.82	1	developmental contrasts		
+J2	development	TERRA	hold_E11.5	primary	expression_effect	PCC_delta_200	0.6496906885386565	1	developmental contrasts		
+J2	development	TERRA	hold_E11.5	primary	expression_effect	DirAcc_delta_200	0.8	1	developmental contrasts		
+J2	development	TERRA	hold_E11.5	primary	composition_and_mass	JSD_target	0.36808691566816276	1	developmental contrasts		
+J2	development	TERRA	hold_E11.5	primary	spatial_structure	Moran_agreement_component	0.9149652086776169	1	developmental contrasts		
+J2	development	TERRA	hold_E11.5	primary	spatial_structure	LR_CoLoc_F1	0.7586206896551724	1	developmental contrasts		
+J2	development	TERRA	rollout_E9.5_T1	rollout	expression_effect	PCC_delta_50	0.27093289438829954	1	developmental contrasts		
+J2	development	TERRA	rollout_E9.5_T1	rollout	expression_effect	DirAcc_delta_50	0.62	1	developmental contrasts		
+J2	development	TERRA	rollout_E9.5_T1	rollout	expression_effect	PCC_delta_200	0.1969552619000229	1	developmental contrasts		
+J2	development	TERRA	rollout_E9.5_T1	rollout	expression_effect	DirAcc_delta_200	0.68	1	developmental contrasts		
+J2	development	TERRA	rollout_E9.5_T1	rollout	composition_and_mass	JSD_target	0.4063627133982924	1	developmental contrasts		
+J2	development	TERRA	rollout_E9.5_T1	rollout	spatial_structure	Moran_agreement_component	0.9426227972739434	1	developmental contrasts		
+J2	development	TERRA	rollout_E9.5_T1	rollout	spatial_structure	LR_CoLoc_F1	0.6428571428571429	1	developmental contrasts		
+J2	development	TERRA	rollout_E9.5_T1	rollout	dynamical_stability	rollout_expression_JSD	0.03002334981211925	1	developmental contrasts		
+J2	development	TERRA	rollout_E9.5_T2	rollout	expression_effect	PCC_delta_50	-0.022587128154041205	1	developmental contrasts		
+J2	development	TERRA	rollout_E9.5_T2	rollout	expression_effect	DirAcc_delta_50	0.62	1	developmental contrasts		
+J2	development	TERRA	rollout_E9.5_T2	rollout	expression_effect	PCC_delta_200	0.1098908208920758	1	developmental contrasts		
+J2	development	TERRA	rollout_E9.5_T2	rollout	expression_effect	DirAcc_delta_200	0.66	1	developmental contrasts		
+J2	development	TERRA	rollout_E9.5_T2	rollout	composition_and_mass	JSD_target	0.38915726621993046	1	developmental contrasts		
+J2	development	TERRA	rollout_E9.5_T2	rollout	spatial_structure	Moran_agreement_component	0.9320009255840587	1	developmental contrasts		
+J2	development	TERRA	rollout_E9.5_T2	rollout	spatial_structure	LR_CoLoc_F1	0.5714285714285714	1	developmental contrasts		
+J2	development	TERRA	rollout_E9.5_T2	rollout	dynamical_stability	rollout_expression_JSD	0.050289329846580876	1	developmental contrasts		
+J2	development	TERRA	rollout_E9.5_T3	rollout	expression_effect	PCC_delta_50	0.69980743973952	1	developmental contrasts		
+J2	development	TERRA	rollout_E9.5_T3	rollout	expression_effect	DirAcc_delta_50	0.78	1	developmental contrasts		
+J2	development	TERRA	rollout_E9.5_T3	rollout	expression_effect	PCC_delta_200	0.6882366642888879	1	developmental contrasts		
+J2	development	TERRA	rollout_E9.5_T3	rollout	expression_effect	DirAcc_delta_200	0.735	1	developmental contrasts		
+J2	development	TERRA	rollout_E9.5_T3	rollout	composition_and_mass	JSD_target	0.5092395553342332	1	developmental contrasts		
+J2	development	TERRA	rollout_E9.5_T3	rollout	spatial_structure	Moran_agreement_component	0.9197279772009984	1	developmental contrasts		
+J2	development	TERRA	rollout_E9.5_T3	rollout	spatial_structure	LR_CoLoc_F1	0.7647058823529411	1	developmental contrasts		
+J2	development	TERRA	rollout_E9.5_T3	rollout	dynamical_stability	RolloutDiv_T3	0.01462749957501562	1	developmental contrasts		
+J2	development	TERRA	rollout_E9.5_T3	rollout	dynamical_stability	rollout_expression_JSD	0.05927834896215049	1	developmental contrasts		
+J2	development	TERRA	rollout_E9.5_T4	rollout	expression_effect	PCC_delta_50	0.7204074188908319	1	developmental contrasts		
+J2	development	TERRA	rollout_E9.5_T4	rollout	expression_effect	DirAcc_delta_50	0.84	1	developmental contrasts		
+J2	development	TERRA	rollout_E9.5_T4	rollout	expression_effect	PCC_delta_200	0.679291749671331	1	developmental contrasts		
+J2	development	TERRA	rollout_E9.5_T4	rollout	expression_effect	DirAcc_delta_200	0.715	1	developmental contrasts		
+J2	development	TERRA	rollout_E9.5_T4	rollout	composition_and_mass	JSD_target	0.5274468634733585	1	developmental contrasts		
+J2	development	TERRA	rollout_E9.5_T4	rollout	spatial_structure	Moran_agreement_component	0.9436523940003801	1	developmental contrasts		
+J2	development	TERRA	rollout_E9.5_T4	rollout	spatial_structure	LR_CoLoc_F1	0.6666666666666666	1	developmental contrasts		
+J2	development	TERRA	rollout_E9.5_T4	rollout	dynamical_stability	RolloutDiv_T4	0.013059081315886257	1	developmental contrasts		
+J2	development	TERRA	rollout_E9.5_T4	rollout	dynamical_stability	rollout_expression_JSD	0.06920059375977802	1	developmental contrasts		
+J2	development	Novae	hold_E11.5	primary	expression_effect	PCC_delta_50	-0.018131744238200524	1	developmental contrasts		
+J2	development	Novae	hold_E11.5	primary	expression_effect	DirAcc_delta_50	0.56	1	developmental contrasts		
+J2	development	Novae	hold_E11.5	primary	expression_effect	PCC_delta_200	-0.09173525210905785	1	developmental contrasts		
+J2	development	Novae	hold_E11.5	primary	expression_effect	DirAcc_delta_200	0.51	1	developmental contrasts		
+J2	development	Novae	hold_E11.5	primary	composition_and_mass	JSD_target	0.36808691566816276	1	developmental contrasts		
+J2	development	Novae	hold_E11.5	primary	spatial_structure	Moran_agreement_component	0.9223419634685086	1	developmental contrasts		
+J2	development	Novae	hold_E11.5	primary	spatial_structure	LR_CoLoc_F1	0.6896551724137931	1	developmental contrasts		
+J2	development	Novae	rollout_E9.5_T1	rollout	expression_effect	PCC_delta_50	-0.08550489995758671	1	developmental contrasts		
+J2	development	Novae	rollout_E9.5_T1	rollout	expression_effect	DirAcc_delta_50	0.6	1	developmental contrasts		
+J2	development	Novae	rollout_E9.5_T1	rollout	expression_effect	PCC_delta_200	-0.12135917861253653	1	developmental contrasts		
+J2	development	Novae	rollout_E9.5_T1	rollout	expression_effect	DirAcc_delta_200	0.51	1	developmental contrasts		
+J2	development	Novae	rollout_E9.5_T1	rollout	composition_and_mass	JSD_target	0.4063627133982924	1	developmental contrasts		
+J2	development	Novae	rollout_E9.5_T1	rollout	spatial_structure	Moran_agreement_component	0.9233357570736648	1	developmental contrasts		
+J2	development	Novae	rollout_E9.5_T1	rollout	spatial_structure	LR_CoLoc_F1	0.6428571428571429	1	developmental contrasts		
+J2	development	Novae	rollout_E9.5_T1	rollout	dynamical_stability	rollout_expression_JSD	0.020783306008513098	1	developmental contrasts		
+J2	development	Novae	rollout_E9.5_T2	rollout	expression_effect	PCC_delta_50	0.26185918285673127	1	developmental contrasts		
+J2	development	Novae	rollout_E9.5_T2	rollout	expression_effect	DirAcc_delta_50	0.68	1	developmental contrasts		
+J2	development	Novae	rollout_E9.5_T2	rollout	expression_effect	PCC_delta_200	0.2656589207438444	1	developmental contrasts		
+J2	development	Novae	rollout_E9.5_T2	rollout	expression_effect	DirAcc_delta_200	0.57	1	developmental contrasts		
+J2	development	Novae	rollout_E9.5_T2	rollout	composition_and_mass	JSD_target	0.38915726621993046	1	developmental contrasts		
+J2	development	Novae	rollout_E9.5_T2	rollout	spatial_structure	Moran_agreement_component	0.9167281858483073	1	developmental contrasts		
+J2	development	Novae	rollout_E9.5_T2	rollout	spatial_structure	LR_CoLoc_F1	0.7857142857142857	1	developmental contrasts		
+J2	development	Novae	rollout_E9.5_T2	rollout	dynamical_stability	rollout_expression_JSD	0.038163584068734095	1	developmental contrasts		
+J2	development	Novae	rollout_E9.5_T3	rollout	expression_effect	PCC_delta_50	0.30842808986799697	1	developmental contrasts		
+J2	development	Novae	rollout_E9.5_T3	rollout	expression_effect	DirAcc_delta_50	0.72	1	developmental contrasts		
+J2	development	Novae	rollout_E9.5_T3	rollout	expression_effect	PCC_delta_200	0.3527628099467689	1	developmental contrasts		
+J2	development	Novae	rollout_E9.5_T3	rollout	expression_effect	DirAcc_delta_200	0.72	1	developmental contrasts		
+J2	development	Novae	rollout_E9.5_T3	rollout	composition_and_mass	JSD_target	0.5092395553342332	1	developmental contrasts		
+J2	development	Novae	rollout_E9.5_T3	rollout	spatial_structure	Moran_agreement_component	0.9017197475478742	1	developmental contrasts		
+J2	development	Novae	rollout_E9.5_T3	rollout	spatial_structure	LR_CoLoc_F1	0.8235294117647058	1	developmental contrasts		
+J2	development	Novae	rollout_E9.5_T3	rollout	dynamical_stability	RolloutDiv_T3	0.017360676078824508	1	developmental contrasts		
+J2	development	Novae	rollout_E9.5_T3	rollout	dynamical_stability	rollout_expression_JSD	0.05550465816616211	1	developmental contrasts		
+J2	development	Novae	rollout_E9.5_T4	rollout	expression_effect	PCC_delta_50	0.1968041291213186	1	developmental contrasts		
+J2	development	Novae	rollout_E9.5_T4	rollout	expression_effect	DirAcc_delta_50	0.68	1	developmental contrasts		
+J2	development	Novae	rollout_E9.5_T4	rollout	expression_effect	PCC_delta_200	0.18033074321890036	1	developmental contrasts		
+J2	development	Novae	rollout_E9.5_T4	rollout	expression_effect	DirAcc_delta_200	0.605	1	developmental contrasts		
+J2	development	Novae	rollout_E9.5_T4	rollout	composition_and_mass	JSD_target	0.5274468634733585	1	developmental contrasts		
+J2	development	Novae	rollout_E9.5_T4	rollout	spatial_structure	Moran_agreement_component	0.8492739641521642	1	developmental contrasts		
+J2	development	Novae	rollout_E9.5_T4	rollout	spatial_structure	LR_CoLoc_F1	0.8387096774193549	1	developmental contrasts		
+J2	development	Novae	rollout_E9.5_T4	rollout	dynamical_stability	RolloutDiv_T4	0.01763348195145702	1	developmental contrasts		
+J2	development	Novae	rollout_E9.5_T4	rollout	dynamical_stability	rollout_expression_JSD	0.07368375186288416	1	developmental contrasts		
+J2	development	CellWorld	hold_E11.5	primary	expression_effect	PCC_delta_50	0.745193869544242	1	developmental contrasts		
+J2	development	CellWorld	hold_E11.5	primary	expression_effect	DirAcc_delta_50	0.88	1	developmental contrasts		
+J2	development	CellWorld	hold_E11.5	primary	expression_effect	PCC_delta_200	0.6737101462992958	1	developmental contrasts		
+J2	development	CellWorld	hold_E11.5	primary	expression_effect	DirAcc_delta_200	0.83	1	developmental contrasts		
+J2	development	CellWorld	hold_E11.5	primary	composition_and_mass	JSD_target	0.36808691566816276	1	developmental contrasts		
+J2	development	CellWorld	hold_E11.5	primary	spatial_structure	Moran_agreement_component	0.9183397650423186	1	developmental contrasts		
+J2	development	CellWorld	hold_E11.5	primary	spatial_structure	LR_CoLoc_F1	0.8	1	developmental contrasts		
+J2	development	CellWorld	rollout_E9.5_T1	rollout	expression_effect	PCC_delta_50	0.09416600581157299	1	developmental contrasts		
+J2	development	CellWorld	rollout_E9.5_T1	rollout	expression_effect	DirAcc_delta_50	0.52	1	developmental contrasts		
+J2	development	CellWorld	rollout_E9.5_T1	rollout	expression_effect	PCC_delta_200	0.08316207734218428	1	developmental contrasts		
+J2	development	CellWorld	rollout_E9.5_T1	rollout	expression_effect	DirAcc_delta_200	0.635	1	developmental contrasts		
+J2	development	CellWorld	rollout_E9.5_T1	rollout	composition_and_mass	JSD_target	0.4063627133982924	1	developmental contrasts		
+J2	development	CellWorld	rollout_E9.5_T1	rollout	spatial_structure	Moran_agreement_component	0.9430921374623967	1	developmental contrasts		
+J2	development	CellWorld	rollout_E9.5_T1	rollout	spatial_structure	LR_CoLoc_F1	0.6896551724137931	1	developmental contrasts		
+J2	development	CellWorld	rollout_E9.5_T1	rollout	dynamical_stability	rollout_expression_JSD	0.03218008250968781	1	developmental contrasts		
+J2	development	CellWorld	rollout_E9.5_T2	rollout	expression_effect	PCC_delta_50	-0.16912601219977663	1	developmental contrasts		
+J2	development	CellWorld	rollout_E9.5_T2	rollout	expression_effect	DirAcc_delta_50	0.58	1	developmental contrasts		
+J2	development	CellWorld	rollout_E9.5_T2	rollout	expression_effect	PCC_delta_200	0.021137145449368212	1	developmental contrasts		
+J2	development	CellWorld	rollout_E9.5_T2	rollout	expression_effect	DirAcc_delta_200	0.61	1	developmental contrasts		
+J2	development	CellWorld	rollout_E9.5_T2	rollout	composition_and_mass	JSD_target	0.38915726621993046	1	developmental contrasts		
+J2	development	CellWorld	rollout_E9.5_T2	rollout	spatial_structure	Moran_agreement_component	0.9365161122536951	1	developmental contrasts		
+J2	development	CellWorld	rollout_E9.5_T2	rollout	spatial_structure	LR_CoLoc_F1	0.64	1	developmental contrasts		
+J2	development	CellWorld	rollout_E9.5_T2	rollout	dynamical_stability	rollout_expression_JSD	0.04041745962904336	1	developmental contrasts		
+J2	development	CellWorld	rollout_E9.5_T3	rollout	expression_effect	PCC_delta_50	0.6998124235353421	1	developmental contrasts		
+J2	development	CellWorld	rollout_E9.5_T3	rollout	expression_effect	DirAcc_delta_50	0.78	1	developmental contrasts		
+J2	development	CellWorld	rollout_E9.5_T3	rollout	expression_effect	PCC_delta_200	0.6687065831628353	1	developmental contrasts		
+J2	development	CellWorld	rollout_E9.5_T3	rollout	expression_effect	DirAcc_delta_200	0.66	1	developmental contrasts		
+J2	development	CellWorld	rollout_E9.5_T3	rollout	composition_and_mass	JSD_target	0.5092395553342332	1	developmental contrasts		
+J2	development	CellWorld	rollout_E9.5_T3	rollout	spatial_structure	Moran_agreement_component	0.923871284050258	1	developmental contrasts		
+J2	development	CellWorld	rollout_E9.5_T3	rollout	spatial_structure	LR_CoLoc_F1	0.75	1	developmental contrasts		
+J2	development	CellWorld	rollout_E9.5_T3	rollout	dynamical_stability	RolloutDiv_T3	0.004654780746060908	1	developmental contrasts		
+J2	development	CellWorld	rollout_E9.5_T3	rollout	dynamical_stability	rollout_expression_JSD	0.04148964400180963	1	developmental contrasts		
+J2	development	CellWorld	rollout_E9.5_T4	rollout	expression_effect	PCC_delta_50	0.7672753642770165	1	developmental contrasts		
+J2	development	CellWorld	rollout_E9.5_T4	rollout	expression_effect	DirAcc_delta_50	0.84	1	developmental contrasts		
+J2	development	CellWorld	rollout_E9.5_T4	rollout	expression_effect	PCC_delta_200	0.7223116320433208	1	developmental contrasts		
+J2	development	CellWorld	rollout_E9.5_T4	rollout	expression_effect	DirAcc_delta_200	0.695	1	developmental contrasts		
+J2	development	CellWorld	rollout_E9.5_T4	rollout	composition_and_mass	JSD_target	0.5274468634733585	1	developmental contrasts		
+J2	development	CellWorld	rollout_E9.5_T4	rollout	spatial_structure	Moran_agreement_component	0.9480141407171725	1	developmental contrasts		
+J2	development	CellWorld	rollout_E9.5_T4	rollout	spatial_structure	LR_CoLoc_F1	0.7857142857142857	1	developmental contrasts		
+J2	development	CellWorld	rollout_E9.5_T4	rollout	dynamical_stability	RolloutDiv_T4	0.004153481170318922	1	developmental contrasts		
+J2	development	CellWorld	rollout_E9.5_T4	rollout	dynamical_stability	rollout_expression_JSD	0.044640526020644576	1	developmental contrasts		
+J2	clinical	TERRA	clinical	primary	expression_effect	PCC_delta_50	0.22266795692930208	3	held-out patients		
+J2	clinical	TERRA	clinical	primary	expression_effect	DirAcc_delta_50	0.5166666666666667	3	held-out patients		
+J2	clinical	TERRA	clinical	primary	expression_effect	PCC_delta_200	0.19748955724147876	3	held-out patients		
+J2	clinical	TERRA	clinical	primary	expression_effect	DirAcc_delta_200	0.5283333333333333	3	held-out patients		
+J2	clinical	TERRA	clinical	primary	spatial_structure	Moran_agreement_component	0.9375231799918442	3	held-out patients		
+J2	clinical	TERRA	clinical	primary	spatial_structure	LR_CoLoc_F1	0.8863084627790511	3	held-out patients		
+J2	clinical	Novae	clinical	primary	expression_effect	PCC_delta_50	0.41696498530728493	3	held-out patients		
+J2	clinical	Novae	clinical	primary	expression_effect	DirAcc_delta_50	0.6566666666666666	3	held-out patients		
+J2	clinical	Novae	clinical	primary	expression_effect	PCC_delta_200	0.31675260016429235	3	held-out patients		
+J2	clinical	Novae	clinical	primary	expression_effect	DirAcc_delta_200	0.6308333333333334	3	held-out patients		
+J2	clinical	Novae	clinical	primary	spatial_structure	Moran_agreement_component	0.9072764615500525	3	held-out patients		
+J2	clinical	Novae	clinical	primary	spatial_structure	LR_CoLoc_F1	0.6666474996645775	3	held-out patients		
+J2	clinical	CellWorld	clinical	primary	expression_effect	PCC_delta_50	0.2891618889140887	3	held-out patients		
+J2	clinical	CellWorld	clinical	primary	expression_effect	DirAcc_delta_50	0.58	3	held-out patients		
+J2	clinical	CellWorld	clinical	primary	expression_effect	PCC_delta_200	0.19192278029911414	3	held-out patients		
+J2	clinical	CellWorld	clinical	primary	expression_effect	DirAcc_delta_200	0.5891666666666667	3	held-out patients		
+J2	clinical	CellWorld	clinical	primary	spatial_structure	Moran_agreement_component	0.9409224735818279	3	held-out patients		
+J2	clinical	CellWorld	clinical	primary	spatial_structure	LR_CoLoc_F1	0.8516346258281743	3	held-out patients		
+J2	liver	TERRA	external_SCP3359	equal_donor_primary	expression_effect	PCC_delta_50	-0.1401278682626046	1	independent cohort contrast	9	9
+J2	liver	TERRA	external_SCP3359	equal_donor_primary	expression_effect	DirAcc_delta_50	0.18	1	independent cohort contrast	9	9
+J2	liver	TERRA	external_SCP3359	equal_donor_primary	expression_effect	PCC_delta_200	-0.24970623126368058	1	independent cohort contrast	9	9
+J2	liver	TERRA	external_SCP3359	equal_donor_primary	expression_effect	DirAcc_delta_200	0.34	1	independent cohort contrast	9	9
+J2	liver	TERRA	external_SCP3359	equal_donor_primary	composition_and_mass	JSD_target	0.05830257945000657	1	independent cohort contrast	9	9
+J2	liver	TERRA	external_SCP3359	crossed_source_donor_descriptive	expression_effect	PCC_delta_50	-0.03591338336289736	9	healthy source donors		
+J2	liver	TERRA	external_SCP3359	crossed_source_donor_descriptive	expression_effect	DirAcc_delta_50	0.3580246913580247	9	healthy source donors		
+J2	liver	TERRA	external_SCP3359	crossed_source_donor_descriptive	expression_effect	PCC_delta_200	-0.12071852988984164	9	healthy source donors		
+J2	liver	TERRA	external_SCP3359	crossed_source_donor_descriptive	expression_effect	DirAcc_delta_200	0.3885185185185185	9	healthy source donors		
+J2	liver	TERRA	external_SCP3359	crossed_source_donor_descriptive	composition_and_mass	JSD_target	0.09657900806337837	9	healthy source donors		
+J2	liver	TERRA	external_SCP3359	crossed_source_donor_descriptive	spatial_structure	Moran_agreement_component	0.952024550117735	9	healthy source donors		
+J2	liver	TERRA	external_SCP3359	crossed_source_donor_descriptive	spatial_structure	LR_CoLoc_F1	0.6924850867994111	9	healthy source donors		
+J2	liver	Novae	external_SCP3359	equal_donor_primary	expression_effect	PCC_delta_50	0.3425810213724127	1	independent cohort contrast	9	9
+J2	liver	Novae	external_SCP3359	equal_donor_primary	expression_effect	DirAcc_delta_50	0.44	1	independent cohort contrast	9	9
+J2	liver	Novae	external_SCP3359	equal_donor_primary	expression_effect	PCC_delta_200	0.33158368676152605	1	independent cohort contrast	9	9
+J2	liver	Novae	external_SCP3359	equal_donor_primary	expression_effect	DirAcc_delta_200	0.5	1	independent cohort contrast	9	9
+J2	liver	Novae	external_SCP3359	equal_donor_primary	composition_and_mass	JSD_target	0.05830257945000657	1	independent cohort contrast	9	9
+J2	liver	Novae	external_SCP3359	crossed_source_donor_descriptive	expression_effect	PCC_delta_50	0.24914967339507296	9	healthy source donors		
+J2	liver	Novae	external_SCP3359	crossed_source_donor_descriptive	expression_effect	DirAcc_delta_50	0.4948148148148148	9	healthy source donors		
+J2	liver	Novae	external_SCP3359	crossed_source_donor_descriptive	expression_effect	PCC_delta_200	0.2198194599178135	9	healthy source donors		
+J2	liver	Novae	external_SCP3359	crossed_source_donor_descriptive	expression_effect	DirAcc_delta_200	0.49129629629629634	9	healthy source donors		
+J2	liver	Novae	external_SCP3359	crossed_source_donor_descriptive	composition_and_mass	JSD_target	0.09657900806337837	9	healthy source donors		
+J2	liver	Novae	external_SCP3359	crossed_source_donor_descriptive	spatial_structure	Moran_agreement_component	0.9606061636733728	9	healthy source donors		
+J2	liver	Novae	external_SCP3359	crossed_source_donor_descriptive	spatial_structure	LR_CoLoc_F1	0.6709480098323786	9	healthy source donors		
+J2	liver	CellWorld	external_SCP3359	equal_donor_primary	expression_effect	PCC_delta_50	0.03709379419001423	1	independent cohort contrast	9	9
+J2	liver	CellWorld	external_SCP3359	equal_donor_primary	expression_effect	DirAcc_delta_50	0.38	1	independent cohort contrast	9	9
+J2	liver	CellWorld	external_SCP3359	equal_donor_primary	expression_effect	PCC_delta_200	-0.07670598457116812	1	independent cohort contrast	9	9
+J2	liver	CellWorld	external_SCP3359	equal_donor_primary	expression_effect	DirAcc_delta_200	0.45	1	independent cohort contrast	9	9
+J2	liver	CellWorld	external_SCP3359	equal_donor_primary	composition_and_mass	JSD_target	0.05830257945000657	1	independent cohort contrast	9	9
+J2	liver	CellWorld	external_SCP3359	crossed_source_donor_descriptive	expression_effect	PCC_delta_50	0.07454084817911626	9	healthy source donors		
+J2	liver	CellWorld	external_SCP3359	crossed_source_donor_descriptive	expression_effect	DirAcc_delta_50	0.4283950617283951	9	healthy source donors		
+J2	liver	CellWorld	external_SCP3359	crossed_source_donor_descriptive	expression_effect	PCC_delta_200	-0.010511294516965936	9	healthy source donors		
+J2	liver	CellWorld	external_SCP3359	crossed_source_donor_descriptive	expression_effect	DirAcc_delta_200	0.4621604938271605	9	healthy source donors		
+J2	liver	CellWorld	external_SCP3359	crossed_source_donor_descriptive	composition_and_mass	JSD_target	0.09657900806337837	9	healthy source donors		
+J2	liver	CellWorld	external_SCP3359	crossed_source_donor_descriptive	spatial_structure	Moran_agreement_component	0.95863772503797	9	healthy source donors		
+J2	liver	CellWorld	external_SCP3359	crossed_source_donor_descriptive	spatial_structure	LR_CoLoc_F1	0.6994305972489103	9	healthy source donors		
+J3	fish	Moscot	fish	primary	expression_effect	PCC_delta_50	0.12819048541197905	7	held-out perturbations		
+J3	fish	Moscot	fish	primary	expression_effect	DirAcc_delta_50	0.5428571428571428	7	held-out perturbations		
+J3	fish	NRDO	fish	primary	expression_effect	PCC_delta_50	0.06663811631636664	7	held-out perturbations		
+J3	fish	NRDO	fish	primary	expression_effect	DirAcc_delta_50	0.5457142857142857	7	held-out perturbations		
+J3	pmap	Moscot	pmap	primary	expression_effect	PCC_delta_50	0.8315327522225688	3	held-out mice		
+J3	pmap	Moscot	pmap	primary	expression_effect	DirAcc_delta_50	0.8966666666666666	3	held-out mice		
+J3	pmap	Moscot	pmap	primary	expression_effect	PCC_delta_200	0.789006392549024	3	held-out mice		
+J3	pmap	Moscot	pmap	primary	expression_effect	DirAcc_delta_200	0.7604166666666666	3	held-out mice		
+J3	pmap	Moscot	pmap	primary	spatial_structure	Moran_agreement_component	0.8840538704348789	3	held-out mice		
+J3	pmap	Moscot	pmap	primary	spatial_structure	LR_CoLoc_F1	0.5065568332596196	3	held-out mice		
+J3	pmap	NRDO	pmap	primary	expression_effect	PCC_delta_50	0.8200112302521599	3	held-out mice		
+J3	pmap	NRDO	pmap	primary	expression_effect	DirAcc_delta_50	0.8850000000000001	3	held-out mice		
+J3	pmap	NRDO	pmap	primary	expression_effect	PCC_delta_200	0.7693455913358812	3	held-out mice		
+J3	pmap	NRDO	pmap	primary	expression_effect	DirAcc_delta_200	0.7487499999999999	3	held-out mice		
+J3	pmap	NRDO	pmap	primary	spatial_structure	Moran_agreement_component	0.8744463179167047	3	held-out mice		
+J3	pmap	NRDO	pmap	primary	spatial_structure	LR_CoLoc_F1	0.573015873015873	3	held-out mice		
+J3	pmap	NRDO	pmap	primary	dynamical_stability	ZeroDrift	1.736695634503401	3	held-out mice		
+J3	development	Moscot	hold_E11.5	primary	expression_effect	PCC_delta_50	0.5644770910057024	1	developmental contrasts		
+J3	development	Moscot	hold_E11.5	primary	expression_effect	DirAcc_delta_50	0.88	1	developmental contrasts		
+J3	development	Moscot	hold_E11.5	primary	expression_effect	PCC_delta_200	0.5090312692026302	1	developmental contrasts		
+J3	development	Moscot	hold_E11.5	primary	expression_effect	DirAcc_delta_200	0.785	1	developmental contrasts		
+J3	development	Moscot	hold_E11.5	primary	composition_and_mass	JSD_target	0.36808691566816276	1	developmental contrasts		
+J3	development	Moscot	hold_E11.5	primary	spatial_structure	Moran_agreement_component	0.9414826163845845	1	developmental contrasts		
+J3	development	Moscot	hold_E11.5	primary	spatial_structure	LR_CoLoc_F1	0.75	1	developmental contrasts		
+J3	development	Moscot	rollout_E9.5_T1	rollout	expression_effect	PCC_delta_50	0.4541915969802199	1	developmental contrasts		
+J3	development	Moscot	rollout_E9.5_T1	rollout	expression_effect	DirAcc_delta_50	0.7	1	developmental contrasts		
+J3	development	Moscot	rollout_E9.5_T1	rollout	expression_effect	PCC_delta_200	0.3855781106818416	1	developmental contrasts		
+J3	development	Moscot	rollout_E9.5_T1	rollout	expression_effect	DirAcc_delta_200	0.725	1	developmental contrasts		
+J3	development	Moscot	rollout_E9.5_T1	rollout	composition_and_mass	JSD_target	0.4063627133982924	1	developmental contrasts		
+J3	development	Moscot	rollout_E9.5_T1	rollout	spatial_structure	Moran_agreement_component	0.8842440487300297	1	developmental contrasts		
+J3	development	Moscot	rollout_E9.5_T1	rollout	spatial_structure	LR_CoLoc_F1	0.8	1	developmental contrasts		
+J3	development	Moscot	rollout_E9.5_T1	rollout	dynamical_stability	rollout_expression_JSD	0.11457300476640914	1	developmental contrasts		
+J3	development	Moscot	rollout_E9.5_T2	rollout	expression_effect	PCC_delta_50	0.695591559897706	1	developmental contrasts		
+J3	development	Moscot	rollout_E9.5_T2	rollout	expression_effect	DirAcc_delta_50	0.78	1	developmental contrasts		
+J3	development	Moscot	rollout_E9.5_T2	rollout	expression_effect	PCC_delta_200	0.4726351073364848	1	developmental contrasts		
+J3	development	Moscot	rollout_E9.5_T2	rollout	expression_effect	DirAcc_delta_200	0.8	1	developmental contrasts		
+J3	development	Moscot	rollout_E9.5_T2	rollout	composition_and_mass	JSD_target	0.38915726621993046	1	developmental contrasts		
+J3	development	Moscot	rollout_E9.5_T2	rollout	spatial_structure	Moran_agreement_component	0.7725073578695275	1	developmental contrasts		
+J3	development	Moscot	rollout_E9.5_T2	rollout	spatial_structure	LR_CoLoc_F1	0.7333333333333333	1	developmental contrasts		
+J3	development	Moscot	rollout_E9.5_T2	rollout	dynamical_stability	rollout_expression_JSD	0.13737564921452425	1	developmental contrasts		
+J3	development	Moscot	rollout_E9.5_T3	rollout	expression_effect	PCC_delta_50	0.9557599840079595	1	developmental contrasts		
+J3	development	Moscot	rollout_E9.5_T3	rollout	expression_effect	DirAcc_delta_50	0.96	1	developmental contrasts		
+J3	development	Moscot	rollout_E9.5_T3	rollout	expression_effect	PCC_delta_200	0.9184340508243136	1	developmental contrasts		
+J3	development	Moscot	rollout_E9.5_T3	rollout	expression_effect	DirAcc_delta_200	0.845	1	developmental contrasts		
+J3	development	Moscot	rollout_E9.5_T3	rollout	composition_and_mass	JSD_target	0.5092395553342332	1	developmental contrasts		
+J3	development	Moscot	rollout_E9.5_T3	rollout	spatial_structure	Moran_agreement_component	0.7737600865650872	1	developmental contrasts		
+J3	development	Moscot	rollout_E9.5_T3	rollout	spatial_structure	LR_CoLoc_F1	0.625	1	developmental contrasts		
+J3	development	Moscot	rollout_E9.5_T3	rollout	dynamical_stability	RolloutDiv_T3	0.015487339853431592	1	developmental contrasts		
+J3	development	Moscot	rollout_E9.5_T3	rollout	dynamical_stability	rollout_expression_JSD	0.14554768447327232	1	developmental contrasts		
+J3	development	Moscot	rollout_E9.5_T4	rollout	expression_effect	PCC_delta_50	0.9530285222159616	1	developmental contrasts		
+J3	development	Moscot	rollout_E9.5_T4	rollout	expression_effect	DirAcc_delta_50	0.96	1	developmental contrasts		
+J3	development	Moscot	rollout_E9.5_T4	rollout	expression_effect	PCC_delta_200	0.9267617026678883	1	developmental contrasts		
+J3	development	Moscot	rollout_E9.5_T4	rollout	expression_effect	DirAcc_delta_200	0.895	1	developmental contrasts		
+J3	development	Moscot	rollout_E9.5_T4	rollout	composition_and_mass	JSD_target	0.5274468634733585	1	developmental contrasts		
+J3	development	Moscot	rollout_E9.5_T4	rollout	spatial_structure	Moran_agreement_component	0.7482362271098791	1	developmental contrasts		
+J3	development	Moscot	rollout_E9.5_T4	rollout	spatial_structure	LR_CoLoc_F1	0.6666666666666666	1	developmental contrasts		
+J3	development	Moscot	rollout_E9.5_T4	rollout	dynamical_stability	RolloutDiv_T4	0.009799003916449842	1	developmental contrasts		
+J3	development	Moscot	rollout_E9.5_T4	rollout	dynamical_stability	rollout_expression_JSD	0.14397001651575866	1	developmental contrasts		
+J3	development	NRDO	hold_E11.5	primary	expression_effect	PCC_delta_50	0.6851693105819477	1	developmental contrasts		
+J3	development	NRDO	hold_E11.5	primary	expression_effect	DirAcc_delta_50	0.82	1	developmental contrasts		
+J3	development	NRDO	hold_E11.5	primary	expression_effect	PCC_delta_200	0.6253152454262169	1	developmental contrasts		
+J3	development	NRDO	hold_E11.5	primary	expression_effect	DirAcc_delta_200	0.79	1	developmental contrasts		
+J3	development	NRDO	hold_E11.5	primary	composition_and_mass	JSD_target	0.36808691566816276	1	developmental contrasts		
+J3	development	NRDO	hold_E11.5	primary	spatial_structure	Moran_agreement_component	0.9143564990035774	1	developmental contrasts		
+J3	development	NRDO	hold_E11.5	primary	spatial_structure	LR_CoLoc_F1	0.7142857142857143	1	developmental contrasts		
+J3	development	NRDO	hold_E11.5	primary	dynamical_stability	ZeroDrift	2.0211233377346574	1	developmental contrasts		
+J3	development	NRDO	rollout_E9.5_T1	rollout	expression_effect	PCC_delta_50	0.20889896329614296	1	developmental contrasts		
+J3	development	NRDO	rollout_E9.5_T1	rollout	expression_effect	DirAcc_delta_50	0.56	1	developmental contrasts		
+J3	development	NRDO	rollout_E9.5_T1	rollout	expression_effect	PCC_delta_200	0.18188747987765774	1	developmental contrasts		
+J3	development	NRDO	rollout_E9.5_T1	rollout	expression_effect	DirAcc_delta_200	0.66	1	developmental contrasts		
+J3	development	NRDO	rollout_E9.5_T1	rollout	composition_and_mass	JSD_target	0.4063627133982924	1	developmental contrasts		
+J3	development	NRDO	rollout_E9.5_T1	rollout	spatial_structure	Moran_agreement_component	0.9513393855582828	1	developmental contrasts		
+J3	development	NRDO	rollout_E9.5_T1	rollout	spatial_structure	LR_CoLoc_F1	0.6875	1	developmental contrasts		
+J3	development	NRDO	rollout_E9.5_T1	rollout	dynamical_stability	ZeroDrift	3.0244224076946034	1	developmental contrasts		
+J3	development	NRDO	rollout_E9.5_T1	rollout	dynamical_stability	rollout_expression_JSD	0.0365087741860519	1	developmental contrasts		
+J3	development	NRDO	rollout_E9.5_T2	rollout	expression_effect	PCC_delta_50	0.28952388596674794	1	developmental contrasts		
+J3	development	NRDO	rollout_E9.5_T2	rollout	expression_effect	DirAcc_delta_50	0.64	1	developmental contrasts		
+J3	development	NRDO	rollout_E9.5_T2	rollout	expression_effect	PCC_delta_200	0.2294060546192109	1	developmental contrasts		
+J3	development	NRDO	rollout_E9.5_T2	rollout	expression_effect	DirAcc_delta_200	0.675	1	developmental contrasts		
+J3	development	NRDO	rollout_E9.5_T2	rollout	composition_and_mass	JSD_target	0.38915726621993046	1	developmental contrasts		
+J3	development	NRDO	rollout_E9.5_T2	rollout	spatial_structure	Moran_agreement_component	0.9410913623929213	1	developmental contrasts		
+J3	development	NRDO	rollout_E9.5_T2	rollout	spatial_structure	LR_CoLoc_F1	0.7407407407407407	1	developmental contrasts		
+J3	development	NRDO	rollout_E9.5_T2	rollout	dynamical_stability	ZeroDrift	3.0244224076946034	1	developmental contrasts		
+J3	development	NRDO	rollout_E9.5_T2	rollout	dynamical_stability	rollout_expression_JSD	0.06452757500293772	1	developmental contrasts		
+J3	development	NRDO	rollout_E9.5_T3	rollout	expression_effect	PCC_delta_50	0.7762116767533337	1	developmental contrasts		
+J3	development	NRDO	rollout_E9.5_T3	rollout	expression_effect	DirAcc_delta_50	0.82	1	developmental contrasts		
+J3	development	NRDO	rollout_E9.5_T3	rollout	expression_effect	PCC_delta_200	0.7331781461509711	1	developmental contrasts		
+J3	development	NRDO	rollout_E9.5_T3	rollout	expression_effect	DirAcc_delta_200	0.73	1	developmental contrasts		
+J3	development	NRDO	rollout_E9.5_T3	rollout	composition_and_mass	JSD_target	0.5092395553342332	1	developmental contrasts		
+J3	development	NRDO	rollout_E9.5_T3	rollout	spatial_structure	Moran_agreement_component	0.9257138130016056	1	developmental contrasts		
+J3	development	NRDO	rollout_E9.5_T3	rollout	spatial_structure	LR_CoLoc_F1	0.7878787878787878	1	developmental contrasts		
+J3	development	NRDO	rollout_E9.5_T3	rollout	dynamical_stability	ZeroDrift	3.0244224076946034	1	developmental contrasts		
+J3	development	NRDO	rollout_E9.5_T3	rollout	dynamical_stability	RolloutDiv_T3	0.024466909534747085	1	developmental contrasts		
+J3	development	NRDO	rollout_E9.5_T3	rollout	dynamical_stability	rollout_expression_JSD	0.08544259325554607	1	developmental contrasts		
+J3	development	NRDO	rollout_E9.5_T4	rollout	expression_effect	PCC_delta_50	0.8236639064198156	1	developmental contrasts		
+J3	development	NRDO	rollout_E9.5_T4	rollout	expression_effect	DirAcc_delta_50	0.78	1	developmental contrasts		
+J3	development	NRDO	rollout_E9.5_T4	rollout	expression_effect	PCC_delta_200	0.7887620597496942	1	developmental contrasts		
+J3	development	NRDO	rollout_E9.5_T4	rollout	expression_effect	DirAcc_delta_200	0.675	1	developmental contrasts		
+J3	development	NRDO	rollout_E9.5_T4	rollout	composition_and_mass	JSD_target	0.5274468634733585	1	developmental contrasts		
+J3	development	NRDO	rollout_E9.5_T4	rollout	spatial_structure	Moran_agreement_component	0.9608558123800208	1	developmental contrasts		
+J3	development	NRDO	rollout_E9.5_T4	rollout	spatial_structure	LR_CoLoc_F1	0.7741935483870968	1	developmental contrasts		
+J3	development	NRDO	rollout_E9.5_T4	rollout	dynamical_stability	ZeroDrift	3.0244224076946034	1	developmental contrasts		
+J3	development	NRDO	rollout_E9.5_T4	rollout	dynamical_stability	RolloutDiv_T4	0.021402061801017346	1	developmental contrasts		
+J3	development	NRDO	rollout_E9.5_T4	rollout	dynamical_stability	rollout_expression_JSD	0.10071495958910393	1	developmental contrasts		
+J3	clinical	Moscot	clinical	primary	expression_effect	PCC_delta_50	0.40459571939116973	3	held-out patients		
+J3	clinical	Moscot	clinical	primary	expression_effect	DirAcc_delta_50	0.58	3	held-out patients		
+J3	clinical	Moscot	clinical	primary	expression_effect	PCC_delta_200	0.33961006523806464	3	held-out patients		
+J3	clinical	Moscot	clinical	primary	expression_effect	DirAcc_delta_200	0.58	3	held-out patients		
+J3	clinical	Moscot	clinical	primary	spatial_structure	Moran_agreement_component	0.9203983871168333	3	held-out patients		
+J3	clinical	Moscot	clinical	primary	spatial_structure	LR_CoLoc_F1	0.8120202203601102	3	held-out patients		
+J3	clinical	NRDO	clinical	primary	expression_effect	PCC_delta_50	0.12915183089181523	3	held-out patients		
+J3	clinical	NRDO	clinical	primary	expression_effect	DirAcc_delta_50	0.5366666666666667	3	held-out patients		
+J3	clinical	NRDO	clinical	primary	expression_effect	PCC_delta_200	0.1098330596552445	3	held-out patients		
+J3	clinical	NRDO	clinical	primary	expression_effect	DirAcc_delta_200	0.5475	3	held-out patients		
+J3	clinical	NRDO	clinical	primary	spatial_structure	Moran_agreement_component	0.937696998936491	3	held-out patients		
+J3	clinical	NRDO	clinical	primary	spatial_structure	LR_CoLoc_F1	0.74554401649078	3	held-out patients		
+J3	clinical	NRDO	clinical	primary	dynamical_stability	ZeroDrift	2.2316861151932006	2	held-out patients		
+J3	liver	Moscot	external_SCP3359	equal_donor_primary	expression_effect	PCC_delta_50	0.17933216349032852	1	independent cohort contrast	9	9
+J3	liver	Moscot	external_SCP3359	equal_donor_primary	expression_effect	DirAcc_delta_50	0.48	1	independent cohort contrast	9	9
+J3	liver	Moscot	external_SCP3359	equal_donor_primary	expression_effect	PCC_delta_200	0.09355169101966765	1	independent cohort contrast	9	9
+J3	liver	Moscot	external_SCP3359	equal_donor_primary	expression_effect	DirAcc_delta_200	0.62	1	independent cohort contrast	9	9
+J3	liver	Moscot	external_SCP3359	equal_donor_primary	composition_and_mass	JSD_target	0.05830257945000657	1	independent cohort contrast	9	9
+J3	liver	Moscot	external_SCP3359	crossed_source_donor_descriptive	expression_effect	PCC_delta_50	0.22959719034924767	9	healthy source donors		
+J3	liver	Moscot	external_SCP3359	crossed_source_donor_descriptive	expression_effect	DirAcc_delta_50	0.5637037037037037	9	healthy source donors		
+J3	liver	Moscot	external_SCP3359	crossed_source_donor_descriptive	expression_effect	PCC_delta_200	0.17642628887785738	9	healthy source donors		
+J3	liver	Moscot	external_SCP3359	crossed_source_donor_descriptive	expression_effect	DirAcc_delta_200	0.6033333333333333	9	healthy source donors		
+J3	liver	Moscot	external_SCP3359	crossed_source_donor_descriptive	composition_and_mass	JSD_target	0.09657900806337837	9	healthy source donors		
+J3	liver	Moscot	external_SCP3359	crossed_source_donor_descriptive	spatial_structure	Moran_agreement_component	0.9554144566293729	9	healthy source donors		
+J3	liver	Moscot	external_SCP3359	crossed_source_donor_descriptive	spatial_structure	LR_CoLoc_F1	0.7064380441728804	9	healthy source donors		
+J3	liver	NRDO	external_SCP3359	equal_donor_primary	expression_effect	PCC_delta_50	0.3458085234419275	1	independent cohort contrast	9	9
+J3	liver	NRDO	external_SCP3359	equal_donor_primary	expression_effect	DirAcc_delta_50	0.48	1	independent cohort contrast	9	9
+J3	liver	NRDO	external_SCP3359	equal_donor_primary	expression_effect	PCC_delta_200	0.29261477137300973	1	independent cohort contrast	9	9
+J3	liver	NRDO	external_SCP3359	equal_donor_primary	expression_effect	DirAcc_delta_200	0.49	1	independent cohort contrast	9	9
+J3	liver	NRDO	external_SCP3359	equal_donor_primary	composition_and_mass	JSD_target	0.05830257945000657	1	independent cohort contrast	9	9
+J3	liver	NRDO	external_SCP3359	crossed_source_donor_descriptive	expression_effect	PCC_delta_50	0.2853300246393118	9	healthy source donors		
+J3	liver	NRDO	external_SCP3359	crossed_source_donor_descriptive	expression_effect	DirAcc_delta_50	0.5412345679012346	9	healthy source donors		
+J3	liver	NRDO	external_SCP3359	crossed_source_donor_descriptive	expression_effect	PCC_delta_200	0.2488122683853825	9	healthy source donors		
+J3	liver	NRDO	external_SCP3359	crossed_source_donor_descriptive	expression_effect	DirAcc_delta_200	0.49407407407407405	9	healthy source donors		
+J3	liver	NRDO	external_SCP3359	crossed_source_donor_descriptive	composition_and_mass	JSD_target	0.09657900806337837	9	healthy source donors		
+J3	liver	NRDO	external_SCP3359	crossed_source_donor_descriptive	spatial_structure	Moran_agreement_component	0.9559045583481605	9	healthy source donors		
+J3	liver	NRDO	external_SCP3359	crossed_source_donor_descriptive	spatial_structure	LR_CoLoc_F1	0.6553434035398609	9	healthy source donors		
+J3	liver	NRDO	external_SCP3359	crossed_source_donor_descriptive	dynamical_stability	ZeroDrift	2.168201134854166	9	healthy source donors		
+J4	fish	GraphDDPM	fish	primary	expression_effect	PCC_delta_50	-0.0669723261236188	7	held-out perturbations		
+J4	fish	GraphDDPM	fish	primary	expression_effect	DirAcc_delta_50	0.39999999999999997	7	held-out perturbations		
+J4	fish	OTCFM	fish	primary	expression_effect	PCC_delta_50	0.11332760820537292	7	held-out perturbations		
+J4	fish	OTCFM	fish	primary	expression_effect	DirAcc_delta_50	0.5085714285714286	7	held-out perturbations		
+J4	fish	OTCFM	fish	primary	dynamical_stability	ZeroDrift	22.65887024336973	7	held-out perturbations		
+J4	pmap	GraphDDPM	pmap	primary	expression_effect	PCC_delta_50	0.10478606808370344	3	held-out mice		
+J4	pmap	GraphDDPM	pmap	primary	expression_effect	DirAcc_delta_50	0.4066666666666667	3	held-out mice		
+J4	pmap	GraphDDPM	pmap	primary	expression_effect	PCC_delta_200	0.07245798365176861	3	held-out mice		
+J4	pmap	GraphDDPM	pmap	primary	expression_effect	DirAcc_delta_200	0.40874999999999995	3	held-out mice		
+J4	pmap	GraphDDPM	pmap	primary	spatial_structure	Moran_agreement_component	0.8750236450105376	3	held-out mice		
+J4	pmap	GraphDDPM	pmap	primary	spatial_structure	LR_CoLoc_F1	0.5097305472305472	3	held-out mice		
+J4	pmap	OTCFM	pmap	primary	expression_effect	PCC_delta_50	0.8547822914089828	3	held-out mice		
+J4	pmap	OTCFM	pmap	primary	expression_effect	DirAcc_delta_50	0.9016666666666667	3	held-out mice		
+J4	pmap	OTCFM	pmap	primary	expression_effect	PCC_delta_200	0.8175734421122846	3	held-out mice		
+J4	pmap	OTCFM	pmap	primary	expression_effect	DirAcc_delta_200	0.7745833333333333	3	held-out mice		
+J4	pmap	OTCFM	pmap	primary	spatial_structure	Moran_agreement_component	0.8900907520366	3	held-out mice		
+J4	pmap	OTCFM	pmap	primary	spatial_structure	LR_CoLoc_F1	0.5923243423243423	3	held-out mice		
+J4	pmap	OTCFM	pmap	primary	dynamical_stability	ZeroDrift	13.54878364311593	3	held-out mice		
+J4	development	GraphDDPM	hold_E11.5	primary	expression_effect	PCC_delta_50	0.47476009113613393	1	developmental contrasts		
+J4	development	GraphDDPM	hold_E11.5	primary	expression_effect	DirAcc_delta_50	0.44	1	developmental contrasts		
+J4	development	GraphDDPM	hold_E11.5	primary	expression_effect	PCC_delta_200	0.318733715267296	1	developmental contrasts		
+J4	development	GraphDDPM	hold_E11.5	primary	expression_effect	DirAcc_delta_200	0.48	1	developmental contrasts		
+J4	development	GraphDDPM	hold_E11.5	primary	composition_and_mass	JSD_target	0.36808691566816276	1	developmental contrasts		
+J4	development	GraphDDPM	hold_E11.5	primary	spatial_structure	Moran_agreement_component	0.8943605660404308	1	developmental contrasts		
+J4	development	GraphDDPM	hold_E11.5	primary	spatial_structure	LR_CoLoc_F1	0.7857142857142857	1	developmental contrasts		
+J4	development	GraphDDPM	rollout_E9.5_T1	rollout	expression_effect	PCC_delta_50	0.32012298481218393	1	developmental contrasts		
+J4	development	GraphDDPM	rollout_E9.5_T1	rollout	expression_effect	DirAcc_delta_50	0.5	1	developmental contrasts		
+J4	development	GraphDDPM	rollout_E9.5_T1	rollout	expression_effect	PCC_delta_200	0.12321365336741702	1	developmental contrasts		
+J4	development	GraphDDPM	rollout_E9.5_T1	rollout	expression_effect	DirAcc_delta_200	0.41	1	developmental contrasts		
+J4	development	GraphDDPM	rollout_E9.5_T1	rollout	composition_and_mass	JSD_target	0.4063627133982924	1	developmental contrasts		
+J4	development	GraphDDPM	rollout_E9.5_T1	rollout	spatial_structure	Moran_agreement_component	0.959689549064378	1	developmental contrasts		
+J4	development	GraphDDPM	rollout_E9.5_T1	rollout	spatial_structure	LR_CoLoc_F1	0.7096774193548387	1	developmental contrasts		
+J4	development	GraphDDPM	rollout_E9.5_T1	rollout	dynamical_stability	rollout_expression_JSD	0.562313934229394	1	developmental contrasts		
+J4	development	GraphDDPM	rollout_E9.5_T2	rollout	expression_effect	PCC_delta_50	0.1760882317118041	1	developmental contrasts		
+J4	development	GraphDDPM	rollout_E9.5_T2	rollout	expression_effect	DirAcc_delta_50	0.42	1	developmental contrasts		
+J4	development	GraphDDPM	rollout_E9.5_T2	rollout	expression_effect	PCC_delta_200	0.10780839790636443	1	developmental contrasts		
+J4	development	GraphDDPM	rollout_E9.5_T2	rollout	expression_effect	DirAcc_delta_200	0.42	1	developmental contrasts		
+J4	development	GraphDDPM	rollout_E9.5_T2	rollout	composition_and_mass	JSD_target	0.38915726621993046	1	developmental contrasts		
+J4	development	GraphDDPM	rollout_E9.5_T2	rollout	spatial_structure	Moran_agreement_component	0.8956790301286152	1	developmental contrasts		
+J4	development	GraphDDPM	rollout_E9.5_T2	rollout	spatial_structure	LR_CoLoc_F1	0.48	1	developmental contrasts		
+J4	development	GraphDDPM	rollout_E9.5_T2	rollout	dynamical_stability	rollout_expression_JSD	0.5599862652875887	1	developmental contrasts		
+J4	development	GraphDDPM	rollout_E9.5_T3	rollout	expression_effect	PCC_delta_50	0.13267184640704346	1	developmental contrasts		
+J4	development	GraphDDPM	rollout_E9.5_T3	rollout	expression_effect	DirAcc_delta_50	0.34	1	developmental contrasts		
+J4	development	GraphDDPM	rollout_E9.5_T3	rollout	expression_effect	PCC_delta_200	0.10332919615329415	1	developmental contrasts		
+J4	development	GraphDDPM	rollout_E9.5_T3	rollout	expression_effect	DirAcc_delta_200	0.53	1	developmental contrasts		
+J4	development	GraphDDPM	rollout_E9.5_T3	rollout	composition_and_mass	JSD_target	0.5092395553342332	1	developmental contrasts		
+J4	development	GraphDDPM	rollout_E9.5_T3	rollout	spatial_structure	Moran_agreement_component	0.8694685425827894	1	developmental contrasts		
+J4	development	GraphDDPM	rollout_E9.5_T3	rollout	spatial_structure	LR_CoLoc_F1	0.5714285714285714	1	developmental contrasts		
+J4	development	GraphDDPM	rollout_E9.5_T3	rollout	dynamical_stability	RolloutDiv_T3	-0.0029818466620107342	1	developmental contrasts		
+J4	development	GraphDDPM	rollout_E9.5_T3	rollout	dynamical_stability	rollout_expression_JSD	0.5563502409053726	1	developmental contrasts		
+J4	development	GraphDDPM	rollout_E9.5_T4	rollout	expression_effect	PCC_delta_50	0.16375610391421888	1	developmental contrasts		
+J4	development	GraphDDPM	rollout_E9.5_T4	rollout	expression_effect	DirAcc_delta_50	0.28	1	developmental contrasts		
+J4	development	GraphDDPM	rollout_E9.5_T4	rollout	expression_effect	PCC_delta_200	0.10904531515590708	1	developmental contrasts		
+J4	development	GraphDDPM	rollout_E9.5_T4	rollout	expression_effect	DirAcc_delta_200	0.405	1	developmental contrasts		
+J4	development	GraphDDPM	rollout_E9.5_T4	rollout	composition_and_mass	JSD_target	0.5274468634733585	1	developmental contrasts		
+J4	development	GraphDDPM	rollout_E9.5_T4	rollout	spatial_structure	Moran_agreement_component	0.9328544410002502	1	developmental contrasts		
+J4	development	GraphDDPM	rollout_E9.5_T4	rollout	spatial_structure	LR_CoLoc_F1	0.5217391304347826	1	developmental contrasts		
+J4	development	GraphDDPM	rollout_E9.5_T4	rollout	dynamical_stability	RolloutDiv_T4	-0.000583044685190659	1	developmental contrasts		
+J4	development	GraphDDPM	rollout_E9.5_T4	rollout	dynamical_stability	rollout_expression_JSD	0.560564800173822	1	developmental contrasts		
+J4	development	OTCFM	hold_E11.5	primary	expression_effect	PCC_delta_50	0.42784903857102907	1	developmental contrasts		
+J4	development	OTCFM	hold_E11.5	primary	expression_effect	DirAcc_delta_50	0.74	1	developmental contrasts		
+J4	development	OTCFM	hold_E11.5	primary	expression_effect	PCC_delta_200	0.4031602341646363	1	developmental contrasts		
+J4	development	OTCFM	hold_E11.5	primary	expression_effect	DirAcc_delta_200	0.645	1	developmental contrasts		
+J4	development	OTCFM	hold_E11.5	primary	composition_and_mass	JSD_target	0.36808691566816276	1	developmental contrasts		
+J4	development	OTCFM	hold_E11.5	primary	spatial_structure	Moran_agreement_component	0.917101440294627	1	developmental contrasts		
+J4	development	OTCFM	hold_E11.5	primary	spatial_structure	LR_CoLoc_F1	0.6666666666666666	1	developmental contrasts		
+J4	development	OTCFM	hold_E11.5	primary	dynamical_stability	ZeroDrift	12.136683168202989	1	developmental contrasts		
+J4	development	OTCFM	rollout_E9.5_T1	rollout	expression_effect	PCC_delta_50	-0.13758760375181905	1	developmental contrasts		
+J4	development	OTCFM	rollout_E9.5_T1	rollout	expression_effect	DirAcc_delta_50	0.48	1	developmental contrasts		
+J4	development	OTCFM	rollout_E9.5_T1	rollout	expression_effect	PCC_delta_200	-0.08879167315416535	1	developmental contrasts		
+J4	development	OTCFM	rollout_E9.5_T1	rollout	expression_effect	DirAcc_delta_200	0.615	1	developmental contrasts		
+J4	development	OTCFM	rollout_E9.5_T1	rollout	composition_and_mass	JSD_target	0.4063627133982924	1	developmental contrasts		
+J4	development	OTCFM	rollout_E9.5_T1	rollout	spatial_structure	Moran_agreement_component	0.9492150980393796	1	developmental contrasts		
+J4	development	OTCFM	rollout_E9.5_T1	rollout	spatial_structure	LR_CoLoc_F1	0.7586206896551724	1	developmental contrasts		
+J4	development	OTCFM	rollout_E9.5_T1	rollout	dynamical_stability	ZeroDrift	19.039909909869458	1	developmental contrasts		
+J4	development	OTCFM	rollout_E9.5_T1	rollout	dynamical_stability	rollout_expression_JSD	0.03764474161990472	1	developmental contrasts		
+J4	development	OTCFM	rollout_E9.5_T2	rollout	expression_effect	PCC_delta_50	0.08120702919271985	1	developmental contrasts		
+J4	development	OTCFM	rollout_E9.5_T2	rollout	expression_effect	DirAcc_delta_50	0.6	1	developmental contrasts		
+J4	development	OTCFM	rollout_E9.5_T2	rollout	expression_effect	PCC_delta_200	0.16598499999509553	1	developmental contrasts		
+J4	development	OTCFM	rollout_E9.5_T2	rollout	expression_effect	DirAcc_delta_200	0.67	1	developmental contrasts		
+J4	development	OTCFM	rollout_E9.5_T2	rollout	composition_and_mass	JSD_target	0.38915726621993046	1	developmental contrasts		
+J4	development	OTCFM	rollout_E9.5_T2	rollout	spatial_structure	Moran_agreement_component	0.9347748469761819	1	developmental contrasts		
+J4	development	OTCFM	rollout_E9.5_T2	rollout	spatial_structure	LR_CoLoc_F1	0.6153846153846154	1	developmental contrasts		
+J4	development	OTCFM	rollout_E9.5_T2	rollout	dynamical_stability	ZeroDrift	19.039909909869458	1	developmental contrasts		
+J4	development	OTCFM	rollout_E9.5_T2	rollout	dynamical_stability	rollout_expression_JSD	0.06169713597272747	1	developmental contrasts		
+J4	development	OTCFM	rollout_E9.5_T3	rollout	expression_effect	PCC_delta_50	0.733097121580996	1	developmental contrasts		
+J4	development	OTCFM	rollout_E9.5_T3	rollout	expression_effect	DirAcc_delta_50	0.82	1	developmental contrasts		
+J4	development	OTCFM	rollout_E9.5_T3	rollout	expression_effect	PCC_delta_200	0.6873641455630328	1	developmental contrasts		
+J4	development	OTCFM	rollout_E9.5_T3	rollout	expression_effect	DirAcc_delta_200	0.76	1	developmental contrasts		
+J4	development	OTCFM	rollout_E9.5_T3	rollout	composition_and_mass	JSD_target	0.5092395553342332	1	developmental contrasts		
+J4	development	OTCFM	rollout_E9.5_T3	rollout	spatial_structure	Moran_agreement_component	0.9191270326706429	1	developmental contrasts		
+J4	development	OTCFM	rollout_E9.5_T3	rollout	spatial_structure	LR_CoLoc_F1	0.8484848484848485	1	developmental contrasts		
+J4	development	OTCFM	rollout_E9.5_T3	rollout	dynamical_stability	ZeroDrift	19.039909909869458	1	developmental contrasts		
+J4	development	OTCFM	rollout_E9.5_T3	rollout	dynamical_stability	RolloutDiv_T3	0.01699338131699568	1	developmental contrasts		
+J4	development	OTCFM	rollout_E9.5_T3	rollout	dynamical_stability	rollout_expression_JSD	0.07163150425389608	1	developmental contrasts		
+J4	development	OTCFM	rollout_E9.5_T4	rollout	expression_effect	PCC_delta_50	0.7453955562933225	1	developmental contrasts		
+J4	development	OTCFM	rollout_E9.5_T4	rollout	expression_effect	DirAcc_delta_50	0.86	1	developmental contrasts		
+J4	development	OTCFM	rollout_E9.5_T4	rollout	expression_effect	PCC_delta_200	0.7026348711833097	1	developmental contrasts		
+J4	development	OTCFM	rollout_E9.5_T4	rollout	expression_effect	DirAcc_delta_200	0.79	1	developmental contrasts		
+J4	development	OTCFM	rollout_E9.5_T4	rollout	composition_and_mass	JSD_target	0.5274468634733585	1	developmental contrasts		
+J4	development	OTCFM	rollout_E9.5_T4	rollout	spatial_structure	Moran_agreement_component	0.9589233796795115	1	developmental contrasts		
+J4	development	OTCFM	rollout_E9.5_T4	rollout	spatial_structure	LR_CoLoc_F1	0.6428571428571429	1	developmental contrasts		
+J4	development	OTCFM	rollout_E9.5_T4	rollout	dynamical_stability	ZeroDrift	19.039909909869458	1	developmental contrasts		
+J4	development	OTCFM	rollout_E9.5_T4	rollout	dynamical_stability	RolloutDiv_T4	0.013815922831243013	1	developmental contrasts		
+J4	development	OTCFM	rollout_E9.5_T4	rollout	dynamical_stability	rollout_expression_JSD	0.07909251011363376	1	developmental contrasts		
+J4	clinical	GraphDDPM	clinical	primary	expression_effect	PCC_delta_50	0.22082729228040496	3	held-out patients		
+J4	clinical	GraphDDPM	clinical	primary	expression_effect	DirAcc_delta_50	0.5666666666666668	3	held-out patients		
+J4	clinical	GraphDDPM	clinical	primary	expression_effect	PCC_delta_200	0.10500737500870905	3	held-out patients		
+J4	clinical	GraphDDPM	clinical	primary	expression_effect	DirAcc_delta_200	0.6224999999999999	3	held-out patients		
+J4	clinical	GraphDDPM	clinical	primary	spatial_structure	Moran_agreement_component	0.86360596890183	3	held-out patients		
+J4	clinical	GraphDDPM	clinical	primary	spatial_structure	LR_CoLoc_F1	0.6799242424242425	3	held-out patients		
+J4	clinical	OTCFM	clinical	primary	expression_effect	PCC_delta_50	0.35918702719297985	3	held-out patients		
+J4	clinical	OTCFM	clinical	primary	expression_effect	DirAcc_delta_50	0.68	3	held-out patients		
+J4	clinical	OTCFM	clinical	primary	expression_effect	PCC_delta_200	0.2700332545110505	3	held-out patients		
+J4	clinical	OTCFM	clinical	primary	expression_effect	DirAcc_delta_200	0.5966666666666667	3	held-out patients		
+J4	clinical	OTCFM	clinical	primary	spatial_structure	Moran_agreement_component	0.9254978840464684	3	held-out patients		
+J4	clinical	OTCFM	clinical	primary	spatial_structure	LR_CoLoc_F1	0.7493464052287582	3	held-out patients		
+J4	clinical	OTCFM	clinical	primary	dynamical_stability	ZeroDrift	22.013381796036384	3	held-out patients		
+J4	liver	GraphDDPM	external_SCP3359	equal_donor_primary	expression_effect	PCC_delta_50	0.13755662839991883	1	independent cohort contrast	9	9
+J4	liver	GraphDDPM	external_SCP3359	equal_donor_primary	expression_effect	DirAcc_delta_50	0.42	1	independent cohort contrast	9	9
+J4	liver	GraphDDPM	external_SCP3359	equal_donor_primary	expression_effect	PCC_delta_200	0.0718666768779927	1	independent cohort contrast	9	9
+J4	liver	GraphDDPM	external_SCP3359	equal_donor_primary	expression_effect	DirAcc_delta_200	0.66	1	independent cohort contrast	9	9
+J4	liver	GraphDDPM	external_SCP3359	equal_donor_primary	composition_and_mass	JSD_target	0.05830257945000647	1	independent cohort contrast	9	9
+J4	liver	GraphDDPM	external_SCP3359	crossed_source_donor_descriptive	expression_effect	PCC_delta_50	0.14570061866376208	9	healthy source donors		
+J4	liver	GraphDDPM	external_SCP3359	crossed_source_donor_descriptive	expression_effect	DirAcc_delta_50	0.45999999999999996	9	healthy source donors		
+J4	liver	GraphDDPM	external_SCP3359	crossed_source_donor_descriptive	expression_effect	PCC_delta_200	0.06597909956824606	9	healthy source donors		
+J4	liver	GraphDDPM	external_SCP3359	crossed_source_donor_descriptive	expression_effect	DirAcc_delta_200	0.6068518518518519	9	healthy source donors		
+J4	liver	GraphDDPM	external_SCP3359	crossed_source_donor_descriptive	composition_and_mass	JSD_target	0.09657900806337837	9	healthy source donors		
+J4	liver	GraphDDPM	external_SCP3359	crossed_source_donor_descriptive	spatial_structure	Moran_agreement_component	0.9389188736137926	9	healthy source donors		
+J4	liver	GraphDDPM	external_SCP3359	crossed_source_donor_descriptive	spatial_structure	LR_CoLoc_F1	0.5936729119210686	9	healthy source donors		
+J4	liver	OTCFM	external_SCP3359	equal_donor_primary	expression_effect	PCC_delta_50	0.20440263257557323	1	independent cohort contrast	9	9
+J4	liver	OTCFM	external_SCP3359	equal_donor_primary	expression_effect	DirAcc_delta_50	0.36	1	independent cohort contrast	9	9
+J4	liver	OTCFM	external_SCP3359	equal_donor_primary	expression_effect	PCC_delta_200	0.10508385325743536	1	independent cohort contrast	9	9
+J4	liver	OTCFM	external_SCP3359	equal_donor_primary	expression_effect	DirAcc_delta_200	0.375	1	independent cohort contrast	9	9
+J4	liver	OTCFM	external_SCP3359	equal_donor_primary	composition_and_mass	JSD_target	0.05830257945000657	1	independent cohort contrast	9	9
+J4	liver	OTCFM	external_SCP3359	crossed_source_donor_descriptive	expression_effect	PCC_delta_50	0.18410003352597623	9	healthy source donors		
+J4	liver	OTCFM	external_SCP3359	crossed_source_donor_descriptive	expression_effect	DirAcc_delta_50	0.4703703703703704	9	healthy source donors		
+J4	liver	OTCFM	external_SCP3359	crossed_source_donor_descriptive	expression_effect	PCC_delta_200	0.11713222314053089	9	healthy source donors		
+J4	liver	OTCFM	external_SCP3359	crossed_source_donor_descriptive	expression_effect	DirAcc_delta_200	0.4414814814814815	9	healthy source donors		
+J4	liver	OTCFM	external_SCP3359	crossed_source_donor_descriptive	composition_and_mass	JSD_target	0.09657900806337837	9	healthy source donors		
+J4	liver	OTCFM	external_SCP3359	crossed_source_donor_descriptive	spatial_structure	Moran_agreement_component	0.958250630133121	9	healthy source donors		
+J4	liver	OTCFM	external_SCP3359	crossed_source_donor_descriptive	spatial_structure	LR_CoLoc_F1	0.7445978963803982	9	healthy source donors		
+J4	liver	OTCFM	external_SCP3359	crossed_source_donor_descriptive	dynamical_stability	ZeroDrift	31.017488930863166	9	healthy source donors		

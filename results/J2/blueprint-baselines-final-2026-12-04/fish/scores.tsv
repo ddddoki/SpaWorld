@@ -1,0 +1,3 @@
+method	contrast	analysis	family	metric	value	biological_units	unit_kind	source_donors	target_donors
+CellWorld	fish	primary	expression_effect	PCC_delta_50	0.14929015158562073	7	held-out perturbations		
+CellWorld	fish	primary	expression_effect	DirAcc_delta_50	0.5514285714285714	7	held-out perturbations		

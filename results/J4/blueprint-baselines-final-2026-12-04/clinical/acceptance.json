@@ -1,0 +1,56 @@
+{
+  "task": "J4",
+  "assay": "clinical",
+  "methods": [
+    "GraphDDPM",
+    "OTCFM"
+  ],
+  "all_outer_epochs": 12,
+  "required_folds_per_method": [
+    "melanoma_primary_1",
+    "melanoma_primary_2",
+    "melanoma_primary_3"
+  ],
+  "accepted_fold_count": 6,
+  "fold_origin_counts": {
+    "preexisting": 6
+  },
+  "input_release": "SpaWorld-H3-fourbench-novae78-20261204-r1",
+  "baseline_release": "SpaWorld-J-blueprint-baselines-20261204-v1",
+  "runtime_receipt": {
+    "prior_pause_receipt_sha256": "9a7ced267f4ca372ddf276d27fb1311c087f940a2b784b14f13ee5617931b755",
+    "node1_dispatch_receipt_sha256": "46d2ec6d1881347fed51e40cef7d50e04e9e637a6d554bb5680149b880b71fb0",
+    "node1_observed_at_epoch_seconds": 1796361879.3411002,
+    "node1_host": "csuvla-node1",
+    "node1_gpu_model": "NVIDIA L20",
+    "node1_gpu_capacity_mib": 49140,
+    "node1_device_total_used_peak_mib": {
+      "2": 39809,
+      "3": 2026,
+      "5": 4625
+    },
+    "node1_initial_workers_sha256": "463dea2802c2748ad7dd7b0ce789258590a024bf81a8961d5647b06517dcd8ef",
+    "node2_dispatch_receipt_sha256": "9455c27d4fdb76f74a164a48d80bb23b3766a6ebf00e9fb93f7c7046bd7aa8ce",
+    "node2_observed_at_epoch_seconds": 1796372557.2740633,
+    "node2_host": "csuvla-node2",
+    "node2_gpu_model": "NVIDIA L20",
+    "node2_gpu_capacity_mib": 49140,
+    "node2_device_total_used_peak_mib": {
+      "2": 47693,
+      "3": 48482,
+      "5": 44363,
+      "4": 47515,
+      "6": 47463,
+      "7": 47463,
+      "1": 48482
+    }
+  },
+  "validation_script_sha256": "c38485b783f5d3bb2be95cb183b8537249be796f499ba5acd59e4e48ec979a81",
+  "artifact_sha256": {
+    "README.md": "93fe8fa387f28a0a84a6f6db03266b2f2ea6e855e6446ba4126183b982fe368a",
+    "scores.tsv": "d4af583b53070a5d72962936f698c81114a971c8c9076cc599cbf0db0b5334f3",
+    "coverage.tsv": "69add5103a7680351f4d6983599eab65f94e1ba27b0fca2aca70e47cff7980a1",
+    "folds.tsv": "1f318b997cbc70673cbf90d0b40e2ffcb47b6edfa6c8ad13dc806c3b3df89d3f",
+    "effects.png": "d4466a89d613bd655166a02d29f4d905a6bc2ecf221f3520d3aac8d2dc0dc3c5"
+  }
+}

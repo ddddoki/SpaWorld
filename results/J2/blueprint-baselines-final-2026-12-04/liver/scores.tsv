@@ -1,0 +1,37 @@
+method	contrast	analysis	family	metric	value	biological_units	unit_kind	source_donors	target_donors
+TERRA	external_SCP3359	equal_donor_primary	expression_effect	PCC_delta_50	-0.1401278682626046	1	independent cohort contrast	9	9
+TERRA	external_SCP3359	equal_donor_primary	expression_effect	DirAcc_delta_50	0.18	1	independent cohort contrast	9	9
+TERRA	external_SCP3359	equal_donor_primary	expression_effect	PCC_delta_200	-0.24970623126368058	1	independent cohort contrast	9	9
+TERRA	external_SCP3359	equal_donor_primary	expression_effect	DirAcc_delta_200	0.34	1	independent cohort contrast	9	9
+TERRA	external_SCP3359	equal_donor_primary	composition_and_mass	JSD_target	0.05830257945000657	1	independent cohort contrast	9	9
+TERRA	external_SCP3359	crossed_source_donor_descriptive	expression_effect	PCC_delta_50	-0.03591338336289736	9	healthy source donors		
+TERRA	external_SCP3359	crossed_source_donor_descriptive	expression_effect	DirAcc_delta_50	0.3580246913580247	9	healthy source donors		
+TERRA	external_SCP3359	crossed_source_donor_descriptive	expression_effect	PCC_delta_200	-0.12071852988984164	9	healthy source donors		
+TERRA	external_SCP3359	crossed_source_donor_descriptive	expression_effect	DirAcc_delta_200	0.3885185185185185	9	healthy source donors		
+TERRA	external_SCP3359	crossed_source_donor_descriptive	composition_and_mass	JSD_target	0.09657900806337837	9	healthy source donors		
+TERRA	external_SCP3359	crossed_source_donor_descriptive	spatial_structure	Moran_agreement_component	0.952024550117735	9	healthy source donors		
+TERRA	external_SCP3359	crossed_source_donor_descriptive	spatial_structure	LR_CoLoc_F1	0.6924850867994111	9	healthy source donors		
+Novae	external_SCP3359	equal_donor_primary	expression_effect	PCC_delta_50	0.3425810213724127	1	independent cohort contrast	9	9
+Novae	external_SCP3359	equal_donor_primary	expression_effect	DirAcc_delta_50	0.44	1	independent cohort contrast	9	9
+Novae	external_SCP3359	equal_donor_primary	expression_effect	PCC_delta_200	0.33158368676152605	1	independent cohort contrast	9	9
+Novae	external_SCP3359	equal_donor_primary	expression_effect	DirAcc_delta_200	0.5	1	independent cohort contrast	9	9
+Novae	external_SCP3359	equal_donor_primary	composition_and_mass	JSD_target	0.05830257945000657	1	independent cohort contrast	9	9
+Novae	external_SCP3359	crossed_source_donor_descriptive	expression_effect	PCC_delta_50	0.24914967339507296	9	healthy source donors		
+Novae	external_SCP3359	crossed_source_donor_descriptive	expression_effect	DirAcc_delta_50	0.4948148148148148	9	healthy source donors		
+Novae	external_SCP3359	crossed_source_donor_descriptive	expression_effect	PCC_delta_200	0.2198194599178135	9	healthy source donors		
+Novae	external_SCP3359	crossed_source_donor_descriptive	expression_effect	DirAcc_delta_200	0.49129629629629634	9	healthy source donors		
+Novae	external_SCP3359	crossed_source_donor_descriptive	composition_and_mass	JSD_target	0.09657900806337837	9	healthy source donors		
+Novae	external_SCP3359	crossed_source_donor_descriptive	spatial_structure	Moran_agreement_component	0.9606061636733728	9	healthy source donors		
+Novae	external_SCP3359	crossed_source_donor_descriptive	spatial_structure	LR_CoLoc_F1	0.6709480098323786	9	healthy source donors		
+CellWorld	external_SCP3359	equal_donor_primary	expression_effect	PCC_delta_50	0.03709379419001423	1	independent cohort contrast	9	9
+CellWorld	external_SCP3359	equal_donor_primary	expression_effect	DirAcc_delta_50	0.38	1	independent cohort contrast	9	9
+CellWorld	external_SCP3359	equal_donor_primary	expression_effect	PCC_delta_200	-0.07670598457116812	1	independent cohort contrast	9	9
+CellWorld	external_SCP3359	equal_donor_primary	expression_effect	DirAcc_delta_200	0.45	1	independent cohort contrast	9	9
+CellWorld	external_SCP3359	equal_donor_primary	composition_and_mass	JSD_target	0.05830257945000657	1	independent cohort contrast	9	9
+CellWorld	external_SCP3359	crossed_source_donor_descriptive	expression_effect	PCC_delta_50	0.07454084817911626	9	healthy source donors		
+CellWorld	external_SCP3359	crossed_source_donor_descriptive	expression_effect	DirAcc_delta_50	0.4283950617283951	9	healthy source donors		
+CellWorld	external_SCP3359	crossed_source_donor_descriptive	expression_effect	PCC_delta_200	-0.010511294516965936	9	healthy source donors		
+CellWorld	external_SCP3359	crossed_source_donor_descriptive	expression_effect	DirAcc_delta_200	0.4621604938271605	9	healthy source donors		
+CellWorld	external_SCP3359	crossed_source_donor_descriptive	composition_and_mass	JSD_target	0.09657900806337837	9	healthy source donors		
+CellWorld	external_SCP3359	crossed_source_donor_descriptive	spatial_structure	Moran_agreement_component	0.95863772503797	9	healthy source donors		
+CellWorld	external_SCP3359	crossed_source_donor_descriptive	spatial_structure	LR_CoLoc_F1	0.6994305972489103	9	healthy source donors		

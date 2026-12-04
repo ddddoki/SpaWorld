@@ -1,0 +1,19 @@
+method	contrast	analysis	family	metric	value	biological_units	unit_kind	source_donors	target_donors
+TERRA	pmap	primary	expression_effect	PCC_delta_50	0.8222460940518291	3	held-out mice		
+TERRA	pmap	primary	expression_effect	DirAcc_delta_50	0.895	3	held-out mice		
+TERRA	pmap	primary	expression_effect	PCC_delta_200	0.7787247158454546	3	held-out mice		
+TERRA	pmap	primary	expression_effect	DirAcc_delta_200	0.7404166666666666	3	held-out mice		
+TERRA	pmap	primary	spatial_structure	Moran_agreement_component	0.8842316358566086	3	held-out mice		
+TERRA	pmap	primary	spatial_structure	LR_CoLoc_F1	0.5607769423558896	3	held-out mice		
+Novae	pmap	primary	expression_effect	PCC_delta_50	0.8110671912295776	3	held-out mice		
+Novae	pmap	primary	expression_effect	DirAcc_delta_50	0.9	3	held-out mice		
+Novae	pmap	primary	expression_effect	PCC_delta_200	0.7599433363043652	3	held-out mice		
+Novae	pmap	primary	expression_effect	DirAcc_delta_200	0.7454166666666667	3	held-out mice		
+Novae	pmap	primary	spatial_structure	Moran_agreement_component	0.8814378098536833	3	held-out mice		
+Novae	pmap	primary	spatial_structure	LR_CoLoc_F1	0.5575088438629965	3	held-out mice		
+CellWorld	pmap	primary	expression_effect	PCC_delta_50	0.8099695445989114	3	held-out mice		
+CellWorld	pmap	primary	expression_effect	DirAcc_delta_50	0.8983333333333333	3	held-out mice		
+CellWorld	pmap	primary	expression_effect	PCC_delta_200	0.7606404217929206	3	held-out mice		
+CellWorld	pmap	primary	expression_effect	DirAcc_delta_200	0.7566666666666667	3	held-out mice		
+CellWorld	pmap	primary	spatial_structure	Moran_agreement_component	0.8861697965725086	3	held-out mice		
+CellWorld	pmap	primary	spatial_structure	LR_CoLoc_F1	0.5525155481295831	3	held-out mice		

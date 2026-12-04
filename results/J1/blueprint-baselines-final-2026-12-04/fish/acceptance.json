@@ -1,0 +1,55 @@
+{
+  "task": "J1",
+  "assay": "fish",
+  "methods": [
+    "GEARS",
+    "CPA",
+    "CellOT"
+  ],
+  "all_outer_epochs": 12,
+  "required_folds_per_method": [
+    "unseen_perturbation"
+  ],
+  "accepted_fold_count": 3,
+  "fold_origin_counts": {
+    "preexisting": 3
+  },
+  "input_release": "SpaWorld-H3-Bench1-formal-v1",
+  "baseline_release": "SpaWorld-J-blueprint-baselines-20261204-v1",
+  "runtime_receipt": {
+    "prior_pause_receipt_sha256": "9a7ced267f4ca372ddf276d27fb1311c087f940a2b784b14f13ee5617931b755",
+    "node1_dispatch_receipt_sha256": "46d2ec6d1881347fed51e40cef7d50e04e9e637a6d554bb5680149b880b71fb0",
+    "node1_observed_at_epoch_seconds": 1796361879.3411002,
+    "node1_host": "csuvla-node1",
+    "node1_gpu_model": "NVIDIA L20",
+    "node1_gpu_capacity_mib": 49140,
+    "node1_device_total_used_peak_mib": {
+      "2": 39809,
+      "3": 2026,
+      "5": 4625
+    },
+    "node1_initial_workers_sha256": "463dea2802c2748ad7dd7b0ce789258590a024bf81a8961d5647b06517dcd8ef",
+    "node2_dispatch_receipt_sha256": "9455c27d4fdb76f74a164a48d80bb23b3766a6ebf00e9fb93f7c7046bd7aa8ce",
+    "node2_observed_at_epoch_seconds": 1796372557.2740633,
+    "node2_host": "csuvla-node2",
+    "node2_gpu_model": "NVIDIA L20",
+    "node2_gpu_capacity_mib": 49140,
+    "node2_device_total_used_peak_mib": {
+      "2": 47693,
+      "3": 48482,
+      "5": 44363,
+      "4": 47515,
+      "6": 47463,
+      "7": 47463,
+      "1": 48482
+    }
+  },
+  "validation_script_sha256": "c38485b783f5d3bb2be95cb183b8537249be796f499ba5acd59e4e48ec979a81",
+  "artifact_sha256": {
+    "README.md": "12b99bff031f23cc22e5d624f7cb0c7ccf16bdd662eee0a0f2da2adc2d21817e",
+    "scores.tsv": "af56ce098d0428a1d4b276a6f07d9ff0361ed8ddbfd132921a0399d7f01fbdd9",
+    "coverage.tsv": "d49b796c1e4f40cb4e16570176206c54f65422ea96472a18796e3feb64b03492",
+    "folds.tsv": "9d5c87cad8e0ff5e2270e87dd28fd4571f2a50adc02a34f83ea5cc9fdfe7d709",
+    "effects.png": "08edc971295d2c142ae7eae7df0985af262bdc1575a8a56b51926195a5d4de7f"
+  }
+}

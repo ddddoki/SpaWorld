@@ -1,0 +1,14 @@
+method	contrast	analysis	family	metric	value	biological_units	unit_kind	source_donors	target_donors
+GraphDDPM	clinical	primary	expression_effect	PCC_delta_50	0.22082729228040496	3	held-out patients		
+GraphDDPM	clinical	primary	expression_effect	DirAcc_delta_50	0.5666666666666668	3	held-out patients		
+GraphDDPM	clinical	primary	expression_effect	PCC_delta_200	0.10500737500870905	3	held-out patients		
+GraphDDPM	clinical	primary	expression_effect	DirAcc_delta_200	0.6224999999999999	3	held-out patients		
+GraphDDPM	clinical	primary	spatial_structure	Moran_agreement_component	0.86360596890183	3	held-out patients		
+GraphDDPM	clinical	primary	spatial_structure	LR_CoLoc_F1	0.6799242424242425	3	held-out patients		
+OTCFM	clinical	primary	expression_effect	PCC_delta_50	0.35918702719297985	3	held-out patients		
+OTCFM	clinical	primary	expression_effect	DirAcc_delta_50	0.68	3	held-out patients		
+OTCFM	clinical	primary	expression_effect	PCC_delta_200	0.2700332545110505	3	held-out patients		
+OTCFM	clinical	primary	expression_effect	DirAcc_delta_200	0.5966666666666667	3	held-out patients		
+OTCFM	clinical	primary	spatial_structure	Moran_agreement_component	0.9254978840464684	3	held-out patients		
+OTCFM	clinical	primary	spatial_structure	LR_CoLoc_F1	0.7493464052287582	3	held-out patients		
+OTCFM	clinical	primary	dynamical_stability	ZeroDrift	22.013381796036384	3	held-out patients		

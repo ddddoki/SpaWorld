@@ -1,0 +1,26 @@
+method	contrast	analysis	family	metric	value	biological_units	unit_kind	source_donors	target_donors
+Moscot	external_SCP3359	equal_donor_primary	expression_effect	PCC_delta_50	0.17933216349032852	1	independent cohort contrast	9	9
+Moscot	external_SCP3359	equal_donor_primary	expression_effect	DirAcc_delta_50	0.48	1	independent cohort contrast	9	9
+Moscot	external_SCP3359	equal_donor_primary	expression_effect	PCC_delta_200	0.09355169101966765	1	independent cohort contrast	9	9
+Moscot	external_SCP3359	equal_donor_primary	expression_effect	DirAcc_delta_200	0.62	1	independent cohort contrast	9	9
+Moscot	external_SCP3359	equal_donor_primary	composition_and_mass	JSD_target	0.05830257945000657	1	independent cohort contrast	9	9
+Moscot	external_SCP3359	crossed_source_donor_descriptive	expression_effect	PCC_delta_50	0.22959719034924767	9	healthy source donors		
+Moscot	external_SCP3359	crossed_source_donor_descriptive	expression_effect	DirAcc_delta_50	0.5637037037037037	9	healthy source donors		
+Moscot	external_SCP3359	crossed_source_donor_descriptive	expression_effect	PCC_delta_200	0.17642628887785738	9	healthy source donors		
+Moscot	external_SCP3359	crossed_source_donor_descriptive	expression_effect	DirAcc_delta_200	0.6033333333333333	9	healthy source donors		
+Moscot	external_SCP3359	crossed_source_donor_descriptive	composition_and_mass	JSD_target	0.09657900806337837	9	healthy source donors		
+Moscot	external_SCP3359	crossed_source_donor_descriptive	spatial_structure	Moran_agreement_component	0.9554144566293729	9	healthy source donors		
+Moscot	external_SCP3359	crossed_source_donor_descriptive	spatial_structure	LR_CoLoc_F1	0.7064380441728804	9	healthy source donors		
+NRDO	external_SCP3359	equal_donor_primary	expression_effect	PCC_delta_50	0.3458085234419275	1	independent cohort contrast	9	9
+NRDO	external_SCP3359	equal_donor_primary	expression_effect	DirAcc_delta_50	0.48	1	independent cohort contrast	9	9
+NRDO	external_SCP3359	equal_donor_primary	expression_effect	PCC_delta_200	0.29261477137300973	1	independent cohort contrast	9	9
+NRDO	external_SCP3359	equal_donor_primary	expression_effect	DirAcc_delta_200	0.49	1	independent cohort contrast	9	9
+NRDO	external_SCP3359	equal_donor_primary	composition_and_mass	JSD_target	0.05830257945000657	1	independent cohort contrast	9	9
+NRDO	external_SCP3359	crossed_source_donor_descriptive	expression_effect	PCC_delta_50	0.2853300246393118	9	healthy source donors		
+NRDO	external_SCP3359	crossed_source_donor_descriptive	expression_effect	DirAcc_delta_50	0.5412345679012346	9	healthy source donors		
+NRDO	external_SCP3359	crossed_source_donor_descriptive	expression_effect	PCC_delta_200	0.2488122683853825	9	healthy source donors		
+NRDO	external_SCP3359	crossed_source_donor_descriptive	expression_effect	DirAcc_delta_200	0.49407407407407405	9	healthy source donors		
+NRDO	external_SCP3359	crossed_source_donor_descriptive	composition_and_mass	JSD_target	0.09657900806337837	9	healthy source donors		
+NRDO	external_SCP3359	crossed_source_donor_descriptive	spatial_structure	Moran_agreement_component	0.9559045583481605	9	healthy source donors		
+NRDO	external_SCP3359	crossed_source_donor_descriptive	spatial_structure	LR_CoLoc_F1	0.6553434035398609	9	healthy source donors		
+NRDO	external_SCP3359	crossed_source_donor_descriptive	dynamical_stability	ZeroDrift	2.168201134854166	9	healthy source donors		

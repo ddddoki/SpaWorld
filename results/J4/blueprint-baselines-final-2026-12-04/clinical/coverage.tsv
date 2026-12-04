@@ -1,0 +1,39 @@
+method	contrast	analysis	family	metric	status	valid_units	expected_units	reason
+GraphDDPM	clinical	primary	expression_effect	PCC_delta_50	scored	3	3	
+GraphDDPM	clinical	primary	expression_effect	DirAcc_delta_50	scored	3	3	
+GraphDDPM	clinical	primary	expression_effect	PCC_delta_200	scored	3	3	
+GraphDDPM	clinical	primary	expression_effect	DirAcc_delta_200	scored	3	3	
+GraphDDPM	clinical	primary	bystander_response	BR_W2_0_20	NA	0	3	This assay has no localized edited-clone intervention.
+GraphDDPM	clinical	primary	bystander_response	BR_W2_20_50	NA	0	3	This assay has no localized edited-clone intervention.
+GraphDDPM	clinical	primary	bystander_response	BR_W2_50_100	NA	0	3	This assay has no localized edited-clone intervention.
+GraphDDPM	clinical	primary	bystander_response	BR_W2_100_200	NA	0	3	This assay has no localized edited-clone intervention.
+GraphDDPM	clinical	primary	bystander_response	DecaySlopeErr	NA	0	3	This assay has no localized edited-clone intervention.
+GraphDDPM	clinical	primary	composition_and_mass	JSD_target	NA	0	3	Matched measured spatial composition and a model composition readout are required.
+GraphDDPM	clinical	primary	composition_and_mass	WFR_MassErr	NA	0	3	The sampled tissue sections lack comparable absolute subgroup mass and proliferation or death denominators.
+GraphDDPM	clinical	primary	composition_and_mass	WFR_mass_direction_accuracy	NA	0	3	Absolute change direction cannot be established from relative section counts.
+GraphDDPM	clinical	primary	spatial_structure	BASF	NA	0	3	This frozen assay has no validated correspondence of labeled tissue boundaries.
+GraphDDPM	clinical	primary	spatial_structure	Moran_agreement_component	scored	3	3	
+GraphDDPM	clinical	primary	spatial_structure	LR_CoLoc_F1	scored	3	3	
+GraphDDPM	clinical	primary	dynamical_stability	ZeroDrift	NA	0	3	This fitted baseline does not expose the empty-action latent displacement used by this scorer.
+GraphDDPM	clinical	primary	dynamical_stability	RolloutDiv_T3	NA	0	3	This score applies to the third horizon of the E9.5 source-only rollout.
+GraphDDPM	clinical	primary	dynamical_stability	RolloutDiv_T4	NA	0	3	This score applies to the fourth horizon of the E9.5 source-only rollout.
+GraphDDPM	clinical	primary	dynamical_stability	rollout_expression_JSD	NA	0	3	This score applies to the E9.5 source-only rollout.
+OTCFM	clinical	primary	expression_effect	PCC_delta_50	scored	3	3	
+OTCFM	clinical	primary	expression_effect	DirAcc_delta_50	scored	3	3	
+OTCFM	clinical	primary	expression_effect	PCC_delta_200	scored	3	3	
+OTCFM	clinical	primary	expression_effect	DirAcc_delta_200	scored	3	3	
+OTCFM	clinical	primary	bystander_response	BR_W2_0_20	NA	0	3	This assay has no localized edited-clone intervention.
+OTCFM	clinical	primary	bystander_response	BR_W2_20_50	NA	0	3	This assay has no localized edited-clone intervention.
+OTCFM	clinical	primary	bystander_response	BR_W2_50_100	NA	0	3	This assay has no localized edited-clone intervention.
+OTCFM	clinical	primary	bystander_response	BR_W2_100_200	NA	0	3	This assay has no localized edited-clone intervention.
+OTCFM	clinical	primary	bystander_response	DecaySlopeErr	NA	0	3	This assay has no localized edited-clone intervention.
+OTCFM	clinical	primary	composition_and_mass	JSD_target	NA	0	3	Matched measured spatial composition and a model composition readout are required.
+OTCFM	clinical	primary	composition_and_mass	WFR_MassErr	NA	0	3	The sampled tissue sections lack comparable absolute subgroup mass and proliferation or death denominators.
+OTCFM	clinical	primary	composition_and_mass	WFR_mass_direction_accuracy	NA	0	3	Absolute change direction cannot be established from relative section counts.
+OTCFM	clinical	primary	spatial_structure	BASF	NA	0	3	This frozen assay has no validated correspondence of labeled tissue boundaries.
+OTCFM	clinical	primary	spatial_structure	Moran_agreement_component	scored	3	3	
+OTCFM	clinical	primary	spatial_structure	LR_CoLoc_F1	scored	3	3	
+OTCFM	clinical	primary	dynamical_stability	ZeroDrift	scored	3	3	
+OTCFM	clinical	primary	dynamical_stability	RolloutDiv_T3	NA	0	3	This score applies to the third horizon of the E9.5 source-only rollout.
+OTCFM	clinical	primary	dynamical_stability	RolloutDiv_T4	NA	0	3	This score applies to the fourth horizon of the E9.5 source-only rollout.
+OTCFM	clinical	primary	dynamical_stability	rollout_expression_JSD	NA	0	3	This score applies to the E9.5 source-only rollout.

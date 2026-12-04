@@ -1,0 +1,57 @@
+{
+  "task": "J2",
+  "assay": "development",
+  "methods": [
+    "TERRA",
+    "Novae",
+    "CellWorld"
+  ],
+  "all_outer_epochs": 12,
+  "required_folds_per_method": [
+    "hold_E11.5",
+    "rollout_E9.5_4steps"
+  ],
+  "accepted_fold_count": 6,
+  "fold_origin_counts": {
+    "node2": 4,
+    "node1": 2
+  },
+  "input_release": "SpaWorld-H3-fourbench-novae78-20261204-r1",
+  "baseline_release": "SpaWorld-J-blueprint-baselines-20261204-v1",
+  "runtime_receipt": {
+    "prior_pause_receipt_sha256": "9a7ced267f4ca372ddf276d27fb1311c087f940a2b784b14f13ee5617931b755",
+    "node1_dispatch_receipt_sha256": "46d2ec6d1881347fed51e40cef7d50e04e9e637a6d554bb5680149b880b71fb0",
+    "node1_observed_at_epoch_seconds": 1796361879.3411002,
+    "node1_host": "csuvla-node1",
+    "node1_gpu_model": "NVIDIA L20",
+    "node1_gpu_capacity_mib": 49140,
+    "node1_device_total_used_peak_mib": {
+      "2": 39809,
+      "3": 2026,
+      "5": 4625
+    },
+    "node1_initial_workers_sha256": "463dea2802c2748ad7dd7b0ce789258590a024bf81a8961d5647b06517dcd8ef",
+    "node2_dispatch_receipt_sha256": "9455c27d4fdb76f74a164a48d80bb23b3766a6ebf00e9fb93f7c7046bd7aa8ce",
+    "node2_observed_at_epoch_seconds": 1796372557.2740633,
+    "node2_host": "csuvla-node2",
+    "node2_gpu_model": "NVIDIA L20",
+    "node2_gpu_capacity_mib": 49140,
+    "node2_device_total_used_peak_mib": {
+      "2": 47693,
+      "3": 48482,
+      "5": 44363,
+      "4": 47515,
+      "6": 47463,
+      "7": 47463,
+      "1": 48482
+    }
+  },
+  "validation_script_sha256": "c38485b783f5d3bb2be95cb183b8537249be796f499ba5acd59e4e48ec979a81",
+  "artifact_sha256": {
+    "README.md": "7a5d70374d9a2761de248e118dd133f0c44589d42224f5a1d73de88a154f5933",
+    "scores.tsv": "a81193848e083d78e30720006ea787ccce5b17f8a4d4954cd4b18cd9813c8bb2",
+    "coverage.tsv": "7921537648587c86a90f6bd331bb6c0e6663c5297f5866b8cd89825667e3773c",
+    "folds.tsv": "c19526a23408c746c3e8935c03a3604479c8fa9a6e3701acf703777b0a149ba0",
+    "effects.png": "04a65c44ae53145d5a868cc7b36871af4ae35c00a0bbd4259094d3cdb4984c6a"
+  }
+}

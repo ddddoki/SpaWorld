@@ -1,0 +1,19 @@
+method	contrast	analysis	family	metric	value	biological_units	unit_kind	source_donors	target_donors
+TERRA	clinical	primary	expression_effect	PCC_delta_50	0.22266795692930208	3	held-out patients		
+TERRA	clinical	primary	expression_effect	DirAcc_delta_50	0.5166666666666667	3	held-out patients		
+TERRA	clinical	primary	expression_effect	PCC_delta_200	0.19748955724147876	3	held-out patients		
+TERRA	clinical	primary	expression_effect	DirAcc_delta_200	0.5283333333333333	3	held-out patients		
+TERRA	clinical	primary	spatial_structure	Moran_agreement_component	0.9375231799918442	3	held-out patients		
+TERRA	clinical	primary	spatial_structure	LR_CoLoc_F1	0.8863084627790511	3	held-out patients		
+Novae	clinical	primary	expression_effect	PCC_delta_50	0.41696498530728493	3	held-out patients		
+Novae	clinical	primary	expression_effect	DirAcc_delta_50	0.6566666666666666	3	held-out patients		
+Novae	clinical	primary	expression_effect	PCC_delta_200	0.31675260016429235	3	held-out patients		
+Novae	clinical	primary	expression_effect	DirAcc_delta_200	0.6308333333333334	3	held-out patients		
+Novae	clinical	primary	spatial_structure	Moran_agreement_component	0.9072764615500525	3	held-out patients		
+Novae	clinical	primary	spatial_structure	LR_CoLoc_F1	0.6666474996645775	3	held-out patients		
+CellWorld	clinical	primary	expression_effect	PCC_delta_50	0.2891618889140887	3	held-out patients		
+CellWorld	clinical	primary	expression_effect	DirAcc_delta_50	0.58	3	held-out patients		
+CellWorld	clinical	primary	expression_effect	PCC_delta_200	0.19192278029911414	3	held-out patients		
+CellWorld	clinical	primary	expression_effect	DirAcc_delta_200	0.5891666666666667	3	held-out patients		
+CellWorld	clinical	primary	spatial_structure	Moran_agreement_component	0.9409224735818279	3	held-out patients		
+CellWorld	clinical	primary	spatial_structure	LR_CoLoc_F1	0.8516346258281743	3	held-out patients		

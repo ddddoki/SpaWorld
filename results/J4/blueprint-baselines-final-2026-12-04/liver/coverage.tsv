@@ -1,0 +1,49 @@
+method	contrast	analysis	family	metric	status	valid_units	expected_units	reason
+GraphDDPM	external_SCP3359	equal_donor_primary	expression_effect	PCC_delta_50	scored	1	1	
+GraphDDPM	external_SCP3359	equal_donor_primary	expression_effect	DirAcc_delta_50	scored	1	1	
+GraphDDPM	external_SCP3359	equal_donor_primary	expression_effect	PCC_delta_200	scored	1	1	
+GraphDDPM	external_SCP3359	equal_donor_primary	expression_effect	DirAcc_delta_200	scored	1	1	
+GraphDDPM	external_SCP3359	equal_donor_primary	composition_and_mass	JSD_target	scored	1	1	
+GraphDDPM	external_SCP3359	crossed_source_donor_descriptive	expression_effect	PCC_delta_50	scored	9	9	
+GraphDDPM	external_SCP3359	crossed_source_donor_descriptive	expression_effect	DirAcc_delta_50	scored	9	9	
+GraphDDPM	external_SCP3359	crossed_source_donor_descriptive	expression_effect	PCC_delta_200	scored	9	9	
+GraphDDPM	external_SCP3359	crossed_source_donor_descriptive	expression_effect	DirAcc_delta_200	scored	9	9	
+GraphDDPM	external_SCP3359	crossed_source_donor_descriptive	bystander_response	BR_W2_0_20	NA	0	9	This assay has no localized edited-clone intervention.
+GraphDDPM	external_SCP3359	crossed_source_donor_descriptive	bystander_response	BR_W2_20_50	NA	0	9	This assay has no localized edited-clone intervention.
+GraphDDPM	external_SCP3359	crossed_source_donor_descriptive	bystander_response	BR_W2_50_100	NA	0	9	This assay has no localized edited-clone intervention.
+GraphDDPM	external_SCP3359	crossed_source_donor_descriptive	bystander_response	BR_W2_100_200	NA	0	9	This assay has no localized edited-clone intervention.
+GraphDDPM	external_SCP3359	crossed_source_donor_descriptive	bystander_response	DecaySlopeErr	NA	0	9	This assay has no localized edited-clone intervention.
+GraphDDPM	external_SCP3359	crossed_source_donor_descriptive	composition_and_mass	JSD_target	scored	9	9	
+GraphDDPM	external_SCP3359	crossed_source_donor_descriptive	composition_and_mass	WFR_MassErr	NA	0	9	The sampled tissue sections lack comparable absolute subgroup mass and proliferation or death denominators.
+GraphDDPM	external_SCP3359	crossed_source_donor_descriptive	composition_and_mass	WFR_mass_direction_accuracy	NA	0	9	Absolute change direction cannot be established from relative section counts.
+GraphDDPM	external_SCP3359	crossed_source_donor_descriptive	spatial_structure	BASF	NA	0	9	This frozen assay has no validated correspondence of labeled tissue boundaries.
+GraphDDPM	external_SCP3359	crossed_source_donor_descriptive	spatial_structure	Moran_agreement_component	scored	9	9	
+GraphDDPM	external_SCP3359	crossed_source_donor_descriptive	spatial_structure	LR_CoLoc_F1	scored	9	9	
+GraphDDPM	external_SCP3359	crossed_source_donor_descriptive	dynamical_stability	ZeroDrift	NA	0	9	This fitted baseline does not expose the empty-action latent displacement used by this scorer.
+GraphDDPM	external_SCP3359	crossed_source_donor_descriptive	dynamical_stability	RolloutDiv_T3	NA	0	9	This score applies to the third horizon of the E9.5 source-only rollout.
+GraphDDPM	external_SCP3359	crossed_source_donor_descriptive	dynamical_stability	RolloutDiv_T4	NA	0	9	This score applies to the fourth horizon of the E9.5 source-only rollout.
+GraphDDPM	external_SCP3359	crossed_source_donor_descriptive	dynamical_stability	rollout_expression_JSD	NA	0	9	This score applies to the E9.5 source-only rollout.
+OTCFM	external_SCP3359	equal_donor_primary	expression_effect	PCC_delta_50	scored	1	1	
+OTCFM	external_SCP3359	equal_donor_primary	expression_effect	DirAcc_delta_50	scored	1	1	
+OTCFM	external_SCP3359	equal_donor_primary	expression_effect	PCC_delta_200	scored	1	1	
+OTCFM	external_SCP3359	equal_donor_primary	expression_effect	DirAcc_delta_200	scored	1	1	
+OTCFM	external_SCP3359	equal_donor_primary	composition_and_mass	JSD_target	scored	1	1	
+OTCFM	external_SCP3359	crossed_source_donor_descriptive	expression_effect	PCC_delta_50	scored	9	9	
+OTCFM	external_SCP3359	crossed_source_donor_descriptive	expression_effect	DirAcc_delta_50	scored	9	9	
+OTCFM	external_SCP3359	crossed_source_donor_descriptive	expression_effect	PCC_delta_200	scored	9	9	
+OTCFM	external_SCP3359	crossed_source_donor_descriptive	expression_effect	DirAcc_delta_200	scored	9	9	
+OTCFM	external_SCP3359	crossed_source_donor_descriptive	bystander_response	BR_W2_0_20	NA	0	9	This assay has no localized edited-clone intervention.
+OTCFM	external_SCP3359	crossed_source_donor_descriptive	bystander_response	BR_W2_20_50	NA	0	9	This assay has no localized edited-clone intervention.
+OTCFM	external_SCP3359	crossed_source_donor_descriptive	bystander_response	BR_W2_50_100	NA	0	9	This assay has no localized edited-clone intervention.
+OTCFM	external_SCP3359	crossed_source_donor_descriptive	bystander_response	BR_W2_100_200	NA	0	9	This assay has no localized edited-clone intervention.
+OTCFM	external_SCP3359	crossed_source_donor_descriptive	bystander_response	DecaySlopeErr	NA	0	9	This assay has no localized edited-clone intervention.
+OTCFM	external_SCP3359	crossed_source_donor_descriptive	composition_and_mass	JSD_target	scored	9	9	
+OTCFM	external_SCP3359	crossed_source_donor_descriptive	composition_and_mass	WFR_MassErr	NA	0	9	The sampled tissue sections lack comparable absolute subgroup mass and proliferation or death denominators.
+OTCFM	external_SCP3359	crossed_source_donor_descriptive	composition_and_mass	WFR_mass_direction_accuracy	NA	0	9	Absolute change direction cannot be established from relative section counts.
+OTCFM	external_SCP3359	crossed_source_donor_descriptive	spatial_structure	BASF	NA	0	9	This frozen assay has no validated correspondence of labeled tissue boundaries.
+OTCFM	external_SCP3359	crossed_source_donor_descriptive	spatial_structure	Moran_agreement_component	scored	9	9	
+OTCFM	external_SCP3359	crossed_source_donor_descriptive	spatial_structure	LR_CoLoc_F1	scored	9	9	
+OTCFM	external_SCP3359	crossed_source_donor_descriptive	dynamical_stability	ZeroDrift	scored	9	9	
+OTCFM	external_SCP3359	crossed_source_donor_descriptive	dynamical_stability	RolloutDiv_T3	NA	0	9	This score applies to the third horizon of the E9.5 source-only rollout.
+OTCFM	external_SCP3359	crossed_source_donor_descriptive	dynamical_stability	RolloutDiv_T4	NA	0	9	This score applies to the fourth horizon of the E9.5 source-only rollout.
+OTCFM	external_SCP3359	crossed_source_donor_descriptive	dynamical_stability	rollout_expression_JSD	NA	0	9	This score applies to the E9.5 source-only rollout.

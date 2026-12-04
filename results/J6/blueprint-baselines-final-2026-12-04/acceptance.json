@@ -1,0 +1,69 @@
+{
+  "status": "complete",
+  "fold_status_counts": {
+    "validated": 80,
+    "inapplicable": 2
+  },
+  "runtime_receipt": {
+    "prior_pause_receipt_sha256": "9a7ced267f4ca372ddf276d27fb1311c087f940a2b784b14f13ee5617931b755",
+    "node1_dispatch_receipt_sha256": "46d2ec6d1881347fed51e40cef7d50e04e9e637a6d554bb5680149b880b71fb0",
+    "node1_observed_at_epoch_seconds": 1796361879.3411002,
+    "node1_host": "csuvla-node1",
+    "node1_gpu_model": "NVIDIA L20",
+    "node1_gpu_capacity_mib": 49140,
+    "node1_device_total_used_peak_mib": {
+      "2": 39809,
+      "3": 2026,
+      "5": 4625
+    },
+    "node1_initial_workers_sha256": "463dea2802c2748ad7dd7b0ce789258590a024bf81a8961d5647b06517dcd8ef",
+    "node2_dispatch_receipt_sha256": "9455c27d4fdb76f74a164a48d80bb23b3766a6ebf00e9fb93f7c7046bd7aa8ce",
+    "node2_observed_at_epoch_seconds": 1796372557.2740633,
+    "node2_host": "csuvla-node2",
+    "node2_gpu_model": "NVIDIA L20",
+    "node2_gpu_capacity_mib": 49140,
+    "node2_device_total_used_peak_mib": {
+      "2": 47693,
+      "3": 48482,
+      "5": 44363,
+      "4": 47515,
+      "6": 47463,
+      "7": 47463,
+      "1": 48482
+    }
+  },
+  "bundle_sha256": {
+    "../../J1/blueprint-baselines-final-2026-12-04/fish/acceptance.json": "79513de457762d0aed5a6d7536810a43261a59a226c871136389e436c36b4a55",
+    "../../J1/blueprint-baselines-final-2026-12-04/pmap/acceptance.json": "47b68958813e7b79c3f7ccff696bc5421378fee5b6d4003337fe57066ba13e4e",
+    "../../J2/blueprint-baselines-final-2026-12-04/clinical/acceptance.json": "64c84a0b0febfd6b2b6488c5dac5eacc9f13f8187760864a6d8683614e0f0d76",
+    "../../J2/blueprint-baselines-final-2026-12-04/development/acceptance.json": "96f7ae3ee1f3f18a56d662e2559da2f9e125c33b727212fd4fbe3cf7bc43bfb2",
+    "../../J2/blueprint-baselines-final-2026-12-04/fish/acceptance.json": "9493515d2d6ecb1d8fa9d53e159d578e2220380d2bc24cb9efd3203b1510d639",
+    "../../J2/blueprint-baselines-final-2026-12-04/liver/acceptance.json": "b1a0dd7560458b8a64a526229881a5b8e000d8c720815b7badfbcaa7a66baa00",
+    "../../J2/blueprint-baselines-final-2026-12-04/pmap/acceptance.json": "df859ed2fe505836037b089665e0a30f069a7a0661bb3a12d5529b174015ed90",
+    "../../J3/blueprint-baselines-final-2026-12-04/clinical/acceptance.json": "cc19ea4d208fb4132f3936c47bebd8b94ff0ca8407f763d2e1e04ea1ac6e9cf3",
+    "../../J3/blueprint-baselines-final-2026-12-04/development/acceptance.json": "ddd57e07f88f581b7ba86f55054c0f073fd64dec20095cc76c635851155db942",
+    "../../J3/blueprint-baselines-final-2026-12-04/fish/acceptance.json": "e69ad7b926a43be26028246580f6a6658bfa1f5a33593a21f234040d502f0877",
+    "../../J3/blueprint-baselines-final-2026-12-04/liver/acceptance.json": "3c46f27a8f1e9b367c53ed7e8f3c742d8e95c43659de02a56cb8d02aa2a2c2e8",
+    "../../J3/blueprint-baselines-final-2026-12-04/pmap/acceptance.json": "b40a603662844227893796103941a045cec9f970f454b8787e18628ec0ac45f1",
+    "../../J4/blueprint-baselines-final-2026-12-04/clinical/acceptance.json": "74d7fa55944217dac053842ab2675c371cb7a84cf718cb5c742828e7f3eaf215",
+    "../../J4/blueprint-baselines-final-2026-12-04/development/acceptance.json": "0bfe23a038e0c2ad4dcdf6df680afee246a15aa90d43c2c01732a16096ad562d",
+    "../../J4/blueprint-baselines-final-2026-12-04/fish/acceptance.json": "fc2bf2d260dc361a3ba1b761bde3ad6d5e7018167cbb8aa2fd71fa6c63ec1a16",
+    "../../J4/blueprint-baselines-final-2026-12-04/liver/acceptance.json": "e4cb8582fb909d168d6e32dea3510e3c48c09045a2c0e97734cc62a3eb602edb",
+    "../../J4/blueprint-baselines-final-2026-12-04/pmap/acceptance.json": "786858137abf96bf81f369b1469fcb141554a5fee967fdd672191f70db5a1bb9"
+  },
+  "table_sha256": {
+    "README.md": "99673ff096ee7ef29ea665068678226ccb81d1ef47af5603d9859a99649444fb",
+    "run_matrix.tsv": "909d557c23e3d75f27eb941973f783a98c899c1238a53bc291fa761e45124296",
+    "combined_scores.tsv": "44ee1b541eb4d2be05c5cdca968023e2cb9665113a0e7100464ebdaf4e67dae1",
+    "coverage.tsv": "80528e94829e3640682b84196668689e82242af197ea49ad31cca66c16323395",
+    "folds.tsv": "607e062d3b6377a36b3a98daa9975aa5b446c85cc67ffc854b9e8e262f73d358",
+    "effects.png": "4eb9feb04d7721036e1d550d892d6f75ba985cd1efaf8afc2eb2839219bdceec"
+  },
+  "source_export_receipt_sha256": "9c96861deab0cd8c4888393b5a7e7df695f50290b1973bcff47674e255c9f412",
+  "fold_completion_origins": {
+    "preexisting": 40,
+    "node2": 13,
+    "node1": 27
+  },
+  "validated_suite_fit_count": 80
+}

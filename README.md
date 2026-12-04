@@ -38,9 +38,10 @@
 | [H3 · Bench 1 蓝图五项损失](results/H3/bench1-blueprint-loss-2026-12-04/README.md) | 训练折内定标并验证后，每折重训 12 轮。Perturb-FISH 与 Perturb-Map 的 RMSE 为 0.06384、0.12804，均高于训练组平均变化基线。四份权重回放通过。 |
 | [H3 · Bench 1 蓝图五维评分](results/H3/fourbench-blueprint-scores-2026-12-04/bench1/README.md) | Perturb-FISH 留出 7 种扰动，Perturb-Map 按小鼠三折。表中保留可评分维度和缺失真值说明。 |
 | [H3 · Bench 3 蓝图五维评分](results/H3/fourbench-blueprint-scores-2026-12-04/bench3/README.md) | 黑色素瘤患者三折，按患者等权，并分层报告应答与非应答组。 |
-| [J1 · Bench 1 单细胞扰动基线](results/J1/blueprint-baselines-2026-12-04/README.md) | GEARS、CPA、CellOT 均通过 Perturb-Map 逐鼠三折和 Perturb-FISH 扰动留出验收。12 个已保存折各训练 12 轮。 |
-| [J2 · 蓝图预训练编码器基线](results/J2/blueprint-baselines-2026-12-04/README.md) | 收录冻结 TERRA、Novae 和 CellWorld 的已验收结果，逐折保留输入覆盖与权重校验。 |
-| [J3 · 蓝图空间动力学基线](results/J3/blueprint-baselines-2026-12-04/README.md) | 收录动作条件 moscot 与 NRDO 启发的反应扩散对照。 |
-| [J4 · 蓝图图生成与传输基线](results/J4/blueprint-baselines-2026-12-04/README.md) | 收录 Graph Transformer + DDPM 和标准 OT-CFM 项目实现的已验收划分。 |
+| [J1 · Bench 1 单细胞扰动基线](results/J1/blueprint-baselines-final-2026-12-04/README.md) | GEARS、CPA 和 CellOT 在两个 Bench 1 数据集共 12 个适用折通过验收。 |
+| [J2 · 蓝图预训练编码器基线](results/J2/blueprint-baselines-final-2026-12-04/README.md) | TERRA、Novae + PerturbMLP 和 CellWorld 共 28 个适用折通过验收，附逐折输入覆盖。 |
+| [J3 · 蓝图空间动力学基线](results/J3/blueprint-baselines-final-2026-12-04/README.md) | 动作条件 moscot 和 NRDO 启发的反应扩散对照，共 20 个适用折通过验收。 |
+| [J4 · 蓝图图生成与传输基线](results/J4/blueprint-baselines-final-2026-12-04/README.md) | Graph Transformer + DDPM 和 Standard OT-CFM，共 20 个适用折通过验收。 |
 | [H3 · SpaWorld 四个基准的冻结检验](results/H3/paused-checkpoints-2026-12-04/README.md) | 9/10 个划分已有分数。Bench 1 和 Bench 3 各折完成 12 轮，MOSTA 为第 6 轮，SCP3359 肝病外部检验为第 5 轮。 |
 | [J6 · 十种 baseline 的冻结检验](results/J6/paused-checkpoints-2026-12-04/README.md) | 共 43 份逐折评分，包括此前完成的 40 份，以及暂停后用现有检查点评估的 3 份。各方法采用本项目的适配配置。 |
+| [J6 · 蓝图 baseline 全量结果](results/J6/blueprint-baselines-final-2026-12-04/README.md) | 十种方法、四套基准共 80 个适用折全部通过验收，每折完成 12 轮。总表保留多步外推与缺失指标说明。 |

@@ -1,0 +1,55 @@
+{
+  "task": "J3",
+  "assay": "development",
+  "methods": [
+    "Moscot",
+    "NRDO"
+  ],
+  "all_outer_epochs": 12,
+  "required_folds_per_method": [
+    "hold_E11.5",
+    "rollout_E9.5_4steps"
+  ],
+  "accepted_fold_count": 4,
+  "fold_origin_counts": {
+    "node1": 4
+  },
+  "input_release": "SpaWorld-H3-fourbench-novae78-20261204-r1",
+  "baseline_release": "SpaWorld-J-blueprint-baselines-20261204-v1",
+  "runtime_receipt": {
+    "prior_pause_receipt_sha256": "9a7ced267f4ca372ddf276d27fb1311c087f940a2b784b14f13ee5617931b755",
+    "node1_dispatch_receipt_sha256": "46d2ec6d1881347fed51e40cef7d50e04e9e637a6d554bb5680149b880b71fb0",
+    "node1_observed_at_epoch_seconds": 1796361879.3411002,
+    "node1_host": "csuvla-node1",
+    "node1_gpu_model": "NVIDIA L20",
+    "node1_gpu_capacity_mib": 49140,
+    "node1_device_total_used_peak_mib": {
+      "2": 39809,
+      "3": 2026,
+      "5": 4625
+    },
+    "node1_initial_workers_sha256": "463dea2802c2748ad7dd7b0ce789258590a024bf81a8961d5647b06517dcd8ef",
+    "node2_dispatch_receipt_sha256": "9455c27d4fdb76f74a164a48d80bb23b3766a6ebf00e9fb93f7c7046bd7aa8ce",
+    "node2_observed_at_epoch_seconds": 1796372557.2740633,
+    "node2_host": "csuvla-node2",
+    "node2_gpu_model": "NVIDIA L20",
+    "node2_gpu_capacity_mib": 49140,
+    "node2_device_total_used_peak_mib": {
+      "2": 47693,
+      "3": 48482,
+      "5": 44363,
+      "4": 47515,
+      "6": 47463,
+      "7": 47463,
+      "1": 48482
+    }
+  },
+  "validation_script_sha256": "c38485b783f5d3bb2be95cb183b8537249be796f499ba5acd59e4e48ec979a81",
+  "artifact_sha256": {
+    "README.md": "6ebe669982d15f705f8fc50dcb041d6b6ea0da9754e93467cc8668ac83fcaea2",
+    "scores.tsv": "6b02a29f9283df086fe76fd8504aa49a999547c852aa56047edadcab0445ed5e",
+    "coverage.tsv": "0f00a081f103db777d2fdd4108fcf11418c82368ec20b1f7d4d62c87094da171",
+    "folds.tsv": "5f16524804dd94128ed07745770f19d12e09f8b39d5753c4a9078edb24d9be30",
+    "effects.png": "7f25e36c07844edaa72fc761138c946f295246165d6e073bd011385fa92fb3a8"
+  }
+}

@@ -1,0 +1,6 @@
+method	contrast	analysis	family	metric	value	biological_units	unit_kind	source_donors	target_donors
+GraphDDPM	fish	primary	expression_effect	PCC_delta_50	-0.0669723261236188	7	held-out perturbations		
+GraphDDPM	fish	primary	expression_effect	DirAcc_delta_50	0.39999999999999997	7	held-out perturbations		
+OTCFM	fish	primary	expression_effect	PCC_delta_50	0.11332760820537292	7	held-out perturbations		
+OTCFM	fish	primary	expression_effect	DirAcc_delta_50	0.5085714285714286	7	held-out perturbations		
+OTCFM	fish	primary	dynamical_stability	ZeroDrift	22.65887024336973	7	held-out perturbations		
