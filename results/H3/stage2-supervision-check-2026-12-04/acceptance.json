@@ -1,0 +1,111 @@
+{
+  "scope": "training-entry and evaluator validation",
+  "formal_training_started": false,
+  "optimizer_steps": 0,
+  "device": "CPU",
+  "seed": 20261204,
+  "h1_sha256": "bc55b6fafee9a12bfe7181b84ab161cb7246868a3e7891a017fd4b18282f7ba5",
+  "platform_reference": {
+    "source": "GSE243280/sample1",
+    "scope": "external training-only technical reference",
+    "platforms": [
+      "Xenium",
+      "Visium CytAssist"
+    ],
+    "tissue_blocks": 1,
+    "genes": 298,
+    "spots": 3780,
+    "xenium_cells_in_kept_spots": 60090,
+    "matched_median_gene_correlation": 0.2973909558753136,
+    "permuted_median_gene_correlation": 0.0015564616093055126,
+    "files": {
+      "visium.h5": "6b00ec1f4abcafde2d2f140ea0456553dd47b8279c684a38eaa45adc09e72a4b",
+      "spatial.tar.gz": "3586e86078275fd49b6ede4add40d5222bb8410fcf6e5ba5207bdbe9a0c66267",
+      "cell_feature_matrix.h5": "681e1c1dfce0e517aa63a43dcdbe25df3de81498a3684f4168c9a8e166a48404",
+      "cells.parquet": "aac8cc395143de2d7a73a951028686c9eb4c06b9a3b32677ff1413cd20f65bd3",
+      "experiment.xenium": "9ae8b95739f4b475e01c2f7d22ce17609813e76290794f190d8d9efe4235eac8"
+    },
+    "sha256": "ed521a8494ca18479265f0ccfa7a9698e5ddf19fe75de6ebeb9e93cf89f94331"
+  },
+  "rollout": {
+    "source_stage": "E14.5",
+    "source_bins": 64,
+    "horizons": 4,
+    "first_step_max_error": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "heldout_endpoints_opened": 0
+  },
+  "metric_regressions_passed": true,
+  "tracking_control": {
+    "source": "CTC Fluo-N2DL-HeLa / training movie 01",
+    "source_url": "https://data.celltrackingchallenge.net/training-datasets/Fluo-N2DL-HeLa.zip",
+    "scope": "geometry and mass interface control only",
+    "source_frame": 1,
+    "target_frame": 2,
+    "source_nuclei": 42,
+    "target_nuclei": 43,
+    "confirmed_divisions": 1,
+    "continued_median_displacement_um": 0.9121677477306809,
+    "UOT_support": [
+      42,
+      42,
+      42
+    ],
+    "output_gradient_norms": [
+      0.0335741750895977,
+      15.200883865356445,
+      0.027576664462685585
+    ],
+    "no_division_control": {
+      "WFR_MassErr": 0.016503504299046318,
+      "WFR_mass_direction_accuracy": 0.9761904761904762
+    },
+    "hashes": {
+      "01_GT/TRA/man_track.txt": "69555a1471cef43ad20dbd7b21800ff7db01e02c53dc2b0318ef483a12107963",
+      "01_GT/TRA/man_track001.tif": "cc166008967ef3893edd8e9736783a9a4b79dd4aacbe28789c51506daad052ac",
+      "01/t001.tif": "4d8cd5a4551f49900a9f4beabc30640fc391a2aa40316652774b06991e1553a9",
+      "01_GT/TRA/man_track002.tif": "208926e099c631c0a9bca1bd051a07daf31842bdddffbb1213b2021850c5f3c1",
+      "01/t002.tif": "70ea023047626ca91fbda9323d69cd38ae4302dc218d9321a81d9be1ef0a2184"
+    },
+    "benchmark_rows": 0,
+    "optimizer_steps": 0
+  },
+  "mosta_training_pair_appearances": 8,
+  "mosta_distinct_transitions": 6,
+  "mosta_median_error_range_um": [
+    285.43373969169966,
+    1358.1391163741441
+  ],
+  "strict_dynamic_gate": "MOSTA rollout inner split rejected before fitting because both registered_um and absolute_mass are unavailable",
+  "code_sha256": {
+    "prepare_platform.py": "9d03ab6dbe4f56e56243405095063c4b84c67fb2f2e48eb8658b7dd191948a06",
+    "supervision.py": "7395a9465004485ead244c79a5cb7d98b3e180fba14e4071e9d6a0c7e223033b",
+    "fit_fold.py": "898beba1cc9c63b5319775c01eef18fda8d94f73eab8476ce2153682f1cb9567",
+    "stage2.py": "94b074696cdc5b9aa3273ffe651c022da9f1d646accc7253238fe67229de4074",
+    "bench1_existing.py": "08a5a9b96cd5aae17a81bce1e478de807141331e8762b8b34055f05404b46bd3",
+    "score_heldout.py": "96c2c3ed318f4c73a9449bd075de08717706155143cca96d5997a5ffbcd286be",
+    "score_metrics.py": "2adad3deba84d198cacb944bcac0219cc032e5b6084db7bfe22e336f367b49a6",
+    "score_evidence.py": "2c194d8fcf0dc7b79e8d68d5aeb2a3b551be69785b8df2da2dace5a9ba882e95",
+    "score_release.py": "f1f1041dd6f2c83d6b3f1c95f5f118eaec48138042766ae5a6577c68734e2bdf",
+    "full_core_check.py": "5a5030c93f60561aa69b1afdfd40b19e8c4b25d64021469e7832f756ef8cb4ae",
+    "check_repair.py": "bc88d851a18f35999f60fd80b1ec508903e6d855c9c66f6f92fd0054cb5ee54e",
+    "check_tracking_geometry.py": "970319cfcca4af6a29965dd8ea780c5e31a0102802dccc1beb79d65f06b4ce25",
+    "benchmark_worker.py": "f6f27e502f6f37c183f1728b01965d03546e17f9ce354ac399c84dd38bab1529",
+    "score_after_fit.py": "d258bb83eef6dc38b493aa6f1dccfc3a4e28cd649c340761ac9229fbf39dbd53"
+  },
+  "source_receipt_sha256": {
+    "core_clinical.json": "cee02ce18ac082423974beef3d10ca3f615cebf7bff13be96760420b10346588",
+    "core_development.json": "fbe14337dfa9e8abde6b0b98f56c9d8a697f76c60987448ee49f5da4ac32ea5a",
+    "core_liver.json": "ff3be938dab32bd72429272022d4cac64373da67f868a7ea9f666762755b6d7c",
+    "janesick_platform.json": "5881ae8f961ce369a02cd08f700ebd41ad359888cde8d6f13011e265e4cd7834",
+    "repair.json": "3afeea0b708e228d9730443094f5495cc2aa3b74bd7d44275976b5222cd22373",
+    "tracking.json": "b7528fdf8a90c76039bc64e34f940bbc35c3e1e06426a11fe5f55973f439f014"
+  },
+  "output_sha256": {
+    "coverage.tsv": "0c9df62fe01caf77046b3147d1aba953e15833527591a70c045b5ad8128cd2dd",
+    "platform-registration.png": "122888aee42b0f4ee86768cb3daab9ddab652da3ab753d63e501a1b8bc768634"
+  }
+}

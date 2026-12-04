@@ -1,0 +1,6 @@
+dataset	fold	state_rows	registered_position_rows	comparable_mass_rows	platform_observations	platform_encoder_grad_l2	optimizer_steps
+fish	unseen_perturbation	53	0	0	64	0.06385831534862518	0
+pmap	held_mouse_1	37	0	0	64	0.06385831534862518	0
+development	hold_E11.5	106	0	0	64	0.050725240260362625	0
+clinical	melanoma_primary_2	508	0	0	64	0.050725240260362625	0
+liver	external_SCP3359	21	0	0	64	0.050725240260362625	0
