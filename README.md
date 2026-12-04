@@ -36,3 +36,4 @@
 | [H3 · Bench 1 细胞表达组成旁路](results/H3/bench1-composition-2026-12-03/README.md) | 同机配对重训后，旁路使 Perturb-Map 的 RMSE 从 0.09652 降到 0.09146，Perturb-FISH 从 0.06222 升到 0.06453。8 份权重回放通过。 |
 | [H3 · Bench 1 蓝图五项损失](results/H3/bench1-blueprint-loss-2026-12-04/README.md) | 训练折内定标并验证后，每折重训 12 轮。Perturb-FISH 与 Perturb-Map 的 RMSE 为 0.06384、0.12804，均高于训练组平均变化基线。四份权重回放通过。 |
 | [H3 · Bench 1 蓝图五维评分](results/H3/fourbench-blueprint-scores-2026-12-04/bench1/README.md) | Perturb-FISH 留出 7 种扰动，Perturb-Map 按小鼠三折。表中保留可评分维度和缺失真值说明。 |
+| [H3 · Bench 3 蓝图五维评分](results/H3/fourbench-blueprint-scores-2026-12-04/bench3/README.md) | 黑色素瘤患者三折，按患者等权，并分层报告应答与非应答组。 |
