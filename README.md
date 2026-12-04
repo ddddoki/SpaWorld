@@ -37,3 +37,4 @@
 | [H3 · Bench 1 蓝图五项损失](results/H3/bench1-blueprint-loss-2026-12-04/README.md) | 训练折内定标并验证后，每折重训 12 轮。Perturb-FISH 与 Perturb-Map 的 RMSE 为 0.06384、0.12804，均高于训练组平均变化基线。四份权重回放通过。 |
 | [H3 · Bench 1 蓝图五维评分](results/H3/fourbench-blueprint-scores-2026-12-04/bench1/README.md) | Perturb-FISH 留出 7 种扰动，Perturb-Map 按小鼠三折。表中保留可评分维度和缺失真值说明。 |
 | [H3 · Bench 3 蓝图五维评分](results/H3/fourbench-blueprint-scores-2026-12-04/bench3/README.md) | 黑色素瘤患者三折，按患者等权，并分层报告应答与非应答组。 |
+| [J1 · Bench 1 单细胞扰动基线](results/J1/blueprint-baselines-2026-12-04/README.md) | GEARS、CPA、CellOT 均通过 Perturb-Map 逐鼠三折和 Perturb-FISH 扰动留出验收。12 个已保存折各训练 12 轮。 |
