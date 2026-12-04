@@ -1,0 +1,79 @@
+{
+  "revision": "endpoint-response-v2",
+  "test_type": "Bench 1 one-epoch inner-holdout comparison; Bench 2–4 small training-block gradient probes",
+  "h1_sha256": "bc55b6fafee9a12bfe7181b84ab161cb7246868a3e7891a017fd4b18282f7ba5",
+  "training_protocols_checked": 10,
+  "outer_test_outcomes_scored": false,
+  "outer_training_epochs_run": 0,
+  "seed_note": "Bench 1 model initialization and optimizer schedule reset to the same seed for both variants; Bench 2–4 seeded during Fit initialization.",
+  "receipt_sha256": {
+    "check_clinical_melanoma_primary_1.json": "2ad82ebd4207ad2641d037c0f6d5f96c9d9c9ef46a2c4d2d43615fadbcfd2623",
+    "check_clinical_melanoma_primary_2.json": "84f7e167f75524eadf9325a959851a85947946d202a318ebd147b5421455406d",
+    "check_clinical_melanoma_primary_3.json": "4200eb4e68d252b29945751997b923561c7864ab2085b13e5176760bd2d61aac",
+    "check_development_hold_E11.5.json": "e4e3d5218a6cc4cc18c55687ae31dd4800b75b6e50cffea8a524f317aca77ba7",
+    "check_development_rollout_E9.5_4steps.json": "247d0548ed38668f6d78319f7fc68a548fa14cc0e2de607e3ea2b88e8dd61393",
+    "check_fish_1.json": "f0b725bdb25f26006603175587ea77c9f51705966dca8f958bfeaa5197cd9f38",
+    "check_liver_external_SCP3359.json": "9bead5b34540df387b48cc7d9213268372deede9a18659783a4815a65fb0b619",
+    "check_pmap_1.json": "713d7067e2fa0414fe8d9ad173963ce23e1ec3a63a7a52f8b6cf042d2cf34c6c",
+    "check_pmap_2.json": "d1a8c98a088f316d005770c2c36e246e80cc5655692a9c2729c7fe46001b5e91",
+    "check_pmap_3.json": "e5d03178c4c3bb10b4a8a4ba5d3da0efe6f08bec0d716866a8114d0462ce27c1"
+  },
+  "code": {
+    "check_response.py": "c3df3889a4aa95926f749562bc07fbb488c5debe0eec2e4a114313c95c00ad7f",
+    "bench1_existing.py": "08022bf1354d2c8b04b16d3a809af4d2c08d25dbf089c4ad5e42f475395d6058",
+    "stage2.py": "69cb8d2e4a5c17e5a6a6de5ee8148824d3f9de01660fc2cc7e5461e6c7640527",
+    "fit_fold.py": "5541b0c1fcf8d03dfb4e71243494de26ef05b0e67e06e3647e0698544bbfee2e",
+    "train_blueprint.py": "d52de11d0308936efc892cb7fd4e52ff2e8f0cc1e918f0766c2f0281c5220037",
+    "response.py": "b2f13cf6c31550fcfd8f607bb6c5def03d3acd58b8f062cb51859ad8cf3a0997",
+    "score_heldout.py": "f8959471cda5777fd00acbf6bf5217b6314804e9281ec74a99f911a29c178b27",
+    "score_release.py": "62afd208837099737a6fc80b3ad2742cfb08def0b03d76d5a90357ffd54ea109"
+  },
+  "inputs": {
+    "clinical/melanoma_primary_1": {
+      "inner_targets": "36ce373117a0c30ca8d008924f632cd9e9db7f6534841d0264ebe27cf77df5c9",
+      "inner_selection": "cd007434357b20f3f9776a0e51935c6da4ac21b37dc25618151cf91a03a547b1",
+      "outer_train_manifest": "1e0e720c3c01a59c00154d29385cf3762deb2caf720240af9d84267e7cb8729d"
+    },
+    "clinical/melanoma_primary_2": {
+      "inner_targets": "ce43885ae7d3e82ffb5e8a8d6394bcffa13996b7feb7bd9b831ab1c8f6128ac6",
+      "inner_selection": "88b3cc3bbb7019cd6caab3984b91717a9523392a25146697e3e33f77084dc6b1",
+      "outer_train_manifest": "b05cf6d53616e12ef77e1d2bd7d88443ab93e75157d73a7728bead2344bda7fb"
+    },
+    "clinical/melanoma_primary_3": {
+      "inner_targets": "ce43885ae7d3e82ffb5e8a8d6394bcffa13996b7feb7bd9b831ab1c8f6128ac6",
+      "inner_selection": "5606d7e7db6d8bd5f641915d1b11a9937b8d2cfa5cb04147799438a71a0ee63c",
+      "outer_train_manifest": "8af2972e059cb97714591ad624390b25f0f5cfc33908963974816f3ac40f461c"
+    },
+    "development/hold_E11.5": {
+      "inner_targets": "4eec58fa12be38357791ff23eb2a617d89696461aca9393b356026c2fb94c096",
+      "inner_selection": "6f378fe0167b76a7c607f5c1945c0a3574b0cf86c5023c2b9be994d34eba0d1e",
+      "outer_train_manifest": "ed2fc53fd00d02b65f329a744487060e831671fa2510935b485b778378849908"
+    },
+    "development/rollout_E9.5_4steps": {
+      "inner_targets": "7ee0937c4c773523793f3693a81991459c838096c021b897947beb30b7690678",
+      "inner_selection": "68be8b3f85fc9a57fe95a7e8b2d3ef8a99dce2d77998ef18ce635de49261bf8f",
+      "outer_train_manifest": "2941effacbac696eba62e275ab2f563b22e3a9ff3b4753c30847f416ce0ada3f"
+    },
+    "liver/external_SCP3359": {
+      "inner_targets": "28c227e5a0115a363e8c1048881393b81daa13dd55590d01747567d36177f3b5",
+      "inner_selection": "50b49758843da30c09c86a27dd116fe760fe4ee5fabfcaf041f213414e31c072",
+      "outer_train_manifest": "2adca0a77e80d19b79badded09f628849343611e3b896d33b64855abf4086308"
+    },
+    "fish": {
+      "manifest": "184cd3c1737fc3db1edf72dc89551eb380ce6d5fe0071731e27adf150755e09e",
+      "membership": "e1ce860e4191aaec0ec5fa6db56ebac039277a53dc5951bcc1f1de32600b06f7"
+    },
+    "pmap": {
+      "manifest": "03a34917a96d6678c8ff55878c19efb0f534816b7d56c1ff211cba854c2d4acd",
+      "membership": "f45ee861a095d09c10a01e49d28fcd80a0b0f863b4b75635972b3235235b77b5"
+    }
+  },
+  "earlier_bench1_entry": "08a5a9b96cd5aae17a81bce1e478de807141331e8762b8b34055f05404b46bd3",
+  "device": "cpu",
+  "output_sha256": {
+    "inner_scores.tsv": "1225215f993752e1cfee8f94be0432b8d043995151d3242c34ec19b3e9e3aa4e",
+    "training_probes.tsv": "ae20eb8d7c8ecce80185d5e51f66dd2ebb15a2beca43b6fcb15672c508c578e7",
+    "spot_geometry.tsv": "f9106d1f91d0f71763e17541111509bfa064f115b2af5dcfefb670b852b9a102",
+    "inner_validation.png": "0ec21d59cf9bf9ef6ed9065ec69647fdecc9ab5c26549e734f85bea09be2509f"
+  }
+}

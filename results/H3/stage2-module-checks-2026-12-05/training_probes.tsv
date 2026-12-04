@@ -1,0 +1,7 @@
+assay	outer_protocol	inner_training_pairs	seed	observations	state_support	position_support	absolute_growth_support	platform_support	gene_response_grad_norm	velocity_action_grad_norm	drug_identity_grad_norm	start_day_grad_norm
+clinical	melanoma_primary_1	1	20261204	24	24	0	0	64	25.368202209472656	638.05908203125	0.5699149966239929	NA
+clinical	melanoma_primary_2	2	20261204	24	24	0	0	64	16.348207473754883	298.777587890625	0.1753600537776947	NA
+clinical	melanoma_primary_3	2	20261204	24	24	0	0	64	16.348207473754883	298.777587890625	0.1753600537776947	NA
+development	hold_E11.5	5	20261204	24	24	0	0	64	32.221824645996094	69.44584655761719	NA	0.1255963146686554
+development	rollout_E9.5_4steps	1	20261204	24	24	0	0	64	21.349903106689453	164.3864288330078	NA	0.3943001329898834
+liver	external_SCP3359	258	20261204	24	24	0	0	64	13.860918045043945	213.03038024902344	NA	NA
