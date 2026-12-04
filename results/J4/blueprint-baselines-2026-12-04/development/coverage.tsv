@@ -1,0 +1,96 @@
+method	contrast	analysis	family	metric	status	valid_units	expected_units	reason
+OTCFM	hold_E11.5	primary	expression_effect	PCC_delta_50	scored	1	1	
+OTCFM	hold_E11.5	primary	expression_effect	DirAcc_delta_50	scored	1	1	
+OTCFM	hold_E11.5	primary	expression_effect	PCC_delta_200	scored	1	1	
+OTCFM	hold_E11.5	primary	expression_effect	DirAcc_delta_200	scored	1	1	
+OTCFM	hold_E11.5	primary	bystander_response	BR_W2_0_20	NA	0	1	This assay has no localized edited-clone intervention.
+OTCFM	hold_E11.5	primary	bystander_response	BR_W2_20_50	NA	0	1	This assay has no localized edited-clone intervention.
+OTCFM	hold_E11.5	primary	bystander_response	BR_W2_50_100	NA	0	1	This assay has no localized edited-clone intervention.
+OTCFM	hold_E11.5	primary	bystander_response	BR_W2_100_200	NA	0	1	This assay has no localized edited-clone intervention.
+OTCFM	hold_E11.5	primary	bystander_response	DecaySlopeErr	NA	0	1	This assay has no localized edited-clone intervention.
+OTCFM	hold_E11.5	primary	composition_and_mass	JSD_target	scored	1	1	
+OTCFM	hold_E11.5	primary	composition_and_mass	WFR_MassErr	NA	0	1	The sampled tissue sections lack comparable absolute subgroup mass and proliferation or death denominators.
+OTCFM	hold_E11.5	primary	composition_and_mass	WFR_mass_direction_accuracy	NA	0	1	Absolute change direction cannot be established from relative section counts.
+OTCFM	hold_E11.5	primary	spatial_structure	BASF	NA	0	1	This frozen assay has no validated correspondence of labeled tissue boundaries.
+OTCFM	hold_E11.5	primary	spatial_structure	Moran_agreement_component	scored	1	1	
+OTCFM	hold_E11.5	primary	spatial_structure	LR_CoLoc_F1	scored	1	1	
+OTCFM	hold_E11.5	primary	dynamical_stability	ZeroDrift	scored	1	1	
+OTCFM	hold_E11.5	primary	dynamical_stability	RolloutDiv_T3	NA	0	1	This score applies to the third horizon of the E9.5 source-only rollout.
+OTCFM	hold_E11.5	primary	dynamical_stability	RolloutDiv_T4	NA	0	1	This score applies to the fourth horizon of the E9.5 source-only rollout.
+OTCFM	hold_E11.5	primary	dynamical_stability	rollout_expression_JSD	NA	0	1	This score applies to the E9.5 source-only rollout.
+OTCFM	rollout_E9.5_T1	rollout	expression_effect	PCC_delta_50	scored	1	1	
+OTCFM	rollout_E9.5_T1	rollout	expression_effect	DirAcc_delta_50	scored	1	1	
+OTCFM	rollout_E9.5_T1	rollout	expression_effect	PCC_delta_200	scored	1	1	
+OTCFM	rollout_E9.5_T1	rollout	expression_effect	DirAcc_delta_200	scored	1	1	
+OTCFM	rollout_E9.5_T1	rollout	bystander_response	BR_W2_0_20	NA	0	1	This assay has no localized edited-clone intervention.
+OTCFM	rollout_E9.5_T1	rollout	bystander_response	BR_W2_20_50	NA	0	1	This assay has no localized edited-clone intervention.
+OTCFM	rollout_E9.5_T1	rollout	bystander_response	BR_W2_50_100	NA	0	1	This assay has no localized edited-clone intervention.
+OTCFM	rollout_E9.5_T1	rollout	bystander_response	BR_W2_100_200	NA	0	1	This assay has no localized edited-clone intervention.
+OTCFM	rollout_E9.5_T1	rollout	bystander_response	DecaySlopeErr	NA	0	1	This assay has no localized edited-clone intervention.
+OTCFM	rollout_E9.5_T1	rollout	composition_and_mass	JSD_target	scored	1	1	
+OTCFM	rollout_E9.5_T1	rollout	composition_and_mass	WFR_MassErr	NA	0	1	The sampled tissue sections lack comparable absolute subgroup mass and proliferation or death denominators.
+OTCFM	rollout_E9.5_T1	rollout	composition_and_mass	WFR_mass_direction_accuracy	NA	0	1	Absolute change direction cannot be established from relative section counts.
+OTCFM	rollout_E9.5_T1	rollout	spatial_structure	BASF	NA	0	1	This frozen assay has no validated correspondence of labeled tissue boundaries.
+OTCFM	rollout_E9.5_T1	rollout	spatial_structure	Moran_agreement_component	scored	1	1	
+OTCFM	rollout_E9.5_T1	rollout	spatial_structure	LR_CoLoc_F1	scored	1	1	
+OTCFM	rollout_E9.5_T1	rollout	dynamical_stability	ZeroDrift	scored	1	1	
+OTCFM	rollout_E9.5_T1	rollout	dynamical_stability	RolloutDiv_T3	NA	0	1	This score applies to the third horizon of the E9.5 source-only rollout.
+OTCFM	rollout_E9.5_T1	rollout	dynamical_stability	RolloutDiv_T4	NA	0	1	This score applies to the fourth horizon of the E9.5 source-only rollout.
+OTCFM	rollout_E9.5_T1	rollout	dynamical_stability	rollout_expression_JSD	scored	1	1	
+OTCFM	rollout_E9.5_T2	rollout	expression_effect	PCC_delta_50	scored	1	1	
+OTCFM	rollout_E9.5_T2	rollout	expression_effect	DirAcc_delta_50	scored	1	1	
+OTCFM	rollout_E9.5_T2	rollout	expression_effect	PCC_delta_200	scored	1	1	
+OTCFM	rollout_E9.5_T2	rollout	expression_effect	DirAcc_delta_200	scored	1	1	
+OTCFM	rollout_E9.5_T2	rollout	bystander_response	BR_W2_0_20	NA	0	1	This assay has no localized edited-clone intervention.
+OTCFM	rollout_E9.5_T2	rollout	bystander_response	BR_W2_20_50	NA	0	1	This assay has no localized edited-clone intervention.
+OTCFM	rollout_E9.5_T2	rollout	bystander_response	BR_W2_50_100	NA	0	1	This assay has no localized edited-clone intervention.
+OTCFM	rollout_E9.5_T2	rollout	bystander_response	BR_W2_100_200	NA	0	1	This assay has no localized edited-clone intervention.
+OTCFM	rollout_E9.5_T2	rollout	bystander_response	DecaySlopeErr	NA	0	1	This assay has no localized edited-clone intervention.
+OTCFM	rollout_E9.5_T2	rollout	composition_and_mass	JSD_target	scored	1	1	
+OTCFM	rollout_E9.5_T2	rollout	composition_and_mass	WFR_MassErr	NA	0	1	The sampled tissue sections lack comparable absolute subgroup mass and proliferation or death denominators.
+OTCFM	rollout_E9.5_T2	rollout	composition_and_mass	WFR_mass_direction_accuracy	NA	0	1	Absolute change direction cannot be established from relative section counts.
+OTCFM	rollout_E9.5_T2	rollout	spatial_structure	BASF	NA	0	1	This frozen assay has no validated correspondence of labeled tissue boundaries.
+OTCFM	rollout_E9.5_T2	rollout	spatial_structure	Moran_agreement_component	scored	1	1	
+OTCFM	rollout_E9.5_T2	rollout	spatial_structure	LR_CoLoc_F1	scored	1	1	
+OTCFM	rollout_E9.5_T2	rollout	dynamical_stability	ZeroDrift	scored	1	1	
+OTCFM	rollout_E9.5_T2	rollout	dynamical_stability	RolloutDiv_T3	NA	0	1	This score applies to the third horizon of the E9.5 source-only rollout.
+OTCFM	rollout_E9.5_T2	rollout	dynamical_stability	RolloutDiv_T4	NA	0	1	This score applies to the fourth horizon of the E9.5 source-only rollout.
+OTCFM	rollout_E9.5_T2	rollout	dynamical_stability	rollout_expression_JSD	scored	1	1	
+OTCFM	rollout_E9.5_T3	rollout	expression_effect	PCC_delta_50	scored	1	1	
+OTCFM	rollout_E9.5_T3	rollout	expression_effect	DirAcc_delta_50	scored	1	1	
+OTCFM	rollout_E9.5_T3	rollout	expression_effect	PCC_delta_200	scored	1	1	
+OTCFM	rollout_E9.5_T3	rollout	expression_effect	DirAcc_delta_200	scored	1	1	
+OTCFM	rollout_E9.5_T3	rollout	bystander_response	BR_W2_0_20	NA	0	1	This assay has no localized edited-clone intervention.
+OTCFM	rollout_E9.5_T3	rollout	bystander_response	BR_W2_20_50	NA	0	1	This assay has no localized edited-clone intervention.
+OTCFM	rollout_E9.5_T3	rollout	bystander_response	BR_W2_50_100	NA	0	1	This assay has no localized edited-clone intervention.
+OTCFM	rollout_E9.5_T3	rollout	bystander_response	BR_W2_100_200	NA	0	1	This assay has no localized edited-clone intervention.
+OTCFM	rollout_E9.5_T3	rollout	bystander_response	DecaySlopeErr	NA	0	1	This assay has no localized edited-clone intervention.
+OTCFM	rollout_E9.5_T3	rollout	composition_and_mass	JSD_target	scored	1	1	
+OTCFM	rollout_E9.5_T3	rollout	composition_and_mass	WFR_MassErr	NA	0	1	The sampled tissue sections lack comparable absolute subgroup mass and proliferation or death denominators.
+OTCFM	rollout_E9.5_T3	rollout	composition_and_mass	WFR_mass_direction_accuracy	NA	0	1	Absolute change direction cannot be established from relative section counts.
+OTCFM	rollout_E9.5_T3	rollout	spatial_structure	BASF	NA	0	1	This frozen assay has no validated correspondence of labeled tissue boundaries.
+OTCFM	rollout_E9.5_T3	rollout	spatial_structure	Moran_agreement_component	scored	1	1	
+OTCFM	rollout_E9.5_T3	rollout	spatial_structure	LR_CoLoc_F1	scored	1	1	
+OTCFM	rollout_E9.5_T3	rollout	dynamical_stability	ZeroDrift	scored	1	1	
+OTCFM	rollout_E9.5_T3	rollout	dynamical_stability	RolloutDiv_T3	scored	1	1	
+OTCFM	rollout_E9.5_T3	rollout	dynamical_stability	RolloutDiv_T4	NA	0	1	This score applies to the fourth horizon of the E9.5 source-only rollout.
+OTCFM	rollout_E9.5_T3	rollout	dynamical_stability	rollout_expression_JSD	scored	1	1	
+OTCFM	rollout_E9.5_T4	rollout	expression_effect	PCC_delta_50	scored	1	1	
+OTCFM	rollout_E9.5_T4	rollout	expression_effect	DirAcc_delta_50	scored	1	1	
+OTCFM	rollout_E9.5_T4	rollout	expression_effect	PCC_delta_200	scored	1	1	
+OTCFM	rollout_E9.5_T4	rollout	expression_effect	DirAcc_delta_200	scored	1	1	
+OTCFM	rollout_E9.5_T4	rollout	bystander_response	BR_W2_0_20	NA	0	1	This assay has no localized edited-clone intervention.
+OTCFM	rollout_E9.5_T4	rollout	bystander_response	BR_W2_20_50	NA	0	1	This assay has no localized edited-clone intervention.
+OTCFM	rollout_E9.5_T4	rollout	bystander_response	BR_W2_50_100	NA	0	1	This assay has no localized edited-clone intervention.
+OTCFM	rollout_E9.5_T4	rollout	bystander_response	BR_W2_100_200	NA	0	1	This assay has no localized edited-clone intervention.
+OTCFM	rollout_E9.5_T4	rollout	bystander_response	DecaySlopeErr	NA	0	1	This assay has no localized edited-clone intervention.
+OTCFM	rollout_E9.5_T4	rollout	composition_and_mass	JSD_target	scored	1	1	
+OTCFM	rollout_E9.5_T4	rollout	composition_and_mass	WFR_MassErr	NA	0	1	The sampled tissue sections lack comparable absolute subgroup mass and proliferation or death denominators.
+OTCFM	rollout_E9.5_T4	rollout	composition_and_mass	WFR_mass_direction_accuracy	NA	0	1	Absolute change direction cannot be established from relative section counts.
+OTCFM	rollout_E9.5_T4	rollout	spatial_structure	BASF	NA	0	1	This frozen assay has no validated correspondence of labeled tissue boundaries.
+OTCFM	rollout_E9.5_T4	rollout	spatial_structure	Moran_agreement_component	scored	1	1	
+OTCFM	rollout_E9.5_T4	rollout	spatial_structure	LR_CoLoc_F1	scored	1	1	
+OTCFM	rollout_E9.5_T4	rollout	dynamical_stability	ZeroDrift	scored	1	1	
+OTCFM	rollout_E9.5_T4	rollout	dynamical_stability	RolloutDiv_T3	NA	0	1	This score applies to the third horizon of the E9.5 source-only rollout.
+OTCFM	rollout_E9.5_T4	rollout	dynamical_stability	RolloutDiv_T4	scored	1	1	
+OTCFM	rollout_E9.5_T4	rollout	dynamical_stability	rollout_expression_JSD	scored	1	1	

@@ -1,0 +1,41 @@
+{
+  "task": "J3",
+  "assay": "fish",
+  "methods": [
+    "Moscot",
+    "NRDO"
+  ],
+  "all_outer_epochs": 12,
+  "required_folds_per_method": [
+    "unseen_perturbation"
+  ],
+  "accepted_fold_count": 2,
+  "fold_origin_counts": {
+    "node1": 1,
+    "preexisting": 1
+  },
+  "input_release": "SpaWorld-H3-Bench1-formal-v1",
+  "baseline_release": "SpaWorld-J-blueprint-baselines-20261204-v1",
+  "runtime_receipt": {
+    "prior_pause_receipt_sha256": "9a7ced267f4ca372ddf276d27fb1311c087f940a2b784b14f13ee5617931b755",
+    "node1_dispatch_receipt_sha256": "db4646006e737892429368fd3d2eb3570e5c6b2180821209e17ae7f71df6cdba",
+    "node1_observed_at_epoch_seconds": 1796359912.5509384,
+    "node1_host": "csuvla-node1",
+    "node1_gpu_model": "NVIDIA L20",
+    "node1_gpu_capacity_mib": 49140,
+    "node1_device_total_used_peak_mib": {
+      "2": 21047,
+      "3": 2026,
+      "5": 4625
+    },
+    "node1_initial_workers_sha256": "463dea2802c2748ad7dd7b0ce789258590a024bf81a8961d5647b06517dcd8ef"
+  },
+  "validation_script_sha256": "5f48a055fd6b604669925a2865556cb8c0b6fd8f11d8fc132d4e4be44e0090f2",
+  "artifact_sha256": {
+    "README.md": "19ddecdcbbb7528437594dc33f8d41960242977156feda77250caf9878dd2d3e",
+    "scores.tsv": "b67ac010a0662a3b8b30958627e0285d20fab51202f3ca707526a641f98beb39",
+    "coverage.tsv": "71b878ca060e1c9ef5fed481ee63ba1da4a89e80bf93f213b9e746529942a0cf",
+    "folds.tsv": "96e31b5e319a833228b08d1d09299e3362c6b22876daeb2257aa297eac0a5ddb",
+    "effects.png": "e298396237d092bfe6dc031d26c912483edfde840a2440fc0c8af6570df665da"
+  }
+}

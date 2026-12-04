@@ -38,3 +38,6 @@
 | [H3 · Bench 1 蓝图五维评分](results/H3/fourbench-blueprint-scores-2026-12-04/bench1/README.md) | Perturb-FISH 留出 7 种扰动，Perturb-Map 按小鼠三折。表中保留可评分维度和缺失真值说明。 |
 | [H3 · Bench 3 蓝图五维评分](results/H3/fourbench-blueprint-scores-2026-12-04/bench3/README.md) | 黑色素瘤患者三折，按患者等权，并分层报告应答与非应答组。 |
 | [J1 · Bench 1 单细胞扰动基线](results/J1/blueprint-baselines-2026-12-04/README.md) | GEARS、CPA、CellOT 均通过 Perturb-Map 逐鼠三折和 Perturb-FISH 扰动留出验收。12 个已保存折各训练 12 轮。 |
+| [J2 · 蓝图预训练编码器基线](results/J2/blueprint-baselines-2026-12-04/README.md) | 收录冻结 TERRA、Novae 和 CellWorld 的已验收结果，逐折保留输入覆盖与权重校验。 |
+| [J3 · 蓝图空间动力学基线](results/J3/blueprint-baselines-2026-12-04/README.md) | 收录动作条件 moscot 与 NRDO 启发的反应扩散对照。 |
+| [J4 · 蓝图图生成与传输基线](results/J4/blueprint-baselines-2026-12-04/README.md) | 收录 Graph Transformer + DDPM 和标准 OT-CFM 项目实现的已验收划分。 |

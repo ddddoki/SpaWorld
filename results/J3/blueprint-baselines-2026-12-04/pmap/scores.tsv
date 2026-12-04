@@ -1,0 +1,14 @@
+method	contrast	analysis	family	metric	value	biological_units	unit_kind	source_donors	target_donors
+Moscot	pmap	primary	expression_effect	PCC_delta_50	0.8315327522225688	3	held-out mice		
+Moscot	pmap	primary	expression_effect	DirAcc_delta_50	0.8966666666666666	3	held-out mice		
+Moscot	pmap	primary	expression_effect	PCC_delta_200	0.789006392549024	3	held-out mice		
+Moscot	pmap	primary	expression_effect	DirAcc_delta_200	0.7604166666666666	3	held-out mice		
+Moscot	pmap	primary	spatial_structure	Moran_agreement_component	0.8840538704348789	3	held-out mice		
+Moscot	pmap	primary	spatial_structure	LR_CoLoc_F1	0.5065568332596196	3	held-out mice		
+NRDO	pmap	primary	expression_effect	PCC_delta_50	0.8200112302521599	3	held-out mice		
+NRDO	pmap	primary	expression_effect	DirAcc_delta_50	0.8850000000000001	3	held-out mice		
+NRDO	pmap	primary	expression_effect	PCC_delta_200	0.7693455913358812	3	held-out mice		
+NRDO	pmap	primary	expression_effect	DirAcc_delta_200	0.7487499999999999	3	held-out mice		
+NRDO	pmap	primary	spatial_structure	Moran_agreement_component	0.8744463179167047	3	held-out mice		
+NRDO	pmap	primary	spatial_structure	LR_CoLoc_F1	0.573015873015873	3	held-out mice		
+NRDO	pmap	primary	dynamical_stability	ZeroDrift	1.736695634503401	3	held-out mice		

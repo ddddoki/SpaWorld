@@ -1,0 +1,7 @@
+method	contrast	analysis	family	metric	value	biological_units	unit_kind	source_donors	target_donors
+CellWorld	clinical	primary	expression_effect	PCC_delta_50	0.2891618889140887	3	held-out patients		
+CellWorld	clinical	primary	expression_effect	DirAcc_delta_50	0.58	3	held-out patients		
+CellWorld	clinical	primary	expression_effect	PCC_delta_200	0.19192278029911414	3	held-out patients		
+CellWorld	clinical	primary	expression_effect	DirAcc_delta_200	0.5891666666666667	3	held-out patients		
+CellWorld	clinical	primary	spatial_structure	Moran_agreement_component	0.9409224735818279	3	held-out patients		
+CellWorld	clinical	primary	spatial_structure	LR_CoLoc_F1	0.8516346258281743	3	held-out patients		

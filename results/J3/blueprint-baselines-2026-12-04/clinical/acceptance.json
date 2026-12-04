@@ -1,0 +1,42 @@
+{
+  "task": "J3",
+  "assay": "clinical",
+  "methods": [
+    "Moscot",
+    "NRDO"
+  ],
+  "all_outer_epochs": 12,
+  "required_folds_per_method": [
+    "melanoma_primary_1",
+    "melanoma_primary_2",
+    "melanoma_primary_3"
+  ],
+  "accepted_fold_count": 6,
+  "fold_origin_counts": {
+    "node1": 6
+  },
+  "input_release": "SpaWorld-H3-fourbench-novae78-20261204-r1",
+  "baseline_release": "SpaWorld-J-blueprint-baselines-20261204-v1",
+  "runtime_receipt": {
+    "prior_pause_receipt_sha256": "9a7ced267f4ca372ddf276d27fb1311c087f940a2b784b14f13ee5617931b755",
+    "node1_dispatch_receipt_sha256": "db4646006e737892429368fd3d2eb3570e5c6b2180821209e17ae7f71df6cdba",
+    "node1_observed_at_epoch_seconds": 1796359912.5509384,
+    "node1_host": "csuvla-node1",
+    "node1_gpu_model": "NVIDIA L20",
+    "node1_gpu_capacity_mib": 49140,
+    "node1_device_total_used_peak_mib": {
+      "2": 21047,
+      "3": 2026,
+      "5": 4625
+    },
+    "node1_initial_workers_sha256": "463dea2802c2748ad7dd7b0ce789258590a024bf81a8961d5647b06517dcd8ef"
+  },
+  "validation_script_sha256": "5f48a055fd6b604669925a2865556cb8c0b6fd8f11d8fc132d4e4be44e0090f2",
+  "artifact_sha256": {
+    "README.md": "f1a207a0303ea5a1ecc537531fdf913d24d1c9aae6fc999e2338c80246d6b63f",
+    "scores.tsv": "4120fc10dd49a04fe8ff55ae88083c0cbfda9b72258e3a0a94ea7b034f2e356b",
+    "coverage.tsv": "7b08f7964890ac2d4bf41946102378eb356ed7f612fe36907eb680ddb1a491d9",
+    "folds.tsv": "de6489ef8e3285ee9c35ff2d730d27cbd9f6eef0af1723f75f34d3a4df4ffa4c",
+    "effects.png": "5e20e2ea62060a0a894cc49ac435fb851fe729720556c4f9f4498b7789e3a37e"
+  }
+}

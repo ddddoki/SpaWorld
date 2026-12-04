@@ -1,0 +1,39 @@
+method	contrast	analysis	family	metric	status	valid_units	expected_units	reason
+Moscot	fish	primary	expression_effect	PCC_delta_50	scored	7	7	
+Moscot	fish	primary	expression_effect	DirAcc_delta_50	scored	7	7	
+Moscot	fish	primary	expression_effect	PCC_delta_200	NA	0	7	At least 200 measured genes and two nonconstant effect vectors are required.
+Moscot	fish	primary	expression_effect	DirAcc_delta_200	NA	0	7	At least 200 measured genes are required.
+Moscot	fish	primary	bystander_response	BR_W2_0_20	NA	0	7	Calibrated clone boundaries and registered unedited-bystander outcomes are unavailable.
+Moscot	fish	primary	bystander_response	BR_W2_20_50	NA	0	7	Calibrated clone boundaries and registered unedited-bystander outcomes are unavailable.
+Moscot	fish	primary	bystander_response	BR_W2_50_100	NA	0	7	Calibrated clone boundaries and registered unedited-bystander outcomes are unavailable.
+Moscot	fish	primary	bystander_response	BR_W2_100_200	NA	0	7	Calibrated clone boundaries and registered unedited-bystander outcomes are unavailable.
+Moscot	fish	primary	bystander_response	DecaySlopeErr	NA	0	7	Calibrated clone boundaries and registered unedited-bystander outcomes are unavailable.
+Moscot	fish	primary	composition_and_mass	JSD_target	NA	0	7	Matched measured spatial composition and a model composition readout are required.
+Moscot	fish	primary	composition_and_mass	WFR_MassErr	NA	0	7	The sampled tissue sections lack comparable absolute subgroup mass and proliferation or death denominators.
+Moscot	fish	primary	composition_and_mass	WFR_mass_direction_accuracy	NA	0	7	Absolute change direction cannot be established from relative section counts.
+Moscot	fish	primary	spatial_structure	BASF	NA	0	7	This frozen assay has no validated correspondence of labeled tissue boundaries.
+Moscot	fish	primary	spatial_structure	Moran_agreement_component	NA	0	7	This score requires within-frame spatial neighbors and jointly variable genes.
+Moscot	fish	primary	spatial_structure	LR_CoLoc_F1	NA	0	7	This score requires spatial neighbors and a positive call on at least one side for measured, evaluable LR complexes.
+Moscot	fish	primary	dynamical_stability	ZeroDrift	NA	0	7	This fitted baseline does not expose the empty-action latent displacement used by this scorer.
+Moscot	fish	primary	dynamical_stability	RolloutDiv_T3	NA	0	7	This score applies to the third horizon of the E9.5 source-only rollout.
+Moscot	fish	primary	dynamical_stability	RolloutDiv_T4	NA	0	7	This score applies to the fourth horizon of the E9.5 source-only rollout.
+Moscot	fish	primary	dynamical_stability	rollout_expression_JSD	NA	0	7	This score applies to the E9.5 source-only rollout.
+NRDO	fish	primary	expression_effect	PCC_delta_50	scored	7	7	
+NRDO	fish	primary	expression_effect	DirAcc_delta_50	scored	7	7	
+NRDO	fish	primary	expression_effect	PCC_delta_200	NA	0	7	At least 200 measured genes and two nonconstant effect vectors are required.
+NRDO	fish	primary	expression_effect	DirAcc_delta_200	NA	0	7	At least 200 measured genes are required.
+NRDO	fish	primary	bystander_response	BR_W2_0_20	NA	0	7	Calibrated clone boundaries and registered unedited-bystander outcomes are unavailable.
+NRDO	fish	primary	bystander_response	BR_W2_20_50	NA	0	7	Calibrated clone boundaries and registered unedited-bystander outcomes are unavailable.
+NRDO	fish	primary	bystander_response	BR_W2_50_100	NA	0	7	Calibrated clone boundaries and registered unedited-bystander outcomes are unavailable.
+NRDO	fish	primary	bystander_response	BR_W2_100_200	NA	0	7	Calibrated clone boundaries and registered unedited-bystander outcomes are unavailable.
+NRDO	fish	primary	bystander_response	DecaySlopeErr	NA	0	7	Calibrated clone boundaries and registered unedited-bystander outcomes are unavailable.
+NRDO	fish	primary	composition_and_mass	JSD_target	NA	0	7	Matched measured spatial composition and a model composition readout are required.
+NRDO	fish	primary	composition_and_mass	WFR_MassErr	NA	0	7	The sampled tissue sections lack comparable absolute subgroup mass and proliferation or death denominators.
+NRDO	fish	primary	composition_and_mass	WFR_mass_direction_accuracy	NA	0	7	Absolute change direction cannot be established from relative section counts.
+NRDO	fish	primary	spatial_structure	BASF	NA	0	7	This frozen assay has no validated correspondence of labeled tissue boundaries.
+NRDO	fish	primary	spatial_structure	Moran_agreement_component	NA	0	7	This score requires within-frame spatial neighbors and jointly variable genes.
+NRDO	fish	primary	spatial_structure	LR_CoLoc_F1	NA	0	7	This score requires spatial neighbors and a positive call on at least one side for measured, evaluable LR complexes.
+NRDO	fish	primary	dynamical_stability	ZeroDrift	NA	0	7	This fitted baseline does not expose the empty-action latent displacement used by this scorer.
+NRDO	fish	primary	dynamical_stability	RolloutDiv_T3	NA	0	7	This score applies to the third horizon of the E9.5 source-only rollout.
+NRDO	fish	primary	dynamical_stability	RolloutDiv_T4	NA	0	7	This score applies to the fourth horizon of the E9.5 source-only rollout.
+NRDO	fish	primary	dynamical_stability	rollout_expression_JSD	NA	0	7	This score applies to the E9.5 source-only rollout.
