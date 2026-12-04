@@ -1,0 +1,69 @@
+{
+  "benchmark": "bench2",
+  "h1_sha256": "bc55b6fafee9a12bfe7181b84ab161cb7246868a3e7891a017fd4b18282f7ba5",
+  "folds": 2,
+  "all_outer_epochs": 12,
+  "strict_coverage_complete": false,
+  "missing_primary_metrics": [
+    "BASF",
+    "WFR_MassErr"
+  ],
+  "training_support": {
+    "hold_E11.5": {
+      "state": 4427088,
+      "position": 0,
+      "growth": 0,
+      "platform_hsic": 569856
+    },
+    "rollout_E9.5_4steps": {
+      "state": 2590428,
+      "position": 0,
+      "growth": 0,
+      "platform_hsic": 310272
+    }
+  },
+  "endpoint_primary_complete": true,
+  "endpoint_primary_metrics": [
+    "PCC_delta_50",
+    "DirAcc_delta_50",
+    "ZeroDrift",
+    "JSD_target"
+  ],
+  "score_version": "fixed_graph_endpoint_v1",
+  "input_folds": [
+    {
+      "fold": 1,
+      "protocol": "hold_E11.5",
+      "fit_sha256": "8d16bce04f4d0a9ad71e1e601eb56fc7aa38a652dc6bf538707ae79356fdd070",
+      "split_sha256": "ba4263c5b420d5b2a5e350884eb3df13e266efd2fee786059a35bf873e11b2fb",
+      "score_sha256": "b483091616bbee4cb0641c4149ba71072fee0f770f338a92e2d5087408c58c39",
+      "measured_genes": 491,
+      "endpoint_comparisons": 1,
+      "test_observations": 48532
+    },
+    {
+      "fold": 2,
+      "protocol": "rollout_E9.5_4steps",
+      "fit_sha256": "efcc16584c8977f57920db63a0d04b2019c16b24e0cb5b9d844e5d01b0a126ca",
+      "split_sha256": "f619c2703a720fc737d92357fcb6a5dd24c4ad19aa3f1934a69bc7a1041db7df",
+      "score_sha256": "a8fe85da5a0355bfbf7e38ee5758c0de97ba23bfb800ac1c6f8f6416c10b35ce",
+      "measured_genes": 491,
+      "endpoint_comparisons": 4,
+      "test_observations": 183179
+    }
+  ],
+  "evaluator_sha256": {
+    "score_after_fit.py": "d258bb83eef6dc38b493aa6f1dccfc3a4e28cd649c340761ac9229fbf39dbd53",
+    "score_evidence.py": "2c194d8fcf0dc7b79e8d68d5aeb2a3b551be69785b8df2da2dace5a9ba882e95",
+    "score_heldout.py": "25ca85a6c03eece813aea9995991f54d7d8a123a656e539fb0276f34011deef6",
+    "score_metrics.py": "2adad3deba84d198cacb944bcac0219cc032e5b6084db7bfe22e336f367b49a6",
+    "score_release.py": "114a0f1ca749f687f70d3a5841699f6a501105d32a208b63818b1b1b2206c16a"
+  },
+  "output_sha256": {
+    "scores.tsv": "93c618a0f56fe5d774a15559c888996df564c5ab7ba13d33fdad783bf514d3f8",
+    "coverage.tsv": "55ff21bc8940ca86417343285b3e8294a8bc11f72d993d5f622dca8e5c0fea20",
+    "folds.tsv": "78bbd4d1810b88ed3ba2bfd8ae46cf4664612cc8b6f6779c4c7b3d33a6789b80",
+    "effects.png": "cf5f499df5c403d2c4dd45e03fdd2a7fc73f5287dbb377d76325ae159b9abc93",
+    "README.md": "44548957caed7344edc952db0450cec2ed71cdbd220b7966db2072c35dec6f27"
+  }
+}

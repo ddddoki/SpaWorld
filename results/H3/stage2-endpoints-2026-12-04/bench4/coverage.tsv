@@ -1,0 +1,19 @@
+task	metric	status	scored_endpoints	eligible_endpoints	reason
+liver	BR_W2_0_20	NA	0	81	This benchmark has no localized edited-clone intervention.
+liver	BR_W2_20_50	NA	0	81	This benchmark has no localized edited-clone intervention.
+liver	BR_W2_50_100	NA	0	81	This benchmark has no localized edited-clone intervention.
+liver	BR_W2_100_200	NA	0	81	This benchmark has no localized edited-clone intervention.
+liver	DecaySlopeErr	NA	0	81	This benchmark has no localized edited-clone intervention.
+liver	WFR_MassErr	NA	0	81	Sampled sections have no comparable absolute subgroup mass or proliferation/death denominator.
+liver	WFR_mass_direction_accuracy	NA	0	81	Absolute subgroup change direction cannot be identified from relative section counts.
+liver	BASF	NA	0	81	No registered corresponding boundaries with common domain labels for entropy-calibrated interface F1. Moran agreement alone is reported separately.
+liver	LR_CoLoc_F1	scored	81	81	
+liver	Moran_agreement_component	scored	81	81	
+liver	JSD_target	scored	81	81	
+liver	PCC_delta_200	scored	81	81	
+liver	DirAcc_delta_200	scored	81	81	
+liver	RolloutDiv_T3	NA	0	0	Applies to the source-only E9.5 four-step MOSTA forecast.
+liver	RolloutDiv_T4	NA	0	0	Applies to the source-only E9.5 four-step MOSTA forecast.
+liver	PCC_delta_50	scored	81	81	
+liver	DirAcc_delta_50	scored	81	81	
+liver	ZeroDrift	scored	81	81	

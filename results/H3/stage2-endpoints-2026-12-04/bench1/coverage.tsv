@@ -1,0 +1,37 @@
+task	metric	status	scored_endpoints	eligible_endpoints	reason
+fish	BR_W2_0_20	NA	0	7	A calibrated edited-clone boundary and registered unedited-bystander outcomes are unavailable.
+fish	BR_W2_20_50	NA	0	7	Same source and receiver requirement as the 0-20 micrometre ring.
+fish	BR_W2_50_100	NA	0	7	Same source and receiver requirement as the 0-20 micrometre ring.
+fish	BR_W2_100_200	NA	0	7	Same source and receiver requirement as the 0-20 micrometre ring.
+fish	DecaySlopeErr	NA	0	7	No series of observable source-centred bystander rings.
+fish	WFR_MassErr	NA	0	7	Sampled sections have no comparable absolute subgroup mass or proliferation/death denominator.
+fish	WFR_mass_direction_accuracy	NA	0	7	Absolute subgroup change direction cannot be identified from relative section counts.
+fish	BASF	NA	0	7	No registered corresponding boundaries with common domain labels for entropy-calibrated interface F1. Moran agreement alone is reported separately.
+fish	LR_CoLoc_F1	NA	0	7	Calibrated or interpretable spatial neighbourhoods and variable measured LR pairs with positive support are required.
+fish	Moran_agreement_component	NA	0	7	Within-frame spatial coordinates and at least one jointly variable measured gene are required.
+fish	JSD_target	NA	0	7	No independent, comparable measured subgroup composition on this scoring population.
+fish	PCC_delta_200	NA	0	7	The measured panel is smaller than 200, or an effect vector is constant.
+fish	DirAcc_delta_200	NA	0	7	Fewer than 200 measured genes.
+fish	RolloutDiv_T3	NA	0	0	Applies to the source-only E9.5 four-step MOSTA forecast.
+fish	RolloutDiv_T4	NA	0	0	Applies to the source-only E9.5 four-step MOSTA forecast.
+fish	PCC_delta_50	scored	7	7	
+fish	DirAcc_delta_50	scored	7	7	
+fish	ZeroDrift	scored	7	7	
+pmap	BR_W2_0_20	NA	0	7	A calibrated edited-clone boundary and registered unedited-bystander outcomes are unavailable.
+pmap	BR_W2_20_50	NA	0	7	Same source and receiver requirement as the 0-20 micrometre ring.
+pmap	BR_W2_50_100	NA	0	7	Same source and receiver requirement as the 0-20 micrometre ring.
+pmap	BR_W2_100_200	NA	0	7	Same source and receiver requirement as the 0-20 micrometre ring.
+pmap	DecaySlopeErr	NA	0	7	No series of observable source-centred bystander rings.
+pmap	WFR_MassErr	NA	0	7	Sampled sections have no comparable absolute subgroup mass or proliferation/death denominator.
+pmap	WFR_mass_direction_accuracy	NA	0	7	Absolute subgroup change direction cannot be identified from relative section counts.
+pmap	BASF	NA	0	7	No registered corresponding boundaries with common domain labels for entropy-calibrated interface F1. Moran agreement alone is reported separately.
+pmap	LR_CoLoc_F1	scored	7	7	
+pmap	Moran_agreement_component	scored	7	7	
+pmap	JSD_target	NA	0	7	No independent, comparable measured subgroup composition on this scoring population.
+pmap	PCC_delta_200	scored	7	7	
+pmap	DirAcc_delta_200	scored	7	7	
+pmap	RolloutDiv_T3	NA	0	0	Applies to the source-only E9.5 four-step MOSTA forecast.
+pmap	RolloutDiv_T4	NA	0	0	Applies to the source-only E9.5 four-step MOSTA forecast.
+pmap	PCC_delta_50	scored	7	7	
+pmap	DirAcc_delta_50	scored	7	7	
+pmap	ZeroDrift	scored	7	7	

@@ -1,0 +1,52 @@
+{
+  "benchmark": "bench4",
+  "h1_sha256": "bc55b6fafee9a12bfe7181b84ab161cb7246868a3e7891a017fd4b18282f7ba5",
+  "folds": 1,
+  "all_outer_epochs": 12,
+  "strict_coverage_complete": false,
+  "missing_primary_metrics": [
+    "WFR_MassErr"
+  ],
+  "training_support": {
+    "external_SCP3359": {
+      "state": 385848,
+      "position": 0,
+      "growth": 0,
+      "platform_hsic": 615936
+    }
+  },
+  "endpoint_primary_complete": true,
+  "endpoint_primary_metrics": [
+    "PCC_delta_50",
+    "DirAcc_delta_50",
+    "ZeroDrift",
+    "JSD_target"
+  ],
+  "score_version": "fixed_graph_endpoint_v1",
+  "input_folds": [
+    {
+      "fold": 1,
+      "protocol": "external_SCP3359",
+      "fit_sha256": "d8cdb5afd9362cd1a4c53e2699db8151fd4823a473eb5085df430c03012e1e4b",
+      "split_sha256": "8626f27613504249befd978c80e4be1da5d2b61d820aa677aa3974628b319f90",
+      "score_sha256": "0cdb7835771400452503c3a1089c0ec543b833490a80bdc93335d5a55e68b187",
+      "measured_genes": 436,
+      "endpoint_comparisons": 81,
+      "test_observations": 723466
+    }
+  ],
+  "evaluator_sha256": {
+    "score_after_fit.py": "d258bb83eef6dc38b493aa6f1dccfc3a4e28cd649c340761ac9229fbf39dbd53",
+    "score_evidence.py": "2c194d8fcf0dc7b79e8d68d5aeb2a3b551be69785b8df2da2dace5a9ba882e95",
+    "score_heldout.py": "25ca85a6c03eece813aea9995991f54d7d8a123a656e539fb0276f34011deef6",
+    "score_metrics.py": "2adad3deba84d198cacb944bcac0219cc032e5b6084db7bfe22e336f367b49a6",
+    "score_release.py": "114a0f1ca749f687f70d3a5841699f6a501105d32a208b63818b1b1b2206c16a"
+  },
+  "output_sha256": {
+    "scores.tsv": "859fe88fffc9bf841360bed0fcc58d856fc44d1a06b435c01987631215fa89e9",
+    "coverage.tsv": "cf3f0109028c275ddcba271cf5816ffda3f6fe8fff9811cf9286d582361041ca",
+    "folds.tsv": "60f51c418fff23c4094ad3cf873813ea0b818ee26db066bf57e0ececb70672f2",
+    "effects.png": "6a75a15e17d172d99c9aab57c330ef7f89202b90f6f3f7c61ac3b4cf554d7299",
+    "README.md": "cb01670c7fec34a642035f723ddcab48912a2777c49593a9c82e3f3ece719245"
+  }
+}

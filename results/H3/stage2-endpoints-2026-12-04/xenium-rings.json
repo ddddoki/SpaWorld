@@ -1,0 +1,41 @@
+{
+  "section": "GSM9511110",
+  "classification": "external_single_section_descriptive_association",
+  "unit": "mean single-cell log1p(100 * endogenous counts / endogenous library size)",
+  "bands_um": [
+    "[0,20)",
+    "[20,50)",
+    "[50,100)",
+    "[100,200)",
+    "[200,infinity)"
+  ],
+  "centers_with_unique_source": [
+    9654,
+    8744,
+    15411,
+    37210,
+    277103
+  ],
+  "positive_rna_centers": [
+    9012,
+    7746,
+    13464,
+    32552,
+    243647
+  ],
+  "group": "nearest source guide; no detectable guide at receiver; not verified unedited",
+  "pooled_rms_expression_difference_vs_far": [
+    0.006295751635133802,
+    0.0019250282565228035,
+    0.001873647395185048,
+    0.001375606863851212,
+    0.0
+  ],
+  "measured_genes": 5001,
+  "source_guides_with_eligible_neighbor": 19,
+  "h5ad_sha256": "97aca1245c44dd423c963f91b266751628c6410b3c5b15e421ab11293f6d7d6b",
+  "geometry_sha256": "010fc3260c19abbf6c0b2a5838ffec3639f891fc9df3639657b8d2e2e4a900fa",
+  "data_sha256": "ab1f4538061ef3ef09fb96652cb7ad0d08bb0f45aa609bf1d415e8cf794be640",
+  "training_inputs": false,
+  "strict_BR_W2": null
+}
