@@ -1,0 +1,114 @@
+fold	step	target	method	budget	updates	comparison	metric	value
+hold_E11.5	1	E11.5	moscot adapted	moscot	21348	from_source	PCC_delta_50	0.5644770910057024
+hold_E11.5	1	E11.5	moscot adapted	moscot	21348	adjacent	PCC_delta_50	0.5644770910057024
+hold_E11.5	1	E11.5	moscot adapted	moscot	21348	from_source	DirAcc_delta_50	0.88
+hold_E11.5	1	E11.5	moscot adapted	moscot	21348	adjacent	DirAcc_delta_50	0.88
+hold_E11.5	1	E11.5	moscot adapted	moscot	21348	from_source	PCC_delta_200	0.5090312692026302
+hold_E11.5	1	E11.5	moscot adapted	moscot	21348	adjacent	PCC_delta_200	0.5090312692026302
+hold_E11.5	1	E11.5	moscot adapted	moscot	21348	from_source	DirAcc_delta_200	0.785
+hold_E11.5	1	E11.5	moscot adapted	moscot	21348	adjacent	DirAcc_delta_200	0.785
+hold_E11.5	1	E11.5	moscot adapted	moscot	21348	from_source	JSD_target	0.36808691566816276
+hold_E11.5	1	E11.5	moscot adapted	moscot	21348	from_source	Moran_agreement_component	0.9414826163845845
+hold_E11.5	1	E11.5	moscot adapted	moscot	21348	from_source	LR_CoLoc_F1	0.75
+hold_E11.5	1	E11.5	C endpoint	R3	8904	from_source	PCC_delta_50	0.2970319947529614
+hold_E11.5	1	E11.5	C endpoint	R3	8904	from_source	DirAcc_delta_50	0.74
+hold_E11.5	1	E11.5	C endpoint	R3	8904	from_source	PCC_delta_200	0.3016938160441579
+hold_E11.5	1	E11.5	C endpoint	R3	8904	from_source	DirAcc_delta_200	0.72
+hold_E11.5	1	E11.5	C endpoint	R3	8904	from_source	Moran_agreement_component	0.8682343181763617
+hold_E11.5	1	E11.5	C endpoint	R3	8904	from_source	LR_CoLoc_F1	0.5925925925925926
+hold_E11.5	1	E11.5	C endpoint	R3	8904	from_source	Moran_target_variable_genes	491.0
+hold_E11.5	1	E11.5	C endpoint	R3	8904	from_source	Moran_joint_variable_genes	491.0
+hold_E11.5	1	E11.5	C endpoint	R3	8904	from_source	LR_evaluable_pairs	22.0
+hold_E11.5	1	E11.5	C endpoint	R3	8904	from_source	ZeroDrift	1.7408162192714727
+hold_E11.5	1	E11.5	C endpoint	R3	8904	from_source	JSD_target	0.36808993975133547
+hold_E11.5	1	E11.5	C endpoint	R3	8904	adjacent	PCC_delta_50	0.2970319947529614
+hold_E11.5	1	E11.5	C endpoint	R3	8904	adjacent	DirAcc_delta_50	0.74
+hold_E11.5	1	E11.5	C endpoint	R3	8904	adjacent	PCC_delta_200	0.3016938160441579
+hold_E11.5	1	E11.5	C endpoint	R3	8904	adjacent	DirAcc_delta_200	0.72
+hold_E11.5	1	E11.5	C endpoint	R3	8904	adjacent	RMSE_delta_50	0.36811019627674446
+hold_E11.5	1	E11.5	C endpoint	R3	8904	adjacent	RMSE_delta_200	0.2100271845642255
+hold_E11.5	1	E11.5	C endpoint	moscot	21348	from_source	PCC_delta_50	0.2642552828680139
+hold_E11.5	1	E11.5	C endpoint	moscot	21348	from_source	DirAcc_delta_50	0.78
+hold_E11.5	1	E11.5	C endpoint	moscot	21348	from_source	PCC_delta_200	0.26885752142008235
+hold_E11.5	1	E11.5	C endpoint	moscot	21348	from_source	DirAcc_delta_200	0.7
+hold_E11.5	1	E11.5	C endpoint	moscot	21348	from_source	Moran_agreement_component	0.8485548293175299
+hold_E11.5	1	E11.5	C endpoint	moscot	21348	from_source	LR_CoLoc_F1	0.6666666666666666
+hold_E11.5	1	E11.5	C endpoint	moscot	21348	from_source	Moran_target_variable_genes	491.0
+hold_E11.5	1	E11.5	C endpoint	moscot	21348	from_source	Moran_joint_variable_genes	491.0
+hold_E11.5	1	E11.5	C endpoint	moscot	21348	from_source	LR_evaluable_pairs	22.0
+hold_E11.5	1	E11.5	C endpoint	moscot	21348	from_source	ZeroDrift	1.8423404269072607
+hold_E11.5	1	E11.5	C endpoint	moscot	21348	from_source	JSD_target	0.3680744040028988
+hold_E11.5	1	E11.5	C endpoint	moscot	21348	adjacent	PCC_delta_50	0.2642552828680139
+hold_E11.5	1	E11.5	C endpoint	moscot	21348	adjacent	DirAcc_delta_50	0.78
+hold_E11.5	1	E11.5	C endpoint	moscot	21348	adjacent	PCC_delta_200	0.26885752142008235
+hold_E11.5	1	E11.5	C endpoint	moscot	21348	adjacent	DirAcc_delta_200	0.7
+hold_E11.5	1	E11.5	C endpoint	moscot	21348	adjacent	RMSE_delta_50	0.33701107596131175
+hold_E11.5	1	E11.5	C endpoint	moscot	21348	adjacent	RMSE_delta_200	0.1937544445069043
+hold_E11.5	1	E11.5	C + F regional RNA	R3	8904	from_source	PCC_delta_50	0.3260507895590336
+hold_E11.5	1	E11.5	C + F regional RNA	R3	8904	from_source	DirAcc_delta_50	0.8
+hold_E11.5	1	E11.5	C + F regional RNA	R3	8904	from_source	PCC_delta_200	0.3337157937299003
+hold_E11.5	1	E11.5	C + F regional RNA	R3	8904	from_source	DirAcc_delta_200	0.735
+hold_E11.5	1	E11.5	C + F regional RNA	R3	8904	from_source	Moran_agreement_component	0.8729502837074442
+hold_E11.5	1	E11.5	C + F regional RNA	R3	8904	from_source	LR_CoLoc_F1	0.6428571428571429
+hold_E11.5	1	E11.5	C + F regional RNA	R3	8904	from_source	Moran_target_variable_genes	491.0
+hold_E11.5	1	E11.5	C + F regional RNA	R3	8904	from_source	Moran_joint_variable_genes	491.0
+hold_E11.5	1	E11.5	C + F regional RNA	R3	8904	from_source	LR_evaluable_pairs	22.0
+hold_E11.5	1	E11.5	C + F regional RNA	R3	8904	from_source	ZeroDrift	1.717942148414657
+hold_E11.5	1	E11.5	C + F regional RNA	R3	8904	from_source	JSD_target	0.3680852414021451
+hold_E11.5	1	E11.5	C + F regional RNA	R3	8904	adjacent	PCC_delta_50	0.3260507895590336
+hold_E11.5	1	E11.5	C + F regional RNA	R3	8904	adjacent	DirAcc_delta_50	0.8
+hold_E11.5	1	E11.5	C + F regional RNA	R3	8904	adjacent	PCC_delta_200	0.3337157937299003
+hold_E11.5	1	E11.5	C + F regional RNA	R3	8904	adjacent	DirAcc_delta_200	0.735
+hold_E11.5	1	E11.5	C + F regional RNA	R3	8904	adjacent	RMSE_delta_50	0.3412385124911631
+hold_E11.5	1	E11.5	C + F regional RNA	R3	8904	adjacent	RMSE_delta_200	0.1939293798784433
+hold_E11.5	1	E11.5	C + F regional RNA	moscot	21348	from_source	PCC_delta_50	0.2849810619790428
+hold_E11.5	1	E11.5	C + F regional RNA	moscot	21348	from_source	DirAcc_delta_50	0.78
+hold_E11.5	1	E11.5	C + F regional RNA	moscot	21348	from_source	PCC_delta_200	0.2951241398347989
+hold_E11.5	1	E11.5	C + F regional RNA	moscot	21348	from_source	DirAcc_delta_200	0.75
+hold_E11.5	1	E11.5	C + F regional RNA	moscot	21348	from_source	Moran_agreement_component	0.8843387201719822
+hold_E11.5	1	E11.5	C + F regional RNA	moscot	21348	from_source	LR_CoLoc_F1	0.46153846153846156
+hold_E11.5	1	E11.5	C + F regional RNA	moscot	21348	from_source	Moran_target_variable_genes	491.0
+hold_E11.5	1	E11.5	C + F regional RNA	moscot	21348	from_source	Moran_joint_variable_genes	491.0
+hold_E11.5	1	E11.5	C + F regional RNA	moscot	21348	from_source	LR_evaluable_pairs	22.0
+hold_E11.5	1	E11.5	C + F regional RNA	moscot	21348	from_source	ZeroDrift	2.099939032786828
+hold_E11.5	1	E11.5	C + F regional RNA	moscot	21348	from_source	JSD_target	0.3681208501597199
+hold_E11.5	1	E11.5	C + F regional RNA	moscot	21348	adjacent	PCC_delta_50	0.2849810619790428
+hold_E11.5	1	E11.5	C + F regional RNA	moscot	21348	adjacent	DirAcc_delta_50	0.78
+hold_E11.5	1	E11.5	C + F regional RNA	moscot	21348	adjacent	PCC_delta_200	0.2951241398347989
+hold_E11.5	1	E11.5	C + F regional RNA	moscot	21348	adjacent	DirAcc_delta_200	0.75
+hold_E11.5	1	E11.5	C + F regional RNA	moscot	21348	adjacent	RMSE_delta_50	0.3281467044063206
+hold_E11.5	1	E11.5	C + F regional RNA	moscot	21348	adjacent	RMSE_delta_200	0.18697123815706002
+hold_E11.5	1	E11.5	C two-step	R3	8904	adjacent	PCC_delta_50	0.2424450611584341
+hold_E11.5	1	E11.5	C two-step	R3	8904	adjacent	DirAcc_delta_50	0.74
+hold_E11.5	1	E11.5	C two-step	R3	8904	adjacent	PCC_delta_200	0.24591461511704732
+hold_E11.5	1	E11.5	C two-step	R3	8904	adjacent	DirAcc_delta_200	0.705
+hold_E11.5	1	E11.5	C two-step	R3	8904	adjacent	RMSE_delta_50	0.4106961585896381
+hold_E11.5	1	E11.5	C two-step	R3	8904	adjacent	RMSE_delta_200	0.23423389657345053
+hold_E11.5	1	E11.5	C two-step	R3	8904	from_source	PCC_delta_50	0.2424450611584341
+hold_E11.5	1	E11.5	C two-step	R3	8904	from_source	DirAcc_delta_50	0.74
+hold_E11.5	1	E11.5	C two-step	R3	8904	from_source	PCC_delta_200	0.24591461511704732
+hold_E11.5	1	E11.5	C two-step	R3	8904	from_source	DirAcc_delta_200	0.705
+hold_E11.5	1	E11.5	C two-step	R3	8904	from_source	Moran_agreement_component	0.8823564404929898
+hold_E11.5	1	E11.5	C two-step	R3	8904	from_source	LR_CoLoc_F1	0.5714285714285714
+hold_E11.5	1	E11.5	C two-step	R3	8904	from_source	Moran_target_variable_genes	491
+hold_E11.5	1	E11.5	C two-step	R3	8904	from_source	Moran_joint_variable_genes	491
+hold_E11.5	1	E11.5	C two-step	R3	8904	from_source	LR_evaluable_pairs	22
+hold_E11.5	1	E11.5	C two-step	R3	8904	from_source	ZeroDrift	1.5786417715416583
+hold_E11.5	1	E11.5	C two-step	R3	8904	from_source	JSD_target	0.36810460676913587
+hold_E11.5	1	E11.5	C two-step	moscot	21348	adjacent	PCC_delta_50	0.26200223442434106
+hold_E11.5	1	E11.5	C two-step	moscot	21348	adjacent	DirAcc_delta_50	0.76
+hold_E11.5	1	E11.5	C two-step	moscot	21348	adjacent	PCC_delta_200	0.26804454439889225
+hold_E11.5	1	E11.5	C two-step	moscot	21348	adjacent	DirAcc_delta_200	0.705
+hold_E11.5	1	E11.5	C two-step	moscot	21348	adjacent	RMSE_delta_50	0.380290746926771
+hold_E11.5	1	E11.5	C two-step	moscot	21348	adjacent	RMSE_delta_200	0.21638942027249633
+hold_E11.5	1	E11.5	C two-step	moscot	21348	from_source	PCC_delta_50	0.26200223442434106
+hold_E11.5	1	E11.5	C two-step	moscot	21348	from_source	DirAcc_delta_50	0.76
+hold_E11.5	1	E11.5	C two-step	moscot	21348	from_source	PCC_delta_200	0.26804454439889225
+hold_E11.5	1	E11.5	C two-step	moscot	21348	from_source	DirAcc_delta_200	0.705
+hold_E11.5	1	E11.5	C two-step	moscot	21348	from_source	Moran_agreement_component	0.8398251517799054
+hold_E11.5	1	E11.5	C two-step	moscot	21348	from_source	LR_CoLoc_F1	0.6206896551724138
+hold_E11.5	1	E11.5	C two-step	moscot	21348	from_source	Moran_target_variable_genes	491
+hold_E11.5	1	E11.5	C two-step	moscot	21348	from_source	Moran_joint_variable_genes	491
+hold_E11.5	1	E11.5	C two-step	moscot	21348	from_source	LR_evaluable_pairs	22
+hold_E11.5	1	E11.5	C two-step	moscot	21348	from_source	ZeroDrift	3.439379333416854
+hold_E11.5	1	E11.5	C two-step	moscot	21348	from_source	JSD_target	0.3685621671014126

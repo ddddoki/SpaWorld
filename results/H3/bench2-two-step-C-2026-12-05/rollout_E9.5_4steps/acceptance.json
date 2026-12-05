@@ -1,0 +1,43 @@
+{
+  "fold": "rollout_E9.5_4steps",
+  "seed": 20261204,
+  "h1": "bc55b6fafee9a12bfe7181b84ab161cb7246868a3e7891a017fd4b18282f7ba5",
+  "training": "2941effacbac696eba62e275ab2f563b22e3a9ff3b4753c30847f416ce0ada3f",
+  "testing": "f619c2703a720fc737d92357fcb6a5dd24c4ad19aa3f1934a69bc7a1041db7df",
+  "panel": 491,
+  "budgets": [
+    4848,
+    12312
+  ],
+  "checkpoint_sha256": [
+    "475e923dbe311956278ab9ceeba0a2c281171671d340e6ef4d76bedb6c756bbd",
+    "0026dd1f8ab327d715f00e0d9261bc48a0bcdeb79474325a998bb230617c93ba"
+  ],
+  "code_sha256": "ac0470836ba36046fb71ff4974ad183fd4fbeaa5cac286b12a9ff7aff526cd40",
+  "gradient_check": {
+    "train_infer_match": true,
+    "gradient_norms": [
+      32.727970123291016,
+      0.0353691503405571,
+      0.008832580409944057,
+      0.033374372869729996
+    ],
+    "start": "E14.5",
+    "middle": "E15.5",
+    "final": "E16.5"
+  },
+  "g2_weights": {
+    "original": 0.5,
+    "two_step": 0.5,
+    "two_step_components": "equal"
+  },
+  "training_schedule_matches": true,
+  "original_source_bins": 6578221,
+  "sequence_source_bins": 7087952,
+  "sequence_updates": 12312,
+  "complete_training_stages": [
+    "E14.5",
+    "E15.5",
+    "E16.5"
+  ]
+}
