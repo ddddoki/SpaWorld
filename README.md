@@ -4,6 +4,7 @@
 
 | 任务 | 已验收结果 |
 | --- | --- |
+| [H3 · MOSTA E10.5→E11.5 表达反向诊断](results/H3/bench2-E10-E11-diagnosis-2026-12-05/README.md) | 固定权重和空间图，只改第二步解码参照，C 的逐间隔 PCC Δ50 从 −0.463 升至 0.374，C+F 从 −0.337 升至 0.524。相同改法降低了后两步得分。 |
 | [H3 · MOSTA 表达终点与区域软监督消融](results/H3/bench2-endpoint-ablations-2026-12-05/README.md) | 在 moscot 更新预算下，最后一个发育间隔的 PCC Δ50 分别为 C 0.2478、C+F 0.0055。 |
 | [H3 · MOSTA B2 正式训练提速](results/H3/bench2-training-throughput-2026-12-05/README.md) | E11.5 留出折从第 10,388 步续训。C 和 C+F 的正式训练吞吐分别达到切换前的 2.56 和 2.64 倍，987 个固定块的图几何全部逐元素核对通过。 |
 | [H3 · MOSTA 发育推演冻结权重诊断](results/H3/bench2-frozen-diagnostics-2026-12-05/README.md) | 四步末端的训练终点均值 PCC Δ50 为 0.965，SpaWorld 为 −0.220，moscot 为 0.953。单独评价末次间隔，两个模型分别为 −0.674 和 0.126。 |

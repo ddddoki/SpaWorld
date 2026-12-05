@@ -1,0 +1,161 @@
+{
+  "seed": 20261204,
+  "posthoc": true,
+  "optimizer_updates": 0,
+  "primary_fit_updates": 12312,
+  "checked_official_values": 140,
+  "max_official_absolute_error": 8.589360594307704e-08,
+  "input_verification": {
+    "sections": {
+      "E9.5": {
+        "bins": 5913,
+        "total_genes": 23761,
+        "panel_genes": 491,
+        "median_panel_umi": 201.0,
+        "median_all_umi": 14036.0,
+        "panel_zero_bin_fraction": 0.0028750211398613224,
+        "frac_counts_panel": 0.015033588211095386,
+        "zero_bin_gene_fraction": 0.866952687698719,
+        "count_cache_max_abs_error": 1.6498507893203396e-07,
+        "raw_stage_verified": true,
+        "raw_symbols_verified": true,
+        "documented_embryo_id": null
+      },
+      "E10.5": {
+        "bins": 18408,
+        "total_genes": 23761,
+        "panel_genes": 491,
+        "median_panel_umi": 163.0,
+        "median_all_umi": 11785.5,
+        "panel_zero_bin_fraction": 0.0016297262059973925,
+        "frac_counts_panel": 0.013649055662369413,
+        "zero_bin_gene_fraction": 0.8635564011396798,
+        "count_cache_max_abs_error": 2.3762019374373722e-07,
+        "raw_stage_verified": true,
+        "raw_symbols_verified": true,
+        "documented_embryo_id": null
+      },
+      "E11.5": {
+        "bins": 30124,
+        "total_genes": 23761,
+        "panel_genes": 491,
+        "median_panel_umi": 133.0,
+        "median_all_umi": 8756.0,
+        "panel_zero_bin_fraction": 0.0016598061346434737,
+        "frac_counts_panel": 0.015469815948902418,
+        "zero_bin_gene_fraction": 0.8891055463622053,
+        "count_cache_max_abs_error": 1.969554235259352e-07,
+        "raw_stage_verified": true,
+        "raw_symbols_verified": true,
+        "documented_embryo_id": null
+      }
+    },
+    "training_pairs": [
+      {
+        "source": "E14.5",
+        "target": "E15.5",
+        "group": "E14.5",
+        "action": "development",
+        "days": 1.0
+      },
+      {
+        "source": "E15.5",
+        "target": "E16.5",
+        "group": "E15.5",
+        "action": "development",
+        "days": 1.0
+      }
+    ],
+    "fold": "rollout_E9.5_4steps",
+    "train_manifest": "2941effacbac696eba62e275ab2f563b22e3a9ff3b4753c30847f416ce0ada3f",
+    "test_manifest": "f619c2703a720fc737d92357fcb6a5dd24c4ad19aa3f1934a69bc7a1041db7df",
+    "panel_sha256": "143b54711c5f43d4aa38cc7c357d72a92cc7c7b5d24c0844f589dd05381dd500"
+  },
+  "checkpoint_verification": {
+    "C": {
+      "arm": "C",
+      "fold": "rollout_E9.5_4steps",
+      "checkpoint": "f4af8e0f2c2b1c0b3dfc0ee160bee0a59e7679e34613723c3b32d1c9407f3b3b",
+      "test_manifest": "f619c2703a720fc737d92357fcb6a5dd24c4ad19aa3f1934a69bc7a1041db7df",
+      "geometry": {
+        "E9.5": [
+          5913,
+          0,
+          524502
+        ],
+        "E10.5": [
+          18408,
+          72822,
+          3397050
+        ]
+      }
+    },
+    "CF": {
+      "arm": "CF",
+      "fold": "rollout_E9.5_4steps",
+      "checkpoint": "ca691761b610b19af3aa60d0fa760c8e59fbbbf6dab0de724a6124e7e29a642e",
+      "test_manifest": "f619c2703a720fc737d92357fcb6a5dd24c4ad19aa3f1934a69bc7a1041db7df",
+      "geometry": {
+        "E9.5": [
+          5913,
+          0,
+          524502
+        ],
+        "E10.5": [
+          18408,
+          72822,
+          3397050
+        ]
+      }
+    },
+    "moscot": {
+      "arm": "moscot",
+      "fold": "rollout_E9.5_4steps",
+      "checkpoint": "cc5b0e623bf76725931e033748e05c8212c963ceee9456ecd6938201de34c0f1",
+      "test_manifest": "f619c2703a720fc737d92357fcb6a5dd24c4ad19aa3f1934a69bc7a1041db7df",
+      "geometry": {
+        "E9.5": [
+          5913,
+          0,
+          524502
+        ],
+        "E10.5": [
+          18408,
+          72822,
+          3397050
+        ]
+      }
+    }
+  },
+  "train_top50_overlap": 24,
+  "resampling": {
+    "seed": 20261205,
+    "side_um": 250,
+    "draws": 600,
+    "stage_tiles": [
+      217,
+      359
+    ],
+    "fixed_observed_top50": true,
+    "results": {
+      "C": {
+        "p025": -0.5011745993461716,
+        "p975": -0.4211562355650994,
+        "positive_draws": 0,
+        "pcc_dropping_largest_five_true_changes": -0.3096796989222286
+      },
+      "CF": {
+        "p025": -0.3780156945879635,
+        "p975": -0.29264743219332234,
+        "positive_draws": 0,
+        "pcc_dropping_largest_five_true_changes": -0.18087501327410474
+      },
+      "moscot": {
+        "p025": 0.28929422748692385,
+        "p975": 0.3481466718662437,
+        "positive_draws": 600,
+        "pcc_dropping_largest_five_true_changes": 0.5617241030412583
+      }
+    }
+  }
+}
