@@ -1,0 +1,77 @@
+{
+  "fold": "rollout_E9.5_4steps",
+  "seed": 20261204,
+  "optimizer_updates": 0,
+  "receipts": {
+    "9": {
+      "source": 9.5,
+      "train": "2941effacbac696eba62e275ab2f563b22e3a9ff3b4753c30847f416ce0ada3f",
+      "test": "f619c2703a720fc737d92357fcb6a5dd24c4ad19aa3f1934a69bc7a1041db7df",
+      "h1": "bc55b6fafee9a12bfe7181b84ab161cb7246868a3e7891a017fd4b18282f7ba5",
+      "weights": {
+        "SpaWorld-B2-two-step-C-20261205/4848": "475e923dbe311956278ab9ceeba0a2c281171671d340e6ef4d76bedb6c756bbd",
+        "SpaWorld-B2-ablations-20261205-C/4848": "9585d7d6fbbe107d10c3064771c5d848843ad4bf40c2ef4ad03cbbb39b08682f",
+        "SpaWorld-B2-two-step-C-20261205/12312": "0026dd1f8ab327d715f00e0d9261bc48a0bcdeb79474325a998bb230617c93ba",
+        "SpaWorld-B2-ablations-20261205-C/12312": "f4af8e0f2c2b1c0b3dfc0ee160bee0a59e7679e34613723c3b32d1c9407f3b3b"
+      },
+      "bins": 5913,
+      "directed_contact_edges": 0,
+      "macro_edges": 524502
+    },
+    "10": {
+      "source": 10.5,
+      "train": "2941effacbac696eba62e275ab2f563b22e3a9ff3b4753c30847f416ce0ada3f",
+      "test": "f619c2703a720fc737d92357fcb6a5dd24c4ad19aa3f1934a69bc7a1041db7df",
+      "h1": "bc55b6fafee9a12bfe7181b84ab161cb7246868a3e7891a017fd4b18282f7ba5",
+      "weights": {
+        "SpaWorld-B2-two-step-C-20261205/12312": "0026dd1f8ab327d715f00e0d9261bc48a0bcdeb79474325a998bb230617c93ba",
+        "SpaWorld-B2-ablations-20261205-C/12312": "f4af8e0f2c2b1c0b3dfc0ee160bee0a59e7679e34613723c3b32d1c9407f3b3b"
+      },
+      "bins": 18408,
+      "directed_contact_edges": 72822,
+      "macro_edges": 3397050
+    },
+    "11": {
+      "source": 11.5,
+      "train": "2941effacbac696eba62e275ab2f563b22e3a9ff3b4753c30847f416ce0ada3f",
+      "test": "f619c2703a720fc737d92357fcb6a5dd24c4ad19aa3f1934a69bc7a1041db7df",
+      "h1": "bc55b6fafee9a12bfe7181b84ab161cb7246868a3e7891a017fd4b18282f7ba5",
+      "weights": {
+        "SpaWorld-B2-two-step-C-20261205/12312": "0026dd1f8ab327d715f00e0d9261bc48a0bcdeb79474325a998bb230617c93ba"
+      },
+      "bins": 30124,
+      "directed_contact_edges": 119204,
+      "macro_edges": 5576558
+    },
+    "12": {
+      "source": 12.5,
+      "train": "2941effacbac696eba62e275ab2f563b22e3a9ff3b4753c30847f416ce0ada3f",
+      "test": "f619c2703a720fc737d92357fcb6a5dd24c4ad19aa3f1934a69bc7a1041db7df",
+      "h1": "bc55b6fafee9a12bfe7181b84ab161cb7246868a3e7891a017fd4b18282f7ba5",
+      "weights": {
+        "SpaWorld-B2-two-step-C-20261205/12312": "0026dd1f8ab327d715f00e0d9261bc48a0bcdeb79474325a998bb230617c93ba"
+      },
+      "bins": 51365,
+      "directed_contact_edges": 204168,
+      "macro_edges": 9732246
+    }
+  },
+  "official_metric_replays": 128,
+  "max_official_error": 1.5433471647896546e-07,
+  "repeated_gene_means_max_abs_error": {
+    "9": 5.380281864475478e-08,
+    "12": 2.1210119216519274e-08
+  },
+  "tested_source_budgets": [
+    4848,
+    12312
+  ],
+  "measured_shared_genes": 491,
+  "code_sha256": "db6ca1ca37c3e5db8883ceaa8757af320a72bb92150f6c79d5da8b8626e8fa07",
+  "train_top50_overlaps": [
+    23,
+    24,
+    27,
+    25
+  ]
+}

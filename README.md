@@ -4,6 +4,7 @@
 
 | 任务 | 已验收结果 |
 | --- | --- |
+| [H3 · MOSTA 两步 C 后两步反向诊断](results/H3/bench2-late-restart-2026-12-05/README.md) | 从实测 E11.5 重启，后两步 PCC Δ50 为 0.861、−0.109。从 E9.5 推演并固定第二步的解码参照，后两步为 0.331、0.245。 |
 | [H3 · MOSTA 两步表达监督](results/H3/bench2-two-step-C-2026-12-05/README.md) | 等更新预算下 E10.5→E11.5 的逐间隔 PCC Δ50 为 0.4331，后两步为 -0.0972 和 -0.3538。 |
 | [H3 · MOSTA E10.5→E11.5 表达反向诊断](results/H3/bench2-E10-E11-diagnosis-2026-12-05/README.md) | 固定权重和空间图，只改第二步解码参照，C 的逐间隔 PCC Δ50 从 −0.463 升至 0.374，C+F 从 −0.337 升至 0.524。相同改法降低了后两步得分。 |
 | [H3 · MOSTA 表达终点与区域软监督消融](results/H3/bench2-endpoint-ablations-2026-12-05/README.md) | 在 moscot 更新预算下，最后一个发育间隔的 PCC Δ50 分别为 C 0.2478、C+F 0.0055。 |
