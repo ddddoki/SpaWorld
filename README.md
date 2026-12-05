@@ -4,6 +4,7 @@
 
 | 任务 | 已验收结果 |
 | --- | --- |
+| [H3 · MOSTA B2 正式训练提速](results/H3/bench2-training-throughput-2026-12-05/README.md) | E11.5 留出折从第 10,388 步续训。C 和 C+F 的正式训练吞吐分别达到切换前的 2.56 和 2.64 倍，987 个固定块的图几何全部逐元素核对通过。 |
 | [H3 · MOSTA 发育推演冻结权重诊断](results/H3/bench2-frozen-diagnostics-2026-12-05/README.md) | 四步末端的训练终点均值 PCC Δ50 为 0.965，SpaWorld 为 −0.220，moscot 为 0.953。单独评价末次间隔，两个模型分别为 −0.674 和 0.126。 |
 | [H3 · Stage 2 校准后的正式留出评测](results/H3/stage2-calibrated-endpoints-2026-12-05/README.md) | 10 个划分各 12 轮。Perturb-Map 的融合、训练均值、纯网络 PCC Δ50 分别为 0.8237、0.8235、0.7543；四步发育外推末步为 −0.2205。 |
 | [H3 · Stage 2 模块修订的训练折内检验](results/H3/stage2-module-checks-2026-12-05/README.md) | 原 H1 上完成四个 Bench 的 10 项检查。Bench 1 新旧模型各训一轮，FISH 和两个 Map 内层划分的 PCC 提高，一个 Map 划分下降。 |
