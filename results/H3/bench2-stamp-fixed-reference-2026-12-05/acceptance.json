@@ -1,0 +1,255 @@
+{
+  "source_accession": "CNP0004934",
+  "external_collection": "STDS0000402",
+  "original_collection": "STDS0000058",
+  "training_seed": 20261204,
+  "external_replicate_series": 1,
+  "external_sections": 5,
+  "shared_genes": 281,
+  "checkpoints": {
+    "STAMP": {
+      "train": "2941effacbac696eba62e275ab2f563b22e3a9ff3b4753c30847f416ce0ada3f",
+      "h1": "bc55b6fafee9a12bfe7181b84ab161cb7246868a3e7891a017fd4b18282f7ba5",
+      "weights": {
+        "previous_C": "f4af8e0f2c2b1c0b3dfc0ee160bee0a59e7679e34613723c3b32d1c9407f3b3b",
+        "two_step_C": "0026dd1f8ab327d715f00e0d9261bc48a0bcdeb79474325a998bb230617c93ba",
+        "moscot": "cc5b0e623bf76725931e033748e05c8212c963ceee9456ecd6938201de34c0f1"
+      },
+      "training_updates": 12312,
+      "external_updates": 0,
+      "cohort": "STAMP",
+      "training_ages": [
+        "E14.5",
+        "E15.5",
+        "E16.5"
+      ],
+      "H1_input_platform_counts": {
+        "Xenium": 57,
+        "MERSCOPE": 18,
+        "CosMx": 3
+      },
+      "model_input_genes": 281,
+      "bins": 6905,
+      "contact_edges": 24022,
+      "macro_edges": 1073674,
+      "shared_first_two_cellwise_predictions": true,
+      "predictions_sha256": "70e482281a6579595b84982a6dfab5f92c467268d40cf72f53c3a447ef3cb4be"
+    },
+    "STAMP_native": {
+      "train": "2941effacbac696eba62e275ab2f563b22e3a9ff3b4753c30847f416ce0ada3f",
+      "h1": "bc55b6fafee9a12bfe7181b84ab161cb7246868a3e7891a017fd4b18282f7ba5",
+      "weights": {
+        "previous_C": "f4af8e0f2c2b1c0b3dfc0ee160bee0a59e7679e34613723c3b32d1c9407f3b3b",
+        "two_step_C": "0026dd1f8ab327d715f00e0d9261bc48a0bcdeb79474325a998bb230617c93ba",
+        "moscot": "cc5b0e623bf76725931e033748e05c8212c963ceee9456ecd6938201de34c0f1"
+      },
+      "training_updates": 12312,
+      "external_updates": 0,
+      "cohort": "STAMP_native",
+      "training_ages": [
+        "E14.5",
+        "E15.5",
+        "E16.5"
+      ],
+      "H1_input_platform_counts": {
+        "Xenium": 57,
+        "MERSCOPE": 18,
+        "CosMx": 3
+      },
+      "model_input_genes": 286,
+      "bins": 6905,
+      "contact_edges": 24022,
+      "macro_edges": 1073674,
+      "shared_first_two_cellwise_predictions": true,
+      "predictions_sha256": "ec7cb3780421f2f11d1b6870b58ffe9da7c7f560175fb3d0a92c010ed8b82d2e"
+    },
+    "MOSTA": {
+      "train": "2941effacbac696eba62e275ab2f563b22e3a9ff3b4753c30847f416ce0ada3f",
+      "h1": "bc55b6fafee9a12bfe7181b84ab161cb7246868a3e7891a017fd4b18282f7ba5",
+      "weights": {
+        "previous_C": "f4af8e0f2c2b1c0b3dfc0ee160bee0a59e7679e34613723c3b32d1c9407f3b3b",
+        "two_step_C": "0026dd1f8ab327d715f00e0d9261bc48a0bcdeb79474325a998bb230617c93ba",
+        "moscot": "cc5b0e623bf76725931e033748e05c8212c963ceee9456ecd6938201de34c0f1"
+      },
+      "training_updates": 12312,
+      "external_updates": 0,
+      "cohort": "MOSTA",
+      "training_ages": [
+        "E14.5",
+        "E15.5",
+        "E16.5"
+      ],
+      "H1_input_platform_counts": {
+        "Xenium": 57,
+        "MERSCOPE": 18,
+        "CosMx": 3
+      },
+      "bins": 5913,
+      "contact_edges": 0,
+      "macro_edges": 524502,
+      "shared_first_two_cellwise_predictions": true,
+      "predictions_sha256": "a75a4bb4f78512826c4db94bae84a9ac7c8adfa2bf95578c2969b78ac964405d"
+    }
+  },
+  "source_files": [
+    {
+      "age": "E9.5",
+      "chip": "D02165C2",
+      "url": "https://ftp.cngb.org/pub/SciRAID/stomics/STDS0000402/E9.5_D02165C2_STAMP.h5ad",
+      "etag": "\"6a2b65c9-aae001aa\"",
+      "bytes": 2866807210,
+      "layer": "layers/counts",
+      "observations": 12577,
+      "occupied_bins": 6905,
+      "supplied_genes": 12595,
+      "panel_overlap": 286,
+      "original_umis": 3294976,
+      "centroid_range": [
+        [
+          33.0,
+          68.0
+        ],
+        [
+          5521.0,
+          5434.0
+        ]
+      ],
+      "hashes": {
+        "data": "73d035c3ff30d1fe5a6609d53e9837ac7773c58b41079655c1042b7aa4c0f4de",
+        "indices": "3b2473e522eccdb8c81cb5f10ad3c3267f975567e421b2baae58839e39570e4d",
+        "indptr": "bb7eeb980df3971d6134ed408079a88ce6d0b895608484f0281b631d4507bdf9",
+        "centroids": "a604c04a06b512c7623d0a993876721943b17891087bd5e8e4aa35f5414f686c",
+        "counts": "9e9f685cc0a15eb7588bf9eca4a70be5e4464a372853e7144f13b9e20fa7e72b"
+      }
+    },
+    {
+      "age": "E10.5",
+      "chip": "D02165C3",
+      "url": "https://ftp.cngb.org/pub/SciRAID/stomics/STDS0000402/E10.5_D02165C3_STAMP.h5ad",
+      "etag": "\"6a2b65b3-b238395f\"",
+      "bytes": 2990029151,
+      "layer": "layers/counts",
+      "observations": 24591,
+      "occupied_bins": 14418,
+      "supplied_genes": 16426,
+      "panel_overlap": 418,
+      "original_umis": 13287640,
+      "centroid_range": [
+        [
+          3068.0,
+          950.0
+        ],
+        [
+          11648.0,
+          10195.0
+        ]
+      ],
+      "hashes": {
+        "data": "3d43184666eca2e0e21db1a8b2b4da664b12f61a84d7cea90590d4010f34a184",
+        "indices": "c1883fc5d780af94f34f2598d0d34014c33514311656b3ec587b6237f0297a49",
+        "indptr": "942ee2b4405a94509838054d68c054aaa45bce134fb5b1b991059a9082dc178b",
+        "centroids": "0cbc223e432c538e923fe61135e9b8dbecffe86bc22aab9978c205868c1999cd",
+        "counts": "0e459102527ed1e4ceb179492b58b541ed4642de761d99557d7d015ac85301ad"
+      }
+    },
+    {
+      "age": "E11.5",
+      "chip": "C02130E6",
+      "url": "https://ftp.cngb.org/pub/SciRAID/stomics/STDS0000402/E11.5_C02130E6_STAMP.h5ad",
+      "etag": "\"6a2b65b3-53a6419d\"",
+      "bytes": 1403404701,
+      "layer": "layers/counts",
+      "observations": 36633,
+      "occupied_bins": 20702,
+      "supplied_genes": 21581,
+      "panel_overlap": 484,
+      "original_umis": 50633598,
+      "centroid_range": [
+        [
+          14.0,
+          28.0
+        ],
+        [
+          9451.0,
+          13576.0
+        ]
+      ],
+      "hashes": {
+        "data": "4d64620cd3170a6e3d5dedc8065dc65fd4fbf868d03e3abca7a35b4c17bea18b",
+        "indices": "425aececc63c57a6e8c0063cdd6933b9866559a120a09d764e7495b79565cccd",
+        "indptr": "65b2873d83035710f4fc4439aa72656040812b0405dc483ac66f6f5669028f93",
+        "centroids": "b2f67e818e4ea0d9e817d7584e6971fdad6573fd4f3e90b96bc5286959999257",
+        "counts": "7bc6ba15053b0d84b7742888aeb1dbd2468ed8103fd9a92c45b4098d5514f6eb"
+      }
+    },
+    {
+      "age": "E12.5",
+      "chip": "C02131A1",
+      "url": "https://ftp.cngb.org/pub/SciRAID/stomics/STDS0000402/E12.5_C02131A1_STAMP.h5ad",
+      "etag": "\"6a2b65b3-577255c9\"",
+      "bytes": 1467110857,
+      "layer": "layers/counts",
+      "observations": 36997,
+      "occupied_bins": 19716,
+      "supplied_genes": 20852,
+      "panel_overlap": 475,
+      "original_umis": 52677080,
+      "centroid_range": [
+        [
+          14.0,
+          15.0
+        ],
+        [
+          6901.0,
+          12743.0
+        ]
+      ],
+      "hashes": {
+        "data": "a7afe9513cf08046663b245eff8a1d642114388fdb1a18496644a2628df9f3a1",
+        "indices": "273c2b7c3a7d6de486def1c47eeea0fd13b14c53b2f4afa836ef105b3586e0c8",
+        "indptr": "0611920ad1aa5a3e8f8465bf2c0fb2b5313323b0109a220f810edbc8e718934e",
+        "centroids": "9badf55d4afe9f74c4442f36f2b6ea53ac7f78003c3c295493e50bf4f4fea484",
+        "counts": "e09b9f8d977f7f38a9543fd9009e5e8cf7f5a2089c82170b212fdf34023228f6"
+      }
+    },
+    {
+      "age": "E13.5",
+      "chip": "SS200000576BR_D3",
+      "url": "https://ftp.cngb.org/pub/SciRAID/stomics/STDS0000402/E13.5_SS200000576BR_D3_STAMP.h5ad",
+      "etag": "\"6a2b65bc-5ddce5c1\"",
+      "bytes": 1574757825,
+      "layer": "layers/counts",
+      "observations": 42593,
+      "occupied_bins": 22463,
+      "supplied_genes": 20084,
+      "panel_overlap": 465,
+      "original_umis": 53269154,
+      "centroid_range": [
+        [
+          1774.0,
+          3253.0
+        ],
+        [
+          13055.0,
+          16124.0
+        ]
+      ],
+      "hashes": {
+        "data": "9471d9304edccc402c1c18f0330f15f5482b54c2647c878c9619589331e9f6f9",
+        "indices": "ad9921a9d40ef6808acc5f80c0a048f255920437040da972f2dfed8b50befd63",
+        "indptr": "c9b9de777138cb5baedefce19dbb22765eb7cb7c3d8ec14ccf9b53007e2646ae",
+        "centroids": "f11253ee4f4b45392f54165a2a395102652493b1f8d730a6fc94711a77189771",
+        "counts": "379f0a6a80704ee017fb297b6cff3da81efefa86a5aca4e08e18e6786f402113"
+      }
+    }
+  ],
+  "code_sha256": {
+    "stamp_data.py": "1e4d0384797393cdd64a10ffb8d53fff41900c8bc1e873078d0d9c6a38f995f2",
+    "stamp_forecast.py": "e982e39deb10aeb9585e90353d7146f5803bfb4ca96a3658503363aa1cd42556",
+    "score_stamp.py": "97020876300f61e5f3503bcd401760639fcbc71139c4c6edaa78d5d8eae7ae92"
+  },
+  "original_metric_checks": 64,
+  "maximum_original_metric_error": 2.26790183299741e-08,
+  "external_sections_used_for_fitting": 0,
+  "forecasts_use_followup_expression": false
+}
