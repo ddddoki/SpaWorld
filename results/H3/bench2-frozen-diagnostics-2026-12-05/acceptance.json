@@ -1,0 +1,70 @@
+{
+  "dataset": "MOSTA Stereo-seq bin50",
+  "seed_of_archived_fits": 20261204,
+  "formal_training_updates_in_diagnostic": 0,
+  "reference_archive_commit": "77e79b9d5ad6baac1a2ba13ed24117b7c5964279",
+  "folds": [
+    {
+      "fold": "hold_E11.5",
+      "panel": 491,
+      "source_target_bins": 48532,
+      "spa_updates": 8904,
+      "moscot_updates": 21348,
+      "spa_checkpoint": "357afab8ec14d87dfb18eaddd656d189fa3e7d8b28e15e1e535fc2411705b56d",
+      "moscot_checkpoint": "00fe9d3ffddb573f52f406d84e79fb633b64ad7f8be4eca4d9a8904d6c7ba610",
+      "train_manifest_sha256": "ed2fc53fd00d02b65f329a744487060e831671fa2510935b485b778378849908",
+      "test_manifest_sha256": "ba4263c5b420d5b2a5e350884eb3df13e266efd2fee786059a35bf873e11b2fb",
+      "training_pairs": [
+        [
+          "E9.5",
+          "E10.5"
+        ],
+        [
+          "E10.5",
+          "E12.5"
+        ],
+        [
+          "E12.5",
+          "E13.5"
+        ],
+        [
+          "E13.5",
+          "E14.5"
+        ],
+        [
+          "E14.5",
+          "E15.5"
+        ],
+        [
+          "E15.5",
+          "E16.5"
+        ]
+      ]
+    },
+    {
+      "fold": "rollout_E9.5_4steps",
+      "panel": 491,
+      "source_target_bins": 183179,
+      "spa_updates": 4848,
+      "moscot_updates": 12312,
+      "spa_checkpoint": "4ae0df564aaf8c092d483e86a69981bc59460f3c378e734550adf1f6896263e5",
+      "moscot_checkpoint": "cc5b0e623bf76725931e033748e05c8212c963ceee9456ecd6938201de34c0f1",
+      "train_manifest_sha256": "2941effacbac696eba62e275ab2f563b22e3a9ff3b4753c30847f416ce0ada3f",
+      "test_manifest_sha256": "f619c2703a720fc737d92357fcb6a5dd24c4ad19aa3f1934a69bc7a1041db7df",
+      "training_pairs": [
+        [
+          "E14.5",
+          "E15.5"
+        ],
+        [
+          "E15.5",
+          "E16.5"
+        ]
+      ]
+    }
+  ],
+  "rollout_max_abs_error_over_both_methods_four_expression_metrics": 1.8752025376933545e-08,
+  "source_cache_log_expression_max_abs_error": 2.384185791015625e-07,
+  "source_directed_25um_contact_edges": 0,
+  "source_directed_macro_edges": 524502
+}
