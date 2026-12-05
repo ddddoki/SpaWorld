@@ -1,0 +1,53 @@
+{
+  "benchmark": "bench4",
+  "h1_sha256": "bc55b6fafee9a12bfe7181b84ab161cb7246868a3e7891a017fd4b18282f7ba5",
+  "folds": 1,
+  "all_outer_epochs": 12,
+  "strict_coverage_complete": false,
+  "missing_primary_metrics": [
+    "WFR_MassErr"
+  ],
+  "training_support": {
+    "external_SCP3359": {
+      "state": 385848,
+      "position": 0,
+      "growth": 0,
+      "platform_hsic": 615936
+    }
+  },
+  "endpoint_primary_complete": true,
+  "endpoint_primary_metrics": [
+    "PCC_delta_50",
+    "DirAcc_delta_50",
+    "ZeroDrift",
+    "JSD_target"
+  ],
+  "score_version": "fixed_graph_endpoint_v1",
+  "model_revision": "endpoint-population-calibration-v3",
+  "input_folds": [
+    {
+      "fold": 1,
+      "protocol": "external_SCP3359",
+      "fit_sha256": "2b43648583d052c8cac38df3f10583407ab427d3b01bf40ff161b22b5e49d8ad",
+      "split_sha256": "8626f27613504249befd978c80e4be1da5d2b61d820aa677aa3974628b319f90",
+      "score_sha256": "83ff832cba9dd3c390b3d3d8b826448587ccdbf627f6ba8fca2626ee92caa97d",
+      "measured_genes": 436,
+      "endpoint_comparisons": 81,
+      "test_observations": 723466
+    }
+  ],
+  "evaluator_sha256": {
+    "score_after_fit.py": "d258bb83eef6dc38b493aa6f1dccfc3a4e28cd649c340761ac9229fbf39dbd53",
+    "score_evidence.py": "2c194d8fcf0dc7b79e8d68d5aeb2a3b551be69785b8df2da2dace5a9ba882e95",
+    "score_heldout.py": "43e2fe0477e87fc9a1edd9871fdd3c98e16ab1597de80328192ac8ef8754de5b",
+    "score_metrics.py": "2adad3deba84d198cacb944bcac0219cc032e5b6084db7bfe22e336f367b49a6",
+    "score_release.py": "e62d7bb8e004936d52ce7829c62e2174a5b8cd7d8c6bdb56f8da2dc5b485ce75"
+  },
+  "output_sha256": {
+    "scores.tsv": "ba09d45c181abadce44ff9824531ab7896902b191f2f646d317b4b43eca8e403",
+    "coverage.tsv": "cf3f0109028c275ddcba271cf5816ffda3f6fe8fff9811cf9286d582361041ca",
+    "folds.tsv": "1a10e0d9d9775f3f698584db5b58b8de629a542937faf49d570f1ff6f9ffc5cd",
+    "effects.png": "ec39750ee2b3437517d5e75955754f00291e99423a4e867aa0df865599b92f52",
+    "README.md": "cb01670c7fec34a642035f723ddcab48912a2777c49593a9c82e3f3ece719245"
+  }
+}

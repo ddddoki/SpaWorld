@@ -4,6 +4,7 @@
 
 | 任务 | 已验收结果 |
 | --- | --- |
+| [H3 · Stage 2 校准后的正式留出评测](results/H3/stage2-calibrated-endpoints-2026-12-05/README.md) | 10 个划分各 12 轮。Perturb-Map 的融合、训练均值、纯网络 PCC Δ50 分别为 0.8237、0.8235、0.7543；四步发育外推末步为 −0.2205。 |
 | [H3 · Stage 2 模块修订的训练折内检验](results/H3/stage2-module-checks-2026-12-05/README.md) | 原 H1 上完成四个 Bench 的 10 项检查。Bench 1 新旧模型各训一轮，FISH 和两个 Map 内层划分的 PCC 提高，一个 Map 划分下降。 |
 | [H3 · Stage 2 留出终点评测](results/H3/stage2-endpoints-2026-12-04/README.md) | 原 Novae78 H1 初始化。四个基准共 10 个划分，全部完成 12 轮训练及逐折评分。 |
 | [H3 · Stage 2 监督与评分入口验收](results/H3/stage2-supervision-check-2026-12-04/README.md) | 四基准五个真实训练输入均取得平台项梯度。记录组织动态监督的缺口、独立谱系对照和四步一致性。 |

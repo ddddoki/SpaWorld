@@ -1,0 +1,12 @@
+task	method	metric	value	units
+liver	SpaWorld	PCC_delta_50	0.3018101199720975	1
+liver	SpaWorld	DirAcc_delta_50	0.5	1
+liver	SpaWorld	PCC_delta_200	0.2625530783485295	1
+liver	SpaWorld	DirAcc_delta_200	0.625	1
+liver	SpaWorld	ZeroDrift	14.28205310359821	9
+liver	SpaWorld	JSD_target	0.05832050477521031	1
+liver	SpaWorld	Moran_agreement_component	0.9374804214727595	9
+liver	SpaWorld	LR_CoLoc_F1	0.643437891944545	9
+liver	persistence	DirAcc_delta_50	0.0	1
+liver	persistence	DirAcc_delta_200	0.0	1
+liver	persistence	JSD_target	0.05830257945000647	1

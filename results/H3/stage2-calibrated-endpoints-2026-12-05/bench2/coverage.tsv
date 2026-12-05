@@ -1,0 +1,37 @@
+task	metric	status	scored_endpoints	eligible_endpoints	reason
+hold_E11.5	BR_W2_0_20	NA	0	1	This benchmark has no localized edited-clone intervention.
+hold_E11.5	BR_W2_20_50	NA	0	1	This benchmark has no localized edited-clone intervention.
+hold_E11.5	BR_W2_50_100	NA	0	1	This benchmark has no localized edited-clone intervention.
+hold_E11.5	BR_W2_100_200	NA	0	1	This benchmark has no localized edited-clone intervention.
+hold_E11.5	DecaySlopeErr	NA	0	1	This benchmark has no localized edited-clone intervention.
+hold_E11.5	WFR_MassErr	NA	0	1	Sampled sections have no comparable absolute subgroup mass or proliferation/death denominator.
+hold_E11.5	WFR_mass_direction_accuracy	NA	0	1	Absolute subgroup change direction cannot be identified from relative section counts.
+hold_E11.5	BASF	NA	0	1	No registered corresponding boundaries with common domain labels for entropy-calibrated interface F1. Moran agreement alone is reported separately.
+hold_E11.5	LR_CoLoc_F1	scored	1	1	
+hold_E11.5	Moran_agreement_component	scored	1	1	
+hold_E11.5	JSD_target	scored	1	1	
+hold_E11.5	PCC_delta_200	scored	1	1	
+hold_E11.5	DirAcc_delta_200	scored	1	1	
+hold_E11.5	RolloutDiv_T3	NA	0	0	Applies to the source-only E9.5 four-step MOSTA forecast.
+hold_E11.5	RolloutDiv_T4	NA	0	0	Applies to the source-only E9.5 four-step MOSTA forecast.
+hold_E11.5	PCC_delta_50	scored	1	1	
+hold_E11.5	DirAcc_delta_50	scored	1	1	
+hold_E11.5	ZeroDrift	scored	1	1	
+rollout_E9.5_4steps	BR_W2_0_20	NA	0	4	This benchmark has no localized edited-clone intervention.
+rollout_E9.5_4steps	BR_W2_20_50	NA	0	4	This benchmark has no localized edited-clone intervention.
+rollout_E9.5_4steps	BR_W2_50_100	NA	0	4	This benchmark has no localized edited-clone intervention.
+rollout_E9.5_4steps	BR_W2_100_200	NA	0	4	This benchmark has no localized edited-clone intervention.
+rollout_E9.5_4steps	DecaySlopeErr	NA	0	4	This benchmark has no localized edited-clone intervention.
+rollout_E9.5_4steps	WFR_MassErr	NA	0	4	Sampled sections have no comparable absolute subgroup mass or proliferation/death denominator.
+rollout_E9.5_4steps	WFR_mass_direction_accuracy	NA	0	4	Absolute subgroup change direction cannot be identified from relative section counts.
+rollout_E9.5_4steps	BASF	NA	0	4	No registered corresponding boundaries with common domain labels for entropy-calibrated interface F1. Moran agreement alone is reported separately.
+rollout_E9.5_4steps	LR_CoLoc_F1	scored	4	4	
+rollout_E9.5_4steps	Moran_agreement_component	scored	4	4	
+rollout_E9.5_4steps	JSD_target	scored	4	4	
+rollout_E9.5_4steps	PCC_delta_200	scored	4	4	
+rollout_E9.5_4steps	DirAcc_delta_200	scored	4	4	
+rollout_E9.5_4steps	RolloutDiv_T3	scored	1	1	
+rollout_E9.5_4steps	RolloutDiv_T4	scored	1	1	
+rollout_E9.5_4steps	PCC_delta_50	scored	4	4	
+rollout_E9.5_4steps	DirAcc_delta_50	scored	4	4	
+rollout_E9.5_4steps	ZeroDrift	scored	4	4	

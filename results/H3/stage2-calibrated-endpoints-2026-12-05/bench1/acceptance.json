@@ -1,0 +1,108 @@
+{
+  "benchmark": "bench1",
+  "h1_sha256": "bc55b6fafee9a12bfe7181b84ab161cb7246868a3e7891a017fd4b18282f7ba5",
+  "folds": 4,
+  "all_outer_epochs": 12,
+  "strict_coverage_complete": false,
+  "missing_primary_metrics": [
+    "BR_W2_0_20",
+    "BR_W2_100_200",
+    "BR_W2_20_50",
+    "BR_W2_50_100",
+    "DecaySlopeErr"
+  ],
+  "training_support": {
+    "unseen_perturbation": {
+      "state": 553392,
+      "position": 0,
+      "growth": 0,
+      "platform_hsic": 165888
+    },
+    "held_mouse_1": {
+      "state": 4272,
+      "position": 0,
+      "growth": 0,
+      "platform_hsic": 4608
+    },
+    "held_mouse_2": {
+      "state": 10728,
+      "position": 0,
+      "growth": 0,
+      "platform_hsic": 9216
+    },
+    "held_mouse_3": {
+      "state": 10008,
+      "position": 0,
+      "growth": 0,
+      "platform_hsic": 15360
+    }
+  },
+  "endpoint_primary_complete": true,
+  "endpoint_primary_metrics": [
+    "PCC_delta_50",
+    "DirAcc_delta_50",
+    "ZeroDrift"
+  ],
+  "score_version": "fixed_graph_endpoint_v1",
+  "model_revision": "endpoint-population-calibration-v3",
+  "input_folds": [
+    {
+      "fold": 1,
+      "protocol": "unseen_perturbation",
+      "fit_sha256": "7834deba699bae32b8d34c2020829546bb5071ff3d880651db30d8d2032d0f39",
+      "split_sha256": "184cd3c1737fc3db1edf72dc89551eb380ce6d5fe0071731e27adf150755e09e",
+      "score_sha256": "c672208cea155b1dd138ec6ae32e87dee68925e73ec91ed82fe5b85d4d401010",
+      "measured_genes": 154,
+      "endpoint_comparisons": 7,
+      "test_observations": 2478,
+      "neural_weight": 0.0
+    },
+    {
+      "fold": 2,
+      "protocol": "held_mouse_1",
+      "fit_sha256": "1728fa74ecc81ed8b2768d1b3085fed9718c007a2bc9445e67097e002a5d3330",
+      "split_sha256": "03a34917a96d6678c8ff55878c19efb0f534816b7d56c1ff211cba854c2d4acd",
+      "score_sha256": "b0286f6795d204b1f506e69b8b5b0af8008c57464f1fe7192db6540d65185e49",
+      "measured_genes": 512,
+      "endpoint_comparisons": 4,
+      "test_observations": 542,
+      "neural_weight": 0.25
+    },
+    {
+      "fold": 3,
+      "protocol": "held_mouse_2",
+      "fit_sha256": "f12f0e9b920d7a229c940bad85fc0b392789039bec369328f4a6edd97ec159ba",
+      "split_sha256": "03a34917a96d6678c8ff55878c19efb0f534816b7d56c1ff211cba854c2d4acd",
+      "score_sha256": "0728576192961d2e5fe9af331b3407451c21c0c28e0564e26345fd4ce7d8537a",
+      "measured_genes": 512,
+      "endpoint_comparisons": 1,
+      "test_observations": 212,
+      "neural_weight": 0.0
+    },
+    {
+      "fold": 4,
+      "protocol": "held_mouse_3",
+      "fit_sha256": "5b62b581de0e167019812073ef12b567b218395f8e1f5206b915c2995cb8051d",
+      "split_sha256": "03a34917a96d6678c8ff55878c19efb0f534816b7d56c1ff211cba854c2d4acd",
+      "score_sha256": "26a89c9d4299ae08bb21ecd403097222d6f96f4e2280892c172181a6a0050da0",
+      "measured_genes": 512,
+      "endpoint_comparisons": 2,
+      "test_observations": 191,
+      "neural_weight": 0.0
+    }
+  ],
+  "evaluator_sha256": {
+    "score_after_fit.py": "d258bb83eef6dc38b493aa6f1dccfc3a4e28cd649c340761ac9229fbf39dbd53",
+    "score_evidence.py": "2c194d8fcf0dc7b79e8d68d5aeb2a3b551be69785b8df2da2dace5a9ba882e95",
+    "score_heldout.py": "43e2fe0477e87fc9a1edd9871fdd3c98e16ab1597de80328192ac8ef8754de5b",
+    "score_metrics.py": "2adad3deba84d198cacb944bcac0219cc032e5b6084db7bfe22e336f367b49a6",
+    "score_release.py": "e62d7bb8e004936d52ce7829c62e2174a5b8cd7d8c6bdb56f8da2dc5b485ce75"
+  },
+  "output_sha256": {
+    "scores.tsv": "538f4be8d923718c6191664c7e45a65cadffaf24e2909d0a28bde132958385fe",
+    "coverage.tsv": "2c6eb69eaedc226063f4ced9a5e8b2f06a95348c74a479a37eebb3790b50eb5e",
+    "folds.tsv": "c5a78245cdf501a9da74123e9704e8e0b67ebbf5061c0b8dc1dbd15fe2900166",
+    "effects.png": "566aeb6dc996bdda09f2d39afb20081c2970038d5368367af9f099be35bd1967",
+    "README.md": "3efd1b06e13acab352281aa7bf3990f42bac40e0ba9d396ae9572919900ea3d0"
+  }
+}

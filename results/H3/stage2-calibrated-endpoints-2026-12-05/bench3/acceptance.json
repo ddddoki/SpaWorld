@@ -1,0 +1,84 @@
+{
+  "benchmark": "bench3",
+  "h1_sha256": "bc55b6fafee9a12bfe7181b84ab161cb7246868a3e7891a017fd4b18282f7ba5",
+  "folds": 3,
+  "all_outer_epochs": 12,
+  "strict_coverage_complete": false,
+  "missing_primary_metrics": [
+    "BASF"
+  ],
+  "training_support": {
+    "melanoma_primary_1": {
+      "state": 482472,
+      "position": 0,
+      "growth": 0,
+      "platform_hsic": 41472
+    },
+    "melanoma_primary_2": {
+      "state": 443748,
+      "position": 0,
+      "growth": 0,
+      "platform_hsic": 55296
+    },
+    "melanoma_primary_3": {
+      "state": 759084,
+      "position": 0,
+      "growth": 0,
+      "platform_hsic": 76800
+    }
+  },
+  "endpoint_primary_complete": true,
+  "endpoint_primary_metrics": [
+    "PCC_delta_50",
+    "DirAcc_delta_50",
+    "ZeroDrift"
+  ],
+  "score_version": "fixed_graph_endpoint_v1",
+  "model_revision": "endpoint-population-calibration-v3",
+  "input_folds": [
+    {
+      "fold": 1,
+      "protocol": "held_patient_1",
+      "fit_sha256": "358e09c5c5afea141a6ad488a804fb6cf7e90323dd4b1f151e1b9b4540fc48e7",
+      "split_sha256": "6263d946b4839e573ac94181b51dc8fb2b13efa75836968fbebf859ae004c506",
+      "score_sha256": "7fbf87ac5b77b01fd65ace41bb1a9c6fc56d5f03b48b9cfb9f91005e5148c27e",
+      "measured_genes": 336,
+      "endpoint_comparisons": 2,
+      "test_observations": 78826
+    },
+    {
+      "fold": 2,
+      "protocol": "held_patient_2",
+      "fit_sha256": "d8500cf55acb30322ac2c94b7133afc44842012466115b2b4f09d81f73b1a5e9",
+      "split_sha256": "50b9c4db9015850545fa28aa55a85cd6607c9d2e7bb3d1469ef1383429d91011",
+      "score_sha256": "a6f80a83e28f7926517b3437aca4eea69f2ec917a05181e34ce8e51b6b27eea7",
+      "measured_genes": 336,
+      "endpoint_comparisons": 1,
+      "test_observations": 58862
+    },
+    {
+      "fold": 3,
+      "protocol": "held_patient_3",
+      "fit_sha256": "fd87baf8f059944716cd2ac41856610cdf85fa8a1ceba6c94ef96755c6137790",
+      "split_sha256": "b46d28c83ff9d913c5a3688ed21f1d61b07bf02f81dc50cf4608f8a031584d48",
+      "score_sha256": "b7e72c7668641255cf89b5498fef28cca484fb830333ca9f39e8d01dabd5553b",
+      "measured_genes": 336,
+      "endpoint_comparisons": 1,
+      "test_observations": 26676
+    }
+  ],
+  "evaluator_sha256": {
+    "score_after_fit.py": "d258bb83eef6dc38b493aa6f1dccfc3a4e28cd649c340761ac9229fbf39dbd53",
+    "score_evidence.py": "2c194d8fcf0dc7b79e8d68d5aeb2a3b551be69785b8df2da2dace5a9ba882e95",
+    "score_heldout.py": "43e2fe0477e87fc9a1edd9871fdd3c98e16ab1597de80328192ac8ef8754de5b",
+    "score_metrics.py": "2adad3deba84d198cacb944bcac0219cc032e5b6084db7bfe22e336f367b49a6",
+    "score_release.py": "e62d7bb8e004936d52ce7829c62e2174a5b8cd7d8c6bdb56f8da2dc5b485ce75"
+  },
+  "output_sha256": {
+    "scores.tsv": "21e2ff2c5878d4ac98cfd9b8e8faef8aaa0e1d4d0806a6aaf15ea11f06b4aced",
+    "coverage.tsv": "b0ec040e00a60ff7bc1a861bbdd58be160733a6d84a615762b506b63cc1bcbea",
+    "folds.tsv": "6827d3555ab0507e43b0a10d090678a71d7e8e48520ee1c1733ff7c85cc50a32",
+    "effects.png": "fa0aaabcbc3dcb7bae041f17e3b5fecf20aec551a7b452149aa126724348d564",
+    "README.md": "67f5bec7ded5e75d13ecbbee434c0d17cc383bba260420923235033b097cd62d"
+  }
+}
