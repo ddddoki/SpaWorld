@@ -1,0 +1,486 @@
+{
+  "primary_readout": "64-dimensional H1 cell branch",
+  "optimization_steps_on_evaluation": 0,
+  "total_centers": 2244229,
+  "slides": [
+    {
+      "encoding": {
+        "slide": "atera-wta-ff-human-breast-cancer",
+        "reference": "Azimuth",
+        "cells": 469395,
+        "rows": 485975,
+        "mapped_genes": 17712,
+        "zero_panel_rows_retained": 0,
+        "barcode_sha256": "c311565a098f0a6b99b3423f0b305d78b01feedcb725d0c9fa63fa81c4801de4",
+        "selected_barcode_sha256": "4bb241e0115f85ea0c52cec8fae00ce9baf4138e2ab019e2734d1d7caca7efbe",
+        "index_sha256": "92ad924bd2f13729139465c0248a621facd5e1cbb46a0c05b8a1722528d0818a",
+        "labels_sha256": "3d4accf41a249f7e2bcdb97fba0f39e4878bda3721bad6a131c8fe92b719af55",
+        "step": 8658,
+        "h1_sha256": "bc55b6fafee9a12bfe7181b84ab161cb7246868a3e7891a017fd4b18282f7ba5",
+        "representation": "z_cell",
+        "dim": 64,
+        "encoder_equivalence_max_abs": 3.5762786865234375e-06,
+        "embedding_sha256": "054b320cd4ce65a1bdfd3de3ab36e7eff6a09b552b3faa777a36c1f1db1f9f83",
+        "feature_mapping_sha256": "d9bed0ac76c79c9108e7fd553133085e62f9ccef724f067c3833a927793f19fd"
+      },
+      "audit": {
+        "slide": "atera-wta-ff-human-breast-cancer",
+        "reference": "Azimuth",
+        "cells": 469395,
+        "barcode_sha256": "c311565a098f0a6b99b3423f0b305d78b01feedcb725d0c9fa63fa81c4801de4",
+        "selected_barcode_sha256": "4bb241e0115f85ea0c52cec8fae00ce9baf4138e2ab019e2734d1d7caca7efbe",
+        "index_sha256": "92ad924bd2f13729139465c0248a621facd5e1cbb46a0c05b8a1722528d0818a",
+        "labels_sha256": "3d4accf41a249f7e2bcdb97fba0f39e4878bda3721bad6a131c8fe92b719af55",
+        "baseline_features": {
+          "novae": {
+            "slide": "atera-wta-ff-human-breast-cancer",
+            "model": "novae",
+            "input_genes": 18049,
+            "rows": 485975,
+            "pair": false,
+            "barcode_sha256": "c311565a098f0a6b99b3423f0b305d78b01feedcb725d0c9fa63fa81c4801de4",
+            "checkpoint": "7d1e4a051469d14e796994faa34a41556183e78757f5dc70a99dbd9f6a19ce87",
+            "mapped_genes": 2182,
+            "valid": 485937,
+            "dim": 64
+          },
+          "terra": {
+            "slide": "atera-wta-ff-human-breast-cancer",
+            "model": "terra",
+            "input_genes": 18049,
+            "rows": 485975,
+            "pair": false,
+            "barcode_sha256": "c311565a098f0a6b99b3423f0b305d78b01feedcb725d0c9fa63fa81c4801de4",
+            "checkpoint": "501150719e94a3bf7b36beed82975555e50b73c44d43b6dedfe301baaff4e013",
+            "gene_dictionary_sha256": "ac0f796aa663f74126af5abbb48b2196f9d2635e88b72fec976ce1474ec28825",
+            "source_spelling_changes": 232,
+            "mapped_genes": 9289,
+            "valid": 485966,
+            "dim": 384
+          }
+        },
+        "scorer_sha256": "ae3d79d57e878c2e810a1d1f78654e59c7bfe4d19a20d4c32758c493ed20cd11",
+        "protocol_sha256": "349d5b2d5973f194d87729230b3c199fe823d823beadba3dc51030399c6c7967",
+        "frozen_baseline_key": "fe888fd791288c15502701a5530b54b8021e9b8c6ed55ed01e8d607c6611b65b"
+      },
+      "versions": {
+        "faiss-cpu": "1.16.0",
+        "igraph": "1.0.0",
+        "leidenalg": "0.12.0",
+        "scikit-learn": "1.9.1",
+        "numpy": "2.4.6"
+      }
+    },
+    {
+      "encoding": {
+        "slide": "atera-wta-ff-human-crc",
+        "reference": "Azimuth",
+        "cells": 420414,
+        "rows": 446771,
+        "mapped_genes": 17712,
+        "zero_panel_rows_retained": 0,
+        "barcode_sha256": "1e5c0c662e0e99f54071ff2285e245f171249727ffd5f03e48a57f8c75616c11",
+        "selected_barcode_sha256": "83fe270d9cd94e3d2a821c7ca68dfdf38ef7dffd2a54de1d7a32774c5b855ada",
+        "index_sha256": "f06f1d5fa11ed5d3f3d74871fd713dcd7dc4b67e6f05fb8a6b279a212de3c808",
+        "labels_sha256": "be2bac92a54f53fe50116d0cc29b28787fe54c74e3876daa20937a86a0c1febc",
+        "step": 8658,
+        "h1_sha256": "bc55b6fafee9a12bfe7181b84ab161cb7246868a3e7891a017fd4b18282f7ba5",
+        "representation": "z_cell",
+        "dim": 64,
+        "encoder_equivalence_max_abs": 4.172325134277344e-06,
+        "embedding_sha256": "c80f9cd34892d3052885a342382597e14c04db53180e578ef4d3fdf6470dc82c",
+        "feature_mapping_sha256": "d9bed0ac76c79c9108e7fd553133085e62f9ccef724f067c3833a927793f19fd"
+      },
+      "audit": {
+        "slide": "atera-wta-ff-human-crc",
+        "reference": "Azimuth",
+        "cells": 420414,
+        "barcode_sha256": "1e5c0c662e0e99f54071ff2285e245f171249727ffd5f03e48a57f8c75616c11",
+        "selected_barcode_sha256": "83fe270d9cd94e3d2a821c7ca68dfdf38ef7dffd2a54de1d7a32774c5b855ada",
+        "index_sha256": "f06f1d5fa11ed5d3f3d74871fd713dcd7dc4b67e6f05fb8a6b279a212de3c808",
+        "labels_sha256": "be2bac92a54f53fe50116d0cc29b28787fe54c74e3876daa20937a86a0c1febc",
+        "baseline_features": {
+          "novae": {
+            "slide": "atera-wta-ff-human-crc",
+            "model": "novae",
+            "input_genes": 18049,
+            "rows": 446771,
+            "pair": false,
+            "barcode_sha256": "1e5c0c662e0e99f54071ff2285e245f171249727ffd5f03e48a57f8c75616c11",
+            "checkpoint": "7d1e4a051469d14e796994faa34a41556183e78757f5dc70a99dbd9f6a19ce87",
+            "mapped_genes": 2574,
+            "valid": 446756,
+            "dim": 64
+          },
+          "terra": {
+            "slide": "atera-wta-ff-human-crc",
+            "model": "terra",
+            "input_genes": 18049,
+            "rows": 446771,
+            "pair": false,
+            "barcode_sha256": "1e5c0c662e0e99f54071ff2285e245f171249727ffd5f03e48a57f8c75616c11",
+            "checkpoint": "501150719e94a3bf7b36beed82975555e50b73c44d43b6dedfe301baaff4e013",
+            "gene_dictionary_sha256": "ac0f796aa663f74126af5abbb48b2196f9d2635e88b72fec976ce1474ec28825",
+            "source_spelling_changes": 232,
+            "mapped_genes": 9289,
+            "valid": 446759,
+            "dim": 384
+          }
+        },
+        "scorer_sha256": "ae3d79d57e878c2e810a1d1f78654e59c7bfe4d19a20d4c32758c493ed20cd11",
+        "protocol_sha256": "349d5b2d5973f194d87729230b3c199fe823d823beadba3dc51030399c6c7967",
+        "frozen_baseline_key": "17032de8f393e1f1917dbc642bd9cc1325aaefdfa37cf891fd7c4dffffc5b8b5"
+      },
+      "versions": {
+        "faiss-cpu": "1.16.0",
+        "igraph": "1.0.0",
+        "leidenalg": "0.12.0",
+        "scikit-learn": "1.9.1",
+        "numpy": "2.4.6"
+      }
+    },
+    {
+      "encoding": {
+        "slide": "atera-wta-ff-human-nd-brain",
+        "reference": "Azimuth",
+        "cells": 86694,
+        "rows": 91429,
+        "mapped_genes": 17712,
+        "zero_panel_rows_retained": 0,
+        "barcode_sha256": "a9e93d3a978aff495baddcc811754b9f8774c8817568ca782904aea78f2407d5",
+        "selected_barcode_sha256": "0ba2fafcf5278ff530ff197f813dceb19f137b9c82c2b4be2e8f846bf2cb22e2",
+        "index_sha256": "f8fc902328bd91c7755f43e093bdd2fbbdea03a98b253bcf484a48a023ed66e1",
+        "labels_sha256": "f80a51c348c2a51277787091a6e46e3e602609647deb6bd26e9f1ddecd3a7c9c",
+        "step": 8658,
+        "h1_sha256": "bc55b6fafee9a12bfe7181b84ab161cb7246868a3e7891a017fd4b18282f7ba5",
+        "representation": "z_cell",
+        "dim": 64,
+        "encoder_equivalence_max_abs": 3.0994415283203125e-06,
+        "embedding_sha256": "c6939cee15510ced3ef3cf1b15650c4b6d4e4fd5c1b0bb252358c0d6e37d97c0",
+        "feature_mapping_sha256": "d9bed0ac76c79c9108e7fd553133085e62f9ccef724f067c3833a927793f19fd"
+      },
+      "audit": {
+        "slide": "atera-wta-ff-human-nd-brain",
+        "reference": "Azimuth",
+        "cells": 86694,
+        "barcode_sha256": "a9e93d3a978aff495baddcc811754b9f8774c8817568ca782904aea78f2407d5",
+        "selected_barcode_sha256": "0ba2fafcf5278ff530ff197f813dceb19f137b9c82c2b4be2e8f846bf2cb22e2",
+        "index_sha256": "f8fc902328bd91c7755f43e093bdd2fbbdea03a98b253bcf484a48a023ed66e1",
+        "labels_sha256": "f80a51c348c2a51277787091a6e46e3e602609647deb6bd26e9f1ddecd3a7c9c",
+        "baseline_features": {
+          "novae": {
+            "slide": "atera-wta-ff-human-nd-brain",
+            "model": "novae",
+            "input_genes": 18049,
+            "rows": 91429,
+            "pair": false,
+            "barcode_sha256": "a9e93d3a978aff495baddcc811754b9f8774c8817568ca782904aea78f2407d5",
+            "checkpoint": "7d1e4a051469d14e796994faa34a41556183e78757f5dc70a99dbd9f6a19ce87",
+            "mapped_genes": 3200,
+            "valid": 91421,
+            "dim": 64
+          },
+          "terra": {
+            "slide": "atera-wta-ff-human-nd-brain",
+            "model": "terra",
+            "input_genes": 18049,
+            "rows": 91429,
+            "pair": false,
+            "barcode_sha256": "a9e93d3a978aff495baddcc811754b9f8774c8817568ca782904aea78f2407d5",
+            "checkpoint": "501150719e94a3bf7b36beed82975555e50b73c44d43b6dedfe301baaff4e013",
+            "gene_dictionary_sha256": "ac0f796aa663f74126af5abbb48b2196f9d2635e88b72fec976ce1474ec28825",
+            "source_spelling_changes": 232,
+            "mapped_genes": 9289,
+            "valid": 91427,
+            "dim": 384
+          }
+        },
+        "scorer_sha256": "ae3d79d57e878c2e810a1d1f78654e59c7bfe4d19a20d4c32758c493ed20cd11",
+        "protocol_sha256": "349d5b2d5973f194d87729230b3c199fe823d823beadba3dc51030399c6c7967",
+        "frozen_baseline_key": "48dd51e78ee1da86882bf93db18ce4dd4b5e0544ff0381ec722932f0c9cb9eaa"
+      },
+      "versions": {
+        "faiss-cpu": "1.16.0",
+        "igraph": "1.0.0",
+        "leidenalg": "0.12.0",
+        "scikit-learn": "1.9.1",
+        "numpy": "2.4.6"
+      }
+    },
+    {
+      "encoding": {
+        "slide": "atera-wta-ffpe-human-breast-cancer",
+        "reference": "10x custom",
+        "cells": 170037,
+        "rows": 170055,
+        "mapped_genes": 17691,
+        "zero_panel_rows_retained": 0,
+        "barcode_sha256": "e9c04dca3ad65ea27889a1f6ca94aac5f4dde4ae23fb5ffc6d17b7d248070294",
+        "selected_barcode_sha256": "9323c5245fccea9a554ee59a6c7e417f6fcb900940a29c2e9784697b6cd12411",
+        "index_sha256": "0789c77522f7c6f5c89f8852c9df4f17c95a45191c40dcae99207e88227ee993",
+        "labels_sha256": "a72032439f6c7a822d75ecdcbf1fa8e6e75e0d23d5fb30def1ad3475ce7fe1a6",
+        "step": 8658,
+        "h1_sha256": "bc55b6fafee9a12bfe7181b84ab161cb7246868a3e7891a017fd4b18282f7ba5",
+        "representation": "z_cell",
+        "dim": 64,
+        "encoder_equivalence_max_abs": 2.294778823852539e-06,
+        "embedding_sha256": "7d030089e0fddf9de75a962a39ef5b61d46c3c35b0cd07b00e51473d6b06adc9",
+        "feature_mapping_sha256": "e9d8cd012d67fde852476e72e673a488e1b414030be538f0729b6d71b0e39d85"
+      },
+      "audit": {
+        "slide": "atera-wta-ffpe-human-breast-cancer",
+        "reference": "10x custom",
+        "cells": 170037,
+        "barcode_sha256": "e9c04dca3ad65ea27889a1f6ca94aac5f4dde4ae23fb5ffc6d17b7d248070294",
+        "selected_barcode_sha256": "9323c5245fccea9a554ee59a6c7e417f6fcb900940a29c2e9784697b6cd12411",
+        "index_sha256": "0789c77522f7c6f5c89f8852c9df4f17c95a45191c40dcae99207e88227ee993",
+        "labels_sha256": "a72032439f6c7a822d75ecdcbf1fa8e6e75e0d23d5fb30def1ad3475ce7fe1a6",
+        "baseline_features": {
+          "novae": {
+            "slide": "atera-wta-ffpe-human-breast-cancer",
+            "model": "novae",
+            "input_genes": 18028,
+            "rows": 170055,
+            "pair": false,
+            "barcode_sha256": "e9c04dca3ad65ea27889a1f6ca94aac5f4dde4ae23fb5ffc6d17b7d248070294",
+            "checkpoint": "7d1e4a051469d14e796994faa34a41556183e78757f5dc70a99dbd9f6a19ce87",
+            "mapped_genes": 3784,
+            "valid": 170045,
+            "dim": 64
+          },
+          "terra": {
+            "slide": "atera-wta-ffpe-human-breast-cancer",
+            "model": "terra",
+            "input_genes": 18028,
+            "rows": 170055,
+            "pair": false,
+            "barcode_sha256": "e9c04dca3ad65ea27889a1f6ca94aac5f4dde4ae23fb5ffc6d17b7d248070294",
+            "checkpoint": "501150719e94a3bf7b36beed82975555e50b73c44d43b6dedfe301baaff4e013",
+            "gene_dictionary_sha256": "ac0f796aa663f74126af5abbb48b2196f9d2635e88b72fec976ce1474ec28825",
+            "source_spelling_changes": 232,
+            "mapped_genes": 9270,
+            "valid": 170054,
+            "dim": 384
+          }
+        },
+        "scorer_sha256": "ae3d79d57e878c2e810a1d1f78654e59c7bfe4d19a20d4c32758c493ed20cd11",
+        "protocol_sha256": "349d5b2d5973f194d87729230b3c199fe823d823beadba3dc51030399c6c7967",
+        "frozen_baseline_key": "215401f46613e64cca53b52721ce37152acb1eac5d9913a0e3258129f87d8681"
+      },
+      "versions": {
+        "faiss-cpu": "1.16.0",
+        "igraph": "1.0.0",
+        "leidenalg": "0.12.0",
+        "scikit-learn": "1.9.1",
+        "numpy": "2.4.6"
+      }
+    },
+    {
+      "encoding": {
+        "slide": "atera-wta-ffpe-human-cervical-cancer",
+        "reference": "10x custom",
+        "cells": 715412,
+        "rows": 717518,
+        "mapped_genes": 17691,
+        "zero_panel_rows_retained": 0,
+        "barcode_sha256": "cec6483e80967c7e50bac975ed3693fc4ec4864ebc9b46c8dc3a24ff19f179fb",
+        "selected_barcode_sha256": "26358a4b8645686659fadbb80cc8fc3be326338ae0f4b70190438d4c79de2226",
+        "index_sha256": "c697cd93f0a813abb1a82371a08cc57354c864699391eb6de3b48a56cd313d95",
+        "labels_sha256": "d9b5281695b95c817af7dd4bd6bc1f7e49a897940dafd991b91ebfb79fb33c3f",
+        "step": 8658,
+        "h1_sha256": "bc55b6fafee9a12bfe7181b84ab161cb7246868a3e7891a017fd4b18282f7ba5",
+        "representation": "z_cell",
+        "dim": 64,
+        "encoder_equivalence_max_abs": 2.1457672119140625e-06,
+        "embedding_sha256": "234724da5591bbb1199bde184b1d9497514216d0c99921e726da282fd10f95b2",
+        "feature_mapping_sha256": "e9d8cd012d67fde852476e72e673a488e1b414030be538f0729b6d71b0e39d85"
+      },
+      "audit": {
+        "slide": "atera-wta-ffpe-human-cervical-cancer",
+        "reference": "10x custom",
+        "cells": 715412,
+        "barcode_sha256": "cec6483e80967c7e50bac975ed3693fc4ec4864ebc9b46c8dc3a24ff19f179fb",
+        "selected_barcode_sha256": "26358a4b8645686659fadbb80cc8fc3be326338ae0f4b70190438d4c79de2226",
+        "index_sha256": "c697cd93f0a813abb1a82371a08cc57354c864699391eb6de3b48a56cd313d95",
+        "labels_sha256": "d9b5281695b95c817af7dd4bd6bc1f7e49a897940dafd991b91ebfb79fb33c3f",
+        "baseline_features": {
+          "novae": {
+            "slide": "atera-wta-ffpe-human-cervical-cancer",
+            "model": "novae",
+            "input_genes": 18028,
+            "rows": 717518,
+            "pair": false,
+            "barcode_sha256": "cec6483e80967c7e50bac975ed3693fc4ec4864ebc9b46c8dc3a24ff19f179fb",
+            "checkpoint": "7d1e4a051469d14e796994faa34a41556183e78757f5dc70a99dbd9f6a19ce87",
+            "mapped_genes": 1669,
+            "valid": 717515,
+            "dim": 64
+          },
+          "terra": {
+            "slide": "atera-wta-ffpe-human-cervical-cancer",
+            "model": "terra",
+            "input_genes": 18028,
+            "rows": 717518,
+            "pair": false,
+            "barcode_sha256": "cec6483e80967c7e50bac975ed3693fc4ec4864ebc9b46c8dc3a24ff19f179fb",
+            "checkpoint": "501150719e94a3bf7b36beed82975555e50b73c44d43b6dedfe301baaff4e013",
+            "gene_dictionary_sha256": "ac0f796aa663f74126af5abbb48b2196f9d2635e88b72fec976ce1474ec28825",
+            "source_spelling_changes": 232,
+            "mapped_genes": 9270,
+            "valid": 717476,
+            "dim": 384
+          }
+        },
+        "scorer_sha256": "ae3d79d57e878c2e810a1d1f78654e59c7bfe4d19a20d4c32758c493ed20cd11",
+        "protocol_sha256": "349d5b2d5973f194d87729230b3c199fe823d823beadba3dc51030399c6c7967",
+        "frozen_baseline_key": "ec5cbba49ba7ef179d3489830b8cb3be958380148788c865342c212b45ce832e"
+      },
+      "versions": {
+        "faiss-cpu": "1.16.0",
+        "igraph": "1.0.0",
+        "leidenalg": "0.12.0",
+        "scikit-learn": "1.9.1",
+        "numpy": "2.4.6"
+      }
+    },
+    {
+      "encoding": {
+        "slide": "atera-wta-ffpe-human-nd-kidney",
+        "reference": "Azimuth",
+        "cells": 382277,
+        "rows": 399101,
+        "mapped_genes": 17712,
+        "zero_panel_rows_retained": 0,
+        "barcode_sha256": "f900ece69e3761b78c53110df3f352fe0f3faff5a00fe0f454017ad8d6f70fc7",
+        "selected_barcode_sha256": "a9dfc9ea5137d15683f3a4fb5c726124ea97f38c9b2f709df94f42b5123e16fa",
+        "index_sha256": "83bcf42fb9a346e99e619f4bdbe42cecf8da194ff5e84d7212298e995326705d",
+        "labels_sha256": "4aeb45ff8b44adb7d301670a361662b3568d4a5cc333aa2426e080de95e6b4aa",
+        "step": 8658,
+        "h1_sha256": "bc55b6fafee9a12bfe7181b84ab161cb7246868a3e7891a017fd4b18282f7ba5",
+        "representation": "z_cell",
+        "dim": 64,
+        "encoder_equivalence_max_abs": 1.5795230865478516e-06,
+        "embedding_sha256": "e1ea402319e6fe963c094c4f7db53eeac22a2d684f3ee800615ad456d3bd2ab6",
+        "feature_mapping_sha256": "d9bed0ac76c79c9108e7fd553133085e62f9ccef724f067c3833a927793f19fd"
+      },
+      "audit": {
+        "slide": "atera-wta-ffpe-human-nd-kidney",
+        "reference": "Azimuth",
+        "cells": 382277,
+        "barcode_sha256": "f900ece69e3761b78c53110df3f352fe0f3faff5a00fe0f454017ad8d6f70fc7",
+        "selected_barcode_sha256": "a9dfc9ea5137d15683f3a4fb5c726124ea97f38c9b2f709df94f42b5123e16fa",
+        "index_sha256": "83bcf42fb9a346e99e619f4bdbe42cecf8da194ff5e84d7212298e995326705d",
+        "labels_sha256": "4aeb45ff8b44adb7d301670a361662b3568d4a5cc333aa2426e080de95e6b4aa",
+        "baseline_features": {
+          "novae": {
+            "slide": "atera-wta-ffpe-human-nd-kidney",
+            "model": "novae",
+            "input_genes": 18049,
+            "rows": 399101,
+            "pair": false,
+            "barcode_sha256": "f900ece69e3761b78c53110df3f352fe0f3faff5a00fe0f454017ad8d6f70fc7",
+            "checkpoint": "7d1e4a051469d14e796994faa34a41556183e78757f5dc70a99dbd9f6a19ce87",
+            "mapped_genes": 1634,
+            "valid": 399078,
+            "dim": 64
+          },
+          "terra": {
+            "slide": "atera-wta-ffpe-human-nd-kidney",
+            "model": "terra",
+            "input_genes": 18049,
+            "rows": 399101,
+            "pair": false,
+            "barcode_sha256": "f900ece69e3761b78c53110df3f352fe0f3faff5a00fe0f454017ad8d6f70fc7",
+            "checkpoint": "501150719e94a3bf7b36beed82975555e50b73c44d43b6dedfe301baaff4e013",
+            "gene_dictionary_sha256": "ac0f796aa663f74126af5abbb48b2196f9d2635e88b72fec976ce1474ec28825",
+            "source_spelling_changes": 232,
+            "mapped_genes": 9289,
+            "valid": 399094,
+            "dim": 384
+          }
+        },
+        "scorer_sha256": "ae3d79d57e878c2e810a1d1f78654e59c7bfe4d19a20d4c32758c493ed20cd11",
+        "protocol_sha256": "349d5b2d5973f194d87729230b3c199fe823d823beadba3dc51030399c6c7967",
+        "frozen_baseline_key": "cc6f4b9bc4d907d6dda83a409ba0f2001d218140977ef6dc71ed76add166163f"
+      },
+      "versions": {
+        "faiss-cpu": "1.16.0",
+        "igraph": "1.0.0",
+        "leidenalg": "0.12.0",
+        "scikit-learn": "1.9.1",
+        "numpy": "2.4.6"
+      }
+    }
+  ],
+  "source_and_inference_copy_verified": {
+    "atera-wta-ff-human-breast-cancer.h5ad": {
+      "bytes": 11888316088,
+      "sha256": "bee7fc8bccc759f97c4af723d19118060b4cc96d185d808cd7bfbb60777b17da"
+    },
+    "atera-wta-ff-human-crc.h5ad": {
+      "bytes": 10538249384,
+      "sha256": "69deaaae872794597cf18ded1eae15f4e725ce84f260fec4ddc575ed1bfd7682"
+    },
+    "atera-wta-ff-human-nd-brain.h5ad": {
+      "bytes": 2072487592,
+      "sha256": "dbf0d50298aad199b923bdbacf286e3f14795898076ba3ca7ce9fbf9ea30aef5"
+    },
+    "atera-wta-ffpe-human-breast-cancer.h5ad": {
+      "bytes": 2468849176,
+      "sha256": "d5cb57809aa85d84b5676626953a43f72276c61db81881d0659ba590a5e460d8"
+    },
+    "atera-wta-ffpe-human-cervical-cancer.h5ad": {
+      "bytes": 4933370056,
+      "sha256": "8b6156e4542337366f5cc18d5ca5ab7cecba0518dd8faf51e2098365f2f7f807"
+    },
+    "atera-wta-ffpe-human-nd-kidney.h5ad": {
+      "bytes": 4822056808,
+      "sha256": "09c56228d21b51660e5c9ce8e4dba86207aaf2f8f59494ffceee7461baa4d14d"
+    },
+    "atera-wta-ff-human-breast-cancer.source_symbols.json": {
+      "bytes": 5872,
+      "sha256": "b517b73fd46060a8828e5473c41d8bae4c1c85f2b113508820071765913458cd"
+    },
+    "atera-wta-ff-human-crc.source_symbols.json": {
+      "bytes": 5872,
+      "sha256": "b517b73fd46060a8828e5473c41d8bae4c1c85f2b113508820071765913458cd"
+    },
+    "atera-wta-ff-human-nd-brain.source_symbols.json": {
+      "bytes": 5872,
+      "sha256": "b517b73fd46060a8828e5473c41d8bae4c1c85f2b113508820071765913458cd"
+    },
+    "atera-wta-ffpe-human-breast-cancer.source_symbols.json": {
+      "bytes": 5872,
+      "sha256": "b517b73fd46060a8828e5473c41d8bae4c1c85f2b113508820071765913458cd"
+    },
+    "atera-wta-ffpe-human-cervical-cancer.source_symbols.json": {
+      "bytes": 5872,
+      "sha256": "b517b73fd46060a8828e5473c41d8bae4c1c85f2b113508820071765913458cd"
+    },
+    "atera-wta-ffpe-human-nd-kidney.source_symbols.json": {
+      "bytes": 5872,
+      "sha256": "b517b73fd46060a8828e5473c41d8bae4c1c85f2b113508820071765913458cd"
+    }
+  },
+  "full_brain_serial_H1_matches_all_search_points": true,
+  "full_brain_Novae_replay": {
+    "slide": "atera-wta-ff-human-nd-brain",
+    "rows": 86694,
+    "same_search": true,
+    "same_window": true,
+    "ARI": 0.07748680732287687,
+    "NMI": 0.1231138897038991
+  },
+  "seed": 0,
+  "projection": null,
+  "group_weighting": "equal slides within reference family",
+  "verified_historical_methods": [
+    "Novae",
+    "TERRA"
+  ],
+  "code_sha256": {
+    "atera_cell_encode.py": "a44a653ccfa08225be8bd368d440ecaa772d96560c830e0497a1e594b8fe9c67",
+    "atera_cell_score.py": "c98c57003e9d3f769c7786bd99a215c1a1ab2256f393c0b53bbc476f54331a38",
+    "atera_cell_archive.py": "0b47ffbbfa04ba692e0790aa1b39eeaa2bc1cab1dcdac9d150f4a684b57ba72f"
+  }
+}
