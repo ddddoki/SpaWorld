@@ -1,0 +1,11 @@
+arm	assay	fold	init	epochs	updates	full_updates	training_groups	training_group_fraction	coord_column_norm	checkpoint_sha256	seed	state	position	growth	platform_hsic
+no_deg	fish	unseen_perturbation	H1	12	2592	2592	27.0	NA	NA	d2627ff813b7bbaf5eb3f205437d52b3ea5a877d1845ff1cabe3e069ae02e528	20261203	553392	0	0	165888
+no_deg	development	rollout_E9.5_4steps	H1	12	4848	4848	NA	NA	NA	67e390d443172d1857f3b396282b9c713925266854ae3fa49fd05e93731f11e5	20261204	2590428	0	0	310272
+no_deg	pmap	held_mouse_1	H1	12	48	48	2.0	NA	NA	6e78b3355a84dbc01eedf4a1c94e716033a3d0e9930e34f7600781f4bd09068b	20261203	4272	0	0	4608
+no_deg	pmap	held_mouse_2	H1	12	48	48	2.0	NA	NA	c05dd275ebe048c263f6b5780658de7fc99df86851f3b8ff22a2e302b08cbf30	20261204	10728	0	0	9216
+no_deg	pmap	held_mouse_3	H1	12	96	96	2.0	NA	NA	2cc7579efe2758cf4a5519cbcb6903b67c058e21fcb5871a175b4daa4a782c45	20261205	10008	0	0	15360
+no_deg	development	hold_E11.5	H1	12	8904	8904	NA	NA	NA	4f2d1aafdeae84ffbd41f366a5025ede94542590fe7b9fb12a75fdb9890a2155	20261204	4427088	0	0	569856
+no_deg	clinical	melanoma_primary_1	H1	12	648	648	NA	NA	NA	b4e4eaf5d5eb72a759105811e29ceeb502833ac7c188e70ce36d48c064859819	20261204	482472	0	0	41472
+no_deg	clinical	melanoma_primary_2	H1	12	864	864	NA	NA	NA	7edaa10ee8631b7453733da9e63137e1beb8f86191098194613f96cdad86d0b8	20261204	443748	0	0	55296
+no_deg	clinical	melanoma_primary_3	H1	12	1200	1200	NA	NA	NA	e6e3ddc6c3a8286a5e46aa1b806bb82df853735d3f9d8aac5c40afb52318700e	20261204	759084	0	0	76800
+no_deg	liver	external_SCP3359	H1	12	9624	9624	NA	NA	NA	de764f8e93f546d591a8a6b2317690cec20678599a560b6b3b6efbf093063fac	20261204	385848	0	0	615936
