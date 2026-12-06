@@ -4,6 +4,7 @@
 
 | 任务 | 已验收结果 |
 | --- | --- |
+| [H2 · MOSTA 冻结 H1 双尺度邻域与远邻表达降权](results/H2/mosta-dual-scale-8658-2026-12-06/README.md) | E16.5 器官 ARI 从固定 100 µm 的 0.254 升至 0.460。原大簇的最大后继仅含原成员的 19.4%。其余七片中五片三项均高于固定 100 µm，E10.5 三项回落。 |
 | [H2 · MOSTA 冻结 H1 读出与建图半径](results/H2/mosta-readout-radius-8658-2026-12-06/README.md) | 八片同 bin、同 FIDE 图。邻域 25→100 µm，ARI/NMI/FIDE 从 0.150/0.232/0.351 升至 0.284/0.483/0.871。E16.5 出现跨组织大簇，50 µm 的器官 ARI 高于 100 µm。 |
 | [H2 · MOSTA 器官区域与 B2 四步推演](results/H2/mosta-organ-8658-2026-12-06/README.md) | 八个胚龄 461,277 个同中心有标注 bin。H1 的片等权 ARI/NMI/FIDE 为 0.150/0.232/0.351，各片均低于 Novae 和 TERRA。另列补充 E9.5 切片，并与同胚龄的逐间隔表达预测对照。 |
 | [H2 · 冻结 H1 的六片 Atera 细胞类型评测](results/H2/atera-cell-8658-2026-12-06/README.md) | 2,244,229 个同中心逐片比较。H1 在 Azimuth 四片上的等权 ARI/NMI 为 0.2701/0.3569，在 10x custom 两片上为 0.1251/0.2896。TERRA 六片两项均居首。 |

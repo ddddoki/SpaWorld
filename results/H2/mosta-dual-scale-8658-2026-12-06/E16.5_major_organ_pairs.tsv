@@ -1,0 +1,43 @@
+variant	organ_a	organ_b	original_cross_pairs	still_together	fraction_still_together
+niche25	Muscle	Connective tissue	75766676	5511829	0.07274740414902192
+niche25	Muscle	Cartilage primordium	53296058	5055034	0.09484817807726043
+niche25	Muscle	Cartilage	50861976	2779748	0.054652772436525075
+niche25	Connective tissue	Cartilage primordium	45719602	4213289	0.09215497982681477
+niche25	Connective tissue	Cartilage	43631544	3251128	0.07451324665475968
+niche25	Cartilage primordium	Cartilage	30691452	2455342	0.08000084192823462
+niche50	Muscle	Connective tissue	75766676	6268283	0.08273139763977504
+niche50	Muscle	Cartilage primordium	53296058	5303272	0.09950589591447832
+niche50	Muscle	Cartilage	50861976	2654721	0.05219460997740237
+niche50	Connective tissue	Cartilage primordium	45719602	4225168	0.09241480273603432
+niche50	Connective tissue	Cartilage	43631544	3132387	0.07179179815410612
+niche50	Cartilage primordium	Cartilage	30691452	3055922	0.09956915691053
+niche100	Muscle	Connective tissue	75766676	75766676	1.0
+niche100	Muscle	Cartilage primordium	53296058	53296058	1.0
+niche100	Muscle	Cartilage	50861976	50861976	1.0
+niche100	Connective tissue	Cartilage primordium	45719602	45719602	1.0
+niche100	Connective tissue	Cartilage	43631544	43631544	1.0
+niche100	Cartilage primordium	Cartilage	30691452	30691452	1.0
+mass_control	Muscle	Connective tissue	75766676	18880393	0.2491912539491636
+mass_control	Muscle	Cartilage primordium	53296058	6328151	0.11873581719683658
+mass_control	Muscle	Cartilage	50861976	4778138	0.09394322391249604
+mass_control	Connective tissue	Cartilage primordium	45719602	6541954	0.14308860343972374
+mass_control	Connective tissue	Cartilage	43631544	4414324	0.10117276619869331
+mass_control	Cartilage primordium	Cartilage	30691452	6872598	0.22392547605763324
+dual	Muscle	Connective tissue	75766676	14430103	0.19045448159821607
+dual	Muscle	Cartilage primordium	53296058	5195848	0.09749028718033893
+dual	Muscle	Cartilage	50861976	4291951	0.08438427559322509
+dual	Connective tissue	Cartilage primordium	45719602	4694861	0.10268814238584141
+dual	Connective tissue	Cartilage	43631544	3736244	0.0856317163564049
+dual	Cartilage primordium	Cartilage	30691452	6102593	0.198836894390008
+Novae	Muscle	Connective tissue	75766676	15233248	0.2010547222633866
+Novae	Muscle	Cartilage primordium	53296058	2034976	0.03818248621689807
+Novae	Muscle	Cartilage	50861976	732241	0.014396629025974139
+Novae	Connective tissue	Cartilage primordium	45719602	5541054	0.12119646185896368
+Novae	Connective tissue	Cartilage	43631544	4005360	0.09179963927015738
+Novae	Cartilage primordium	Cartilage	30691452	11828153	0.38538916308032606
+TERRA	Muscle	Connective tissue	75766676	11320157	0.14940812501791684
+TERRA	Muscle	Cartilage primordium	53296058	2560133	0.048036066757507656
+TERRA	Muscle	Cartilage	50861976	597454	0.011746574690688384
+TERRA	Connective tissue	Cartilage primordium	45719602	3167459	0.06928010878134941
+TERRA	Connective tissue	Cartilage	43631544	2373356	0.054395416307064445
+TERRA	Cartilage primordium	Cartilage	30691452	2756883	0.08982575995427

@@ -1,0 +1,1442 @@
+variant	successor_rank	total_from_old	total_cluster	organ	bins
+niche25	1	5474	6337	Adipose tissue	602
+niche25	1	5474	6337	Bone	29
+niche25	1	5474	6337	Brain	1
+niche25	1	5474	6337	Cartilage	708
+niche25	1	5474	6337	Cartilage primordium	531
+niche25	1	5474	6337	Connective tissue	1034
+niche25	1	5474	6337	Dorsal root ganglion	4
+niche25	1	5474	6337	Epidermis	99
+niche25	1	5474	6337	GI tract	1
+niche25	1	5474	6337	Heart	3
+niche25	1	5474	6337	Inner ear	3
+niche25	1	5474	6337	Jaw and tooth	878
+niche25	1	5474	6337	Kidney	16
+niche25	1	5474	6337	Lung	44
+niche25	1	5474	6337	Meninges	747
+niche25	1	5474	6337	Mucosal epithelium	251
+niche25	1	5474	6337	Muscle	180
+niche25	1	5474	6337	Smooth muscle	18
+niche25	1	5474	6337	Spinal cord	2
+niche25	1	5474	6337	Submandibular gland	323
+niche25	2	5010	5634	Adipose tissue	869
+niche25	2	5010	5634	Cartilage	387
+niche25	2	5010	5634	Cartilage primordium	886
+niche25	2	5010	5634	Connective tissue	1167
+niche25	2	5010	5634	Dorsal root ganglion	12
+niche25	2	5010	5634	Epidermis	114
+niche25	2	5010	5634	GI tract	5
+niche25	2	5010	5634	Inner ear	1
+niche25	2	5010	5634	Jaw and tooth	250
+niche25	2	5010	5634	Kidney	26
+niche25	2	5010	5634	Lung	51
+niche25	2	5010	5634	Meninges	128
+niche25	2	5010	5634	Mucosal epithelium	227
+niche25	2	5010	5634	Muscle	757
+niche25	2	5010	5634	Smooth muscle	20
+niche25	2	5010	5634	Submandibular gland	110
+niche25	3	4752	5697	Adipose tissue	98
+niche25	3	4752	5697	Bone	9
+niche25	3	4752	5697	Brain	2
+niche25	3	4752	5697	Cartilage	494
+niche25	3	4752	5697	Cartilage primordium	1015
+niche25	3	4752	5697	Connective tissue	657
+niche25	3	4752	5697	Dorsal root ganglion	19
+niche25	3	4752	5697	Epidermis	59
+niche25	3	4752	5697	GI tract	11
+niche25	3	4752	5697	Inner ear	45
+niche25	3	4752	5697	Jaw and tooth	149
+niche25	3	4752	5697	Kidney	38
+niche25	3	4752	5697	Lung	54
+niche25	3	4752	5697	Meninges	60
+niche25	3	4752	5697	Mucosal epithelium	358
+niche25	3	4752	5697	Muscle	1607
+niche25	3	4752	5697	Smooth muscle	8
+niche25	3	4752	5697	Submandibular gland	67
+niche25	3	4752	5697	Sympathetic nerve	2
+niche25	4	4554	5484	Adipose tissue	171
+niche25	4	4554	5484	Bone	4
+niche25	4	4554	5484	Brain	4
+niche25	4	4554	5484	Cartilage	295
+niche25	4	4554	5484	Cartilage primordium	622
+niche25	4	4554	5484	Connective tissue	587
+niche25	4	4554	5484	Dorsal root ganglion	53
+niche25	4	4554	5484	Epidermis	74
+niche25	4	4554	5484	GI tract	23
+niche25	4	4554	5484	Inner ear	11
+niche25	4	4554	5484	Jaw and tooth	121
+niche25	4	4554	5484	Kidney	24
+niche25	4	4554	5484	Lung	36
+niche25	4	4554	5484	Meninges	31
+niche25	4	4554	5484	Mucosal epithelium	610
+niche25	4	4554	5484	Muscle	1683
+niche25	4	4554	5484	Smooth muscle	8
+niche25	4	4554	5484	Submandibular gland	185
+niche25	4	4554	5484	Sympathetic nerve	12
+niche25	5	4449	5563	Adipose tissue	551
+niche25	5	4449	5563	Bone	36
+niche25	5	4449	5563	Brain	1
+niche25	5	4449	5563	Cartilage	296
+niche25	5	4449	5563	Cartilage primordium	608
+niche25	5	4449	5563	Connective tissue	976
+niche25	5	4449	5563	Dorsal root ganglion	8
+niche25	5	4449	5563	Epidermis	361
+niche25	5	4449	5563	GI tract	3
+niche25	5	4449	5563	Heart	4
+niche25	5	4449	5563	Jaw and tooth	312
+niche25	5	4449	5563	Kidney	19
+niche25	5	4449	5563	Liver	1
+niche25	5	4449	5563	Lung	58
+niche25	5	4449	5563	Meninges	542
+niche25	5	4449	5563	Mucosal epithelium	135
+niche25	5	4449	5563	Muscle	279
+niche25	5	4449	5563	Smooth muscle	23
+niche25	5	4449	5563	Submandibular gland	235
+niche25	5	4449	5563	Sympathetic nerve	1
+niche25	6	4165	5566	Adipose tissue	93
+niche25	6	4165	5566	Brain	1
+niche25	6	4165	5566	Cartilage	170
+niche25	6	4165	5566	Cartilage primordium	263
+niche25	6	4165	5566	Choroid plexus	4
+niche25	6	4165	5566	Connective tissue	326
+niche25	6	4165	5566	Dorsal root ganglion	13
+niche25	6	4165	5566	Epidermis	136
+niche25	6	4165	5566	GI tract	8
+niche25	6	4165	5566	Inner ear	25
+niche25	6	4165	5566	Jaw and tooth	9
+niche25	6	4165	5566	Kidney	42
+niche25	6	4165	5566	Liver	1
+niche25	6	4165	5566	Lung	36
+niche25	6	4165	5566	Meninges	2
+niche25	6	4165	5566	Mucosal epithelium	798
+niche25	6	4165	5566	Muscle	2107
+niche25	6	4165	5566	Smooth muscle	1
+niche25	6	4165	5566	Submandibular gland	124
+niche25	6	4165	5566	Sympathetic nerve	6
+niche25	7	3969	4983	Adipose tissue	360
+niche25	7	3969	4983	Bone	13
+niche25	7	3969	4983	Brain	1
+niche25	7	3969	4983	Cartilage	245
+niche25	7	3969	4983	Cartilage primordium	413
+niche25	7	3969	4983	Connective tissue	573
+niche25	7	3969	4983	Dorsal root ganglion	14
+niche25	7	3969	4983	Epidermis	386
+niche25	7	3969	4983	GI tract	3
+niche25	7	3969	4983	Heart	3
+niche25	7	3969	4983	Inner ear	2
+niche25	7	3969	4983	Jaw and tooth	64
+niche25	7	3969	4983	Kidney	14
+niche25	7	3969	4983	Liver	4
+niche25	7	3969	4983	Lung	42
+niche25	7	3969	4983	Meninges	73
+niche25	7	3969	4983	Mucosal epithelium	230
+niche25	7	3969	4983	Muscle	1125
+niche25	7	3969	4983	Smooth muscle	62
+niche25	7	3969	4983	Submandibular gland	338
+niche25	7	3969	4983	Sympathetic nerve	4
+niche25	8	3706	4421	Adipose tissue	122
+niche25	8	3706	4421	Bone	144
+niche25	8	3706	4421	Cartilage	1005
+niche25	8	3706	4421	Cartilage primordium	565
+niche25	8	3706	4421	Connective tissue	592
+niche25	8	3706	4421	Dorsal root ganglion	4
+niche25	8	3706	4421	Epidermis	94
+niche25	8	3706	4421	GI tract	14
+niche25	8	3706	4421	Heart	1
+niche25	8	3706	4421	Inner ear	6
+niche25	8	3706	4421	Jaw and tooth	226
+niche25	8	3706	4421	Kidney	14
+niche25	8	3706	4421	Liver	2
+niche25	8	3706	4421	Lung	56
+niche25	8	3706	4421	Meninges	297
+niche25	8	3706	4421	Mucosal epithelium	218
+niche25	8	3706	4421	Muscle	202
+niche25	8	3706	4421	Smooth muscle	12
+niche25	8	3706	4421	Submandibular gland	132
+niche25	9	3404	4417	Adipose tissue	289
+niche25	9	3404	4417	Bone	146
+niche25	9	3404	4417	Cartilage	380
+niche25	9	3404	4417	Cartilage primordium	222
+niche25	9	3404	4417	Connective tissue	523
+niche25	9	3404	4417	Dorsal root ganglion	1
+niche25	9	3404	4417	Epidermis	1063
+niche25	9	3404	4417	GI tract	8
+niche25	9	3404	4417	Heart	12
+niche25	9	3404	4417	Inner ear	1
+niche25	9	3404	4417	Jaw and tooth	83
+niche25	9	3404	4417	Lung	6
+niche25	9	3404	4417	Meninges	257
+niche25	9	3404	4417	Mucosal epithelium	74
+niche25	9	3404	4417	Muscle	124
+niche25	9	3404	4417	Smooth muscle	20
+niche25	9	3404	4417	Spinal cord	4
+niche25	9	3404	4417	Submandibular gland	191
+niche25	10	3181	4010	Adipose tissue	14
+niche25	10	3181	4010	Bone	2149
+niche25	10	3181	4010	Cartilage	667
+niche25	10	3181	4010	Cartilage primordium	47
+niche25	10	3181	4010	Connective tissue	75
+niche25	10	3181	4010	Dorsal root ganglion	2
+niche25	10	3181	4010	Epidermis	146
+niche25	10	3181	4010	GI tract	5
+niche25	10	3181	4010	Heart	12
+niche25	10	3181	4010	Inner ear	1
+niche25	10	3181	4010	Meninges	20
+niche25	10	3181	4010	Mucosal epithelium	8
+niche25	10	3181	4010	Muscle	16
+niche25	10	3181	4010	Smooth muscle	11
+niche25	10	3181	4010	Spinal cord	3
+niche25	10	3181	4010	Submandibular gland	5
+niche25	11	2673	4557	Adipose tissue	228
+niche25	11	2673	4557	Cartilage	71
+niche25	11	2673	4557	Cartilage primordium	296
+niche25	11	2673	4557	Connective tissue	633
+niche25	11	2673	4557	Dorsal root ganglion	10
+niche25	11	2673	4557	Epidermis	115
+niche25	11	2673	4557	GI tract	3
+niche25	11	2673	4557	Inner ear	8
+niche25	11	2673	4557	Jaw and tooth	40
+niche25	11	2673	4557	Kidney	18
+niche25	11	2673	4557	Liver	2
+niche25	11	2673	4557	Lung	127
+niche25	11	2673	4557	Meninges	27
+niche25	11	2673	4557	Mucosal epithelium	145
+niche25	11	2673	4557	Muscle	863
+niche25	11	2673	4557	Smooth muscle	19
+niche25	11	2673	4557	Submandibular gland	67
+niche25	11	2673	4557	Sympathetic nerve	1
+niche25	12	1736	7388	Adipose tissue	70
+niche25	12	1736	7388	Bone	564
+niche25	12	1736	7388	Brain	4
+niche25	12	1736	7388	Cartilage	225
+niche25	12	1736	7388	Cartilage primordium	15
+niche25	12	1736	7388	Connective tissue	182
+niche25	12	1736	7388	Dorsal root ganglion	1
+niche25	12	1736	7388	Epidermis	343
+niche25	12	1736	7388	GI tract	4
+niche25	12	1736	7388	Heart	58
+niche25	12	1736	7388	Jaw and tooth	1
+niche25	12	1736	7388	Liver	2
+niche25	12	1736	7388	Lung	6
+niche25	12	1736	7388	Meninges	58
+niche25	12	1736	7388	Mucosal epithelium	36
+niche25	12	1736	7388	Muscle	66
+niche25	12	1736	7388	Smooth muscle	15
+niche25	12	1736	7388	Spinal cord	17
+niche25	12	1736	7388	Submandibular gland	69
+niche25	13	1717	2519	Adipose tissue	95
+niche25	13	1717	2519	Bone	89
+niche25	13	1717	2519	Cartilage	367
+niche25	13	1717	2519	Cartilage primordium	30
+niche25	13	1717	2519	Connective tissue	379
+niche25	13	1717	2519	Dorsal root ganglion	1
+niche25	13	1717	2519	Epidermis	43
+niche25	13	1717	2519	Heart	10
+niche25	13	1717	2519	Jaw and tooth	96
+niche25	13	1717	2519	Kidney	7
+niche25	13	1717	2519	Lung	19
+niche25	13	1717	2519	Meninges	511
+niche25	13	1717	2519	Mucosal epithelium	14
+niche25	13	1717	2519	Muscle	9
+niche25	13	1717	2519	Smooth muscle	4
+niche25	13	1717	2519	Spinal cord	15
+niche25	13	1717	2519	Submandibular gland	28
+niche25	14	1434	1814	Adipose tissue	29
+niche25	14	1434	1814	Cartilage	18
+niche25	14	1434	1814	Cartilage primordium	8
+niche25	14	1434	1814	Connective tissue	78
+niche25	14	1434	1814	Epidermis	1221
+niche25	14	1434	1814	Liver	1
+niche25	14	1434	1814	Lung	2
+niche25	14	1434	1814	Meninges	5
+niche25	14	1434	1814	Mucosal epithelium	42
+niche25	14	1434	1814	Muscle	18
+niche25	14	1434	1814	Smooth muscle	4
+niche25	14	1434	1814	Submandibular gland	8
+niche25	15	1258	2775	Adipose tissue	126
+niche25	15	1258	2775	Bone	9
+niche25	15	1258	2775	Brain	1
+niche25	15	1258	2775	Cartilage	60
+niche25	15	1258	2775	Cartilage primordium	104
+niche25	15	1258	2775	Connective tissue	243
+niche25	15	1258	2775	Dorsal root ganglion	6
+niche25	15	1258	2775	Epidermis	42
+niche25	15	1258	2775	GI tract	3
+niche25	15	1258	2775	Heart	8
+niche25	15	1258	2775	Inner ear	7
+niche25	15	1258	2775	Jaw and tooth	112
+niche25	15	1258	2775	Kidney	16
+niche25	15	1258	2775	Lung	109
+niche25	15	1258	2775	Meninges	97
+niche25	15	1258	2775	Mucosal epithelium	59
+niche25	15	1258	2775	Muscle	176
+niche25	15	1258	2775	Smooth muscle	9
+niche25	15	1258	2775	Spinal cord	1
+niche25	15	1258	2775	Submandibular gland	70
+niche25	16	488	2756	Adipose tissue	41
+niche25	16	488	2756	Brain	1
+niche25	16	488	2756	Cartilage	10
+niche25	16	488	2756	Cartilage primordium	40
+niche25	16	488	2756	Choroid plexus	5
+niche25	16	488	2756	Connective tissue	25
+niche25	16	488	2756	Dorsal root ganglion	2
+niche25	16	488	2756	Epidermis	18
+niche25	16	488	2756	GI tract	3
+niche25	16	488	2756	Inner ear	43
+niche25	16	488	2756	Jaw and tooth	1
+niche25	16	488	2756	Kidney	14
+niche25	16	488	2756	Lung	52
+niche25	16	488	2756	Meninges	1
+niche25	16	488	2756	Mucosal epithelium	105
+niche25	16	488	2756	Muscle	113
+niche25	16	488	2756	Submandibular gland	14
+niche25	17	317	4281	Adipose tissue	13
+niche25	17	317	4281	Bone	2
+niche25	17	317	4281	Brain	30
+niche25	17	317	4281	Cartilage	5
+niche25	17	317	4281	Cartilage primordium	5
+niche25	17	317	4281	Connective tissue	6
+niche25	17	317	4281	Dorsal root ganglion	58
+niche25	17	317	4281	Epidermis	19
+niche25	17	317	4281	Heart	1
+niche25	17	317	4281	Inner ear	6
+niche25	17	317	4281	Jaw and tooth	3
+niche25	17	317	4281	Liver	1
+niche25	17	317	4281	Lung	1
+niche25	17	317	4281	Meninges	2
+niche25	17	317	4281	Mucosal epithelium	54
+niche25	17	317	4281	Muscle	66
+niche25	17	317	4281	Smooth muscle	1
+niche25	17	317	4281	Spinal cord	1
+niche25	17	317	4281	Submandibular gland	10
+niche25	17	317	4281	Sympathetic nerve	33
+niche25	18	121	4330	Adipose tissue	13
+niche25	18	121	4330	Bone	4
+niche25	18	121	4330	Cartilage	5
+niche25	18	121	4330	Cartilage primordium	1
+niche25	18	121	4330	Connective tissue	4
+niche25	18	121	4330	Epidermis	56
+niche25	18	121	4330	GI tract	1
+niche25	18	121	4330	Heart	2
+niche25	18	121	4330	Jaw and tooth	1
+niche25	18	121	4330	Lung	2
+niche25	18	121	4330	Meninges	6
+niche25	18	121	4330	Mucosal epithelium	5
+niche25	18	121	4330	Muscle	7
+niche25	18	121	4330	Smooth muscle	8
+niche25	18	121	4330	Submandibular gland	6
+niche25	19	78	2943	Adipose tissue	16
+niche25	19	78	2943	Choroid plexus	4
+niche25	19	78	2943	Epidermis	1
+niche25	19	78	2943	Inner ear	1
+niche25	19	78	2943	Jaw and tooth	2
+niche25	19	78	2943	Kidney	1
+niche25	19	78	2943	Lung	2
+niche25	19	78	2943	Mucosal epithelium	42
+niche25	19	78	2943	Submandibular gland	7
+niche25	19	78	2943	Sympathetic nerve	2
+niche25	20	56	458	Epidermis	24
+niche25	20	56	458	Kidney	1
+niche25	20	56	458	Lung	4
+niche25	20	56	458	Mucosal epithelium	25
+niche25	20	56	458	Submandibular gland	2
+niche25	21	45	8703	Adipose tissue	3
+niche25	21	45	8703	Bone	9
+niche25	21	45	8703	Cartilage	4
+niche25	21	45	8703	Choroid plexus	1
+niche25	21	45	8703	Connective tissue	2
+niche25	21	45	8703	Epidermis	11
+niche25	21	45	8703	Heart	1
+niche25	21	45	8703	Liver	10
+niche25	21	45	8703	Lung	1
+niche25	21	45	8703	Mucosal epithelium	1
+niche25	21	45	8703	Smooth muscle	2
+niche25	22	27	6703	Brain	11
+niche25	22	27	6703	Dorsal root ganglion	4
+niche25	22	27	6703	Spinal cord	5
+niche25	22	27	6703	Sympathetic nerve	7
+niche25	23	20	9141	Brain	3
+niche25	23	20	9141	Dorsal root ganglion	3
+niche25	23	20	9141	Liver	1
+niche25	23	20	9141	Spinal cord	4
+niche25	23	20	9141	Sympathetic nerve	9
+niche50	1	6052	6850	Adipose tissue	36
+niche50	1	6052	6850	Bone	2890
+niche50	1	6052	6850	Brain	4
+niche50	1	6052	6850	Cartilage	1781
+niche50	1	6052	6850	Cartilage primordium	516
+niche50	1	6052	6850	Connective tissue	153
+niche50	1	6052	6850	Dorsal root ganglion	6
+niche50	1	6052	6850	Epidermis	276
+niche50	1	6052	6850	GI tract	21
+niche50	1	6052	6850	Heart	18
+niche50	1	6052	6850	Inner ear	17
+niche50	1	6052	6850	Jaw and tooth	6
+niche50	1	6052	6850	Meninges	103
+niche50	1	6052	6850	Mucosal epithelium	40
+niche50	1	6052	6850	Muscle	121
+niche50	1	6052	6850	Smooth muscle	26
+niche50	1	6052	6850	Spinal cord	9
+niche50	1	6052	6850	Submandibular gland	29
+niche50	2	5864	6107	Adipose tissue	350
+niche50	2	5864	6107	Bone	29
+niche50	2	5864	6107	Cartilage	1093
+niche50	2	5864	6107	Cartilage primordium	951
+niche50	2	5864	6107	Connective tissue	859
+niche50	2	5864	6107	Dorsal root ganglion	8
+niche50	2	5864	6107	Epidermis	29
+niche50	2	5864	6107	GI tract	1
+niche50	2	5864	6107	Heart	1
+niche50	2	5864	6107	Inner ear	5
+niche50	2	5864	6107	Jaw and tooth	1021
+niche50	2	5864	6107	Kidney	26
+niche50	2	5864	6107	Lung	37
+niche50	2	5864	6107	Meninges	366
+niche50	2	5864	6107	Mucosal epithelium	533
+niche50	2	5864	6107	Muscle	294
+niche50	2	5864	6107	Smooth muscle	3
+niche50	2	5864	6107	Submandibular gland	258
+niche50	3	5192	6275	Adipose tissue	403
+niche50	3	5192	6275	Bone	81
+niche50	3	5192	6275	Brain	1
+niche50	3	5192	6275	Cartilage	362
+niche50	3	5192	6275	Cartilage primordium	244
+niche50	3	5192	6275	Connective tissue	899
+niche50	3	5192	6275	Dorsal root ganglion	3
+niche50	3	5192	6275	Epidermis	2309
+niche50	3	5192	6275	GI tract	6
+niche50	3	5192	6275	Heart	11
+niche50	3	5192	6275	Inner ear	2
+niche50	3	5192	6275	Jaw and tooth	52
+niche50	3	5192	6275	Kidney	2
+niche50	3	5192	6275	Lung	9
+niche50	3	5192	6275	Meninges	286
+niche50	3	5192	6275	Mucosal epithelium	52
+niche50	3	5192	6275	Muscle	154
+niche50	3	5192	6275	Smooth muscle	42
+niche50	3	5192	6275	Submandibular gland	273
+niche50	3	5192	6275	Sympathetic nerve	1
+niche50	4	5149	5744	Adipose tissue	132
+niche50	4	5149	5744	Bone	5
+niche50	4	5149	5744	Brain	2
+niche50	4	5149	5744	Cartilage	297
+niche50	4	5149	5744	Cartilage primordium	519
+niche50	4	5149	5744	Connective tissue	763
+niche50	4	5149	5744	Dorsal root ganglion	34
+niche50	4	5149	5744	Epidermis	94
+niche50	4	5149	5744	GI tract	8
+niche50	4	5149	5744	Heart	2
+niche50	4	5149	5744	Inner ear	2
+niche50	4	5149	5744	Jaw and tooth	123
+niche50	4	5149	5744	Kidney	13
+niche50	4	5149	5744	Liver	2
+niche50	4	5149	5744	Lung	67
+niche50	4	5149	5744	Meninges	60
+niche50	4	5149	5744	Mucosal epithelium	470
+niche50	4	5149	5744	Muscle	1887
+niche50	4	5149	5744	Smooth muscle	61
+niche50	4	5149	5744	Submandibular gland	599
+niche50	4	5149	5744	Sympathetic nerve	9
+niche50	5	4961	5754	Adipose tissue	305
+niche50	5	4961	5754	Cartilage	204
+niche50	5	4961	5754	Cartilage primordium	616
+niche50	5	4961	5754	Connective tissue	929
+niche50	5	4961	5754	Dorsal root ganglion	40
+niche50	5	4961	5754	Epidermis	18
+niche50	5	4961	5754	GI tract	27
+niche50	5	4961	5754	Inner ear	6
+niche50	5	4961	5754	Jaw and tooth	34
+niche50	5	4961	5754	Kidney	40
+niche50	5	4961	5754	Liver	6
+niche50	5	4961	5754	Lung	44
+niche50	5	4961	5754	Meninges	6
+niche50	5	4961	5754	Mucosal epithelium	457
+niche50	5	4961	5754	Muscle	2144
+niche50	5	4961	5754	Smooth muscle	2
+niche50	5	4961	5754	Submandibular gland	80
+niche50	5	4961	5754	Sympathetic nerve	3
+niche50	6	4587	5002	Adipose tissue	1339
+niche50	6	4587	5002	Cartilage	161
+niche50	6	4587	5002	Cartilage primordium	655
+niche50	6	4587	5002	Connective tissue	1281
+niche50	6	4587	5002	Dorsal root ganglion	9
+niche50	6	4587	5002	Epidermis	46
+niche50	6	4587	5002	GI tract	4
+niche50	6	4587	5002	Jaw and tooth	144
+niche50	6	4587	5002	Kidney	16
+niche50	6	4587	5002	Liver	1
+niche50	6	4587	5002	Lung	45
+niche50	6	4587	5002	Meninges	68
+niche50	6	4587	5002	Mucosal epithelium	99
+niche50	6	4587	5002	Muscle	616
+niche50	6	4587	5002	Smooth muscle	18
+niche50	6	4587	5002	Submandibular gland	85
+niche50	7	4328	5095	Adipose tissue	679
+niche50	7	4328	5095	Bone	2
+niche50	7	4328	5095	Cartilage	164
+niche50	7	4328	5095	Cartilage primordium	701
+niche50	7	4328	5095	Connective tissue	822
+niche50	7	4328	5095	Dorsal root ganglion	6
+niche50	7	4328	5095	Epidermis	31
+niche50	7	4328	5095	GI tract	6
+niche50	7	4328	5095	Heart	3
+niche50	7	4328	5095	Inner ear	2
+niche50	7	4328	5095	Jaw and tooth	622
+niche50	7	4328	5095	Kidney	42
+niche50	7	4328	5095	Lung	97
+niche50	7	4328	5095	Meninges	623
+niche50	7	4328	5095	Mucosal epithelium	105
+niche50	7	4328	5095	Muscle	260
+niche50	7	4328	5095	Smooth muscle	15
+niche50	7	4328	5095	Submandibular gland	148
+niche50	8	4310	4707	Adipose tissue	35
+niche50	8	4310	4707	Bone	2
+niche50	8	4310	4707	Brain	1
+niche50	8	4310	4707	Cartilage	358
+niche50	8	4310	4707	Cartilage primordium	1150
+niche50	8	4310	4707	Connective tissue	496
+niche50	8	4310	4707	Dorsal root ganglion	13
+niche50	8	4310	4707	Epidermis	30
+niche50	8	4310	4707	GI tract	8
+niche50	8	4310	4707	Inner ear	35
+niche50	8	4310	4707	Jaw and tooth	94
+niche50	8	4310	4707	Kidney	34
+niche50	8	4310	4707	Liver	1
+niche50	8	4310	4707	Lung	38
+niche50	8	4310	4707	Meninges	10
+niche50	8	4310	4707	Mucosal epithelium	402
+niche50	8	4310	4707	Muscle	1557
+niche50	8	4310	4707	Smooth muscle	8
+niche50	8	4310	4707	Submandibular gland	35
+niche50	8	4310	4707	Sympathetic nerve	3
+niche50	9	3817	4401	Adipose tissue	42
+niche50	9	3817	4401	Cartilage	163
+niche50	9	3817	4401	Cartilage primordium	116
+niche50	9	3817	4401	Choroid plexus	5
+niche50	9	3817	4401	Connective tissue	280
+niche50	9	3817	4401	Dorsal root ganglion	3
+niche50	9	3817	4401	Epidermis	20
+niche50	9	3817	4401	GI tract	5
+niche50	9	3817	4401	Inner ear	14
+niche50	9	3817	4401	Jaw and tooth	8
+niche50	9	3817	4401	Kidney	21
+niche50	9	3817	4401	Lung	25
+niche50	9	3817	4401	Meninges	1
+niche50	9	3817	4401	Mucosal epithelium	910
+niche50	9	3817	4401	Muscle	2032
+niche50	9	3817	4401	Smooth muscle	1
+niche50	9	3817	4401	Submandibular gland	166
+niche50	9	3817	4401	Sympathetic nerve	5
+niche50	10	3719	4836	Adipose tissue	241
+niche50	10	3719	4836	Bone	60
+niche50	10	3719	4836	Cartilage	644
+niche50	10	3719	4836	Cartilage primordium	117
+niche50	10	3719	4836	Connective tissue	912
+niche50	10	3719	4836	Dorsal root ganglion	3
+niche50	10	3719	4836	Epidermis	63
+niche50	10	3719	4836	GI tract	1
+niche50	10	3719	4836	Heart	20
+niche50	10	3719	4836	Jaw and tooth	213
+niche50	10	3719	4836	Kidney	7
+niche50	10	3719	4836	Lung	38
+niche50	10	3719	4836	Meninges	1187
+niche50	10	3719	4836	Mucosal epithelium	42
+niche50	10	3719	4836	Muscle	35
+niche50	10	3719	4836	Smooth muscle	6
+niche50	10	3719	4836	Spinal cord	26
+niche50	10	3719	4836	Submandibular gland	104
+niche50	11	1661	1969	Adipose tissue	14
+niche50	11	1661	1969	Cartilage	48
+niche50	11	1661	1969	Cartilage primordium	8
+niche50	11	1661	1969	Connective tissue	243
+niche50	11	1661	1969	Epidermis	1141
+niche50	11	1661	1969	Inner ear	1
+niche50	11	1661	1969	Jaw and tooth	2
+niche50	11	1661	1969	Kidney	1
+niche50	11	1661	1969	Liver	1
+niche50	11	1661	1969	Lung	6
+niche50	11	1661	1969	Meninges	2
+niche50	11	1661	1969	Mucosal epithelium	128
+niche50	11	1661	1969	Muscle	26
+niche50	11	1661	1969	Smooth muscle	19
+niche50	11	1661	1969	Submandibular gland	21
+niche50	12	1262	6276	Adipose tissue	150
+niche50	12	1262	6276	Bone	1
+niche50	12	1262	6276	Brain	1
+niche50	12	1262	6276	Cartilage	33
+niche50	12	1262	6276	Cartilage primordium	56
+niche50	12	1262	6276	Choroid plexus	5
+niche50	12	1262	6276	Connective tissue	248
+niche50	12	1262	6276	Dorsal root ganglion	1
+niche50	12	1262	6276	Epidermis	22
+niche50	12	1262	6276	GI tract	4
+niche50	12	1262	6276	Inner ear	71
+niche50	12	1262	6276	Jaw and tooth	14
+niche50	12	1262	6276	Kidney	45
+niche50	12	1262	6276	Liver	1
+niche50	12	1262	6276	Lung	283
+niche50	12	1262	6276	Meninges	18
+niche50	12	1262	6276	Mucosal epithelium	159
+niche50	12	1262	6276	Muscle	119
+niche50	12	1262	6276	Smooth muscle	8
+niche50	12	1262	6276	Submandibular gland	22
+niche50	12	1262	6276	Sympathetic nerve	1
+niche50	13	738	2872	Adipose tissue	7
+niche50	13	738	2872	Bone	28
+niche50	13	738	2872	Brain	6
+niche50	13	738	2872	Cartilage	51
+niche50	13	738	2872	Cartilage primordium	5
+niche50	13	738	2872	Connective tissue	139
+niche50	13	738	2872	Dorsal root ganglion	22
+niche50	13	738	2872	Epidermis	29
+niche50	13	738	2872	GI tract	1
+niche50	13	738	2872	Heart	15
+niche50	13	738	2872	Inner ear	2
+niche50	13	738	2872	Jaw and tooth	12
+niche50	13	738	2872	Kidney	2
+niche50	13	738	2872	Lung	19
+niche50	13	738	2872	Meninges	114
+niche50	13	738	2872	Mucosal epithelium	6
+niche50	13	738	2872	Muscle	107
+niche50	13	738	2872	Smooth muscle	7
+niche50	13	738	2872	Spinal cord	1
+niche50	13	738	2872	Submandibular gland	162
+niche50	13	738	2872	Sympathetic nerve	3
+niche50	14	339	5070	Adipose tissue	35
+niche50	14	339	5070	Bone	78
+niche50	14	339	5070	Cartilage	22
+niche50	14	339	5070	Cartilage primordium	1
+niche50	14	339	5070	Connective tissue	18
+niche50	14	339	5070	Epidermis	83
+niche50	14	339	5070	Heart	45
+niche50	14	339	5070	Inner ear	1
+niche50	14	339	5070	Meninges	6
+niche50	14	339	5070	Mucosal epithelium	14
+niche50	14	339	5070	Muscle	25
+niche50	14	339	5070	Smooth muscle	5
+niche50	14	339	5070	Spinal cord	6
+niche50	15	337	1312	Bone	29
+niche50	15	337	1312	Cartilage	29
+niche50	15	337	1312	Cartilage primordium	16
+niche50	15	337	1312	Connective tissue	18
+niche50	15	337	1312	Dorsal root ganglion	1
+niche50	15	337	1312	Epidermis	200
+niche50	15	337	1312	GI tract	3
+niche50	15	337	1312	Inner ear	1
+niche50	15	337	1312	Liver	4
+niche50	15	337	1312	Meninges	8
+niche50	15	337	1312	Muscle	5
+niche50	15	337	1312	Smooth muscle	20
+niche50	15	337	1312	Sympathetic nerve	3
+niche50	16	202	5953	Adipose tissue	2
+niche50	16	202	5953	Brain	42
+niche50	16	202	5953	Cartilage	1
+niche50	16	202	5953	Connective tissue	1
+niche50	16	202	5953	Dorsal root ganglion	66
+niche50	16	202	5953	Epidermis	7
+niche50	16	202	5953	Inner ear	1
+niche50	16	202	5953	Liver	2
+niche50	16	202	5953	Meninges	6
+niche50	16	202	5953	Mucosal epithelium	6
+niche50	16	202	5953	Muscle	10
+niche50	16	202	5953	Spinal cord	5
+niche50	16	202	5953	Submandibular gland	7
+niche50	16	202	5953	Sympathetic nerve	46
+niche50	17	54	1405	Adipose tissue	33
+niche50	17	54	1405	Choroid plexus	4
+niche50	17	54	1405	Jaw and tooth	3
+niche50	17	54	1405	Liver	3
+niche50	17	54	1405	Mucosal epithelium	10
+niche50	17	54	1405	Submandibular gland	1
+niche50	18	22	5594	Epidermis	9
+niche50	18	22	5594	Kidney	1
+niche50	18	22	5594	Liver	2
+niche50	18	22	5594	Mucosal epithelium	1
+niche50	18	22	5594	Muscle	6
+niche50	18	22	5594	Smooth muscle	2
+niche50	18	22	5594	Submandibular gland	1
+niche50	19	15	8190	Bone	2
+niche50	19	15	8190	Cartilage	1
+niche50	19	15	8190	Connective tissue	1
+niche50	19	15	8190	Epidermis	7
+niche50	19	15	8190	Liver	2
+niche50	19	15	8190	Smooth muscle	2
+niche50	20	8	7946	Brain	3
+niche50	20	8	7946	Spinal cord	5
+niche50	21	8	193	Epidermis	8
+niche50	22	6	257	Epidermis	3
+niche50	22	6	257	Mucosal epithelium	3
+niche50	23	3	3403	Sympathetic nerve	3
+niche100	1	52634	52634	Adipose tissue	3803
+niche100	1	52634	52634	Bone	3207
+niche100	1	52634	52634	Brain	60
+niche100	1	52634	52634	Cartilage	5412
+niche100	1	52634	52634	Cartilage primordium	5671
+niche100	1	52634	52634	Choroid plexus	14
+niche100	1	52634	52634	Connective tissue	8062
+niche100	1	52634	52634	Dorsal root ganglion	215
+niche100	1	52634	52634	Epidermis	4425
+niche100	1	52634	52634	GI tract	95
+niche100	1	52634	52634	Heart	115
+niche100	1	52634	52634	Inner ear	160
+niche100	1	52634	52634	Jaw and tooth	2348
+niche100	1	52634	52634	Kidney	250
+niche100	1	52634	52634	Liver	25
+niche100	1	52634	52634	Lung	708
+niche100	1	52634	52634	Meninges	2864
+niche100	1	52634	52634	Mucosal epithelium	3437
+niche100	1	52634	52634	Muscle	9398
+niche100	1	52634	52634	Smooth muscle	245
+niche100	1	52634	52634	Spinal cord	52
+niche100	1	52634	52634	Submandibular gland	1991
+niche100	1	52634	52634	Sympathetic nerve	77
+mass_control	1	12243	14579	Adipose tissue	2097
+mass_control	1	12243	14579	Bone	69
+mass_control	1	12243	14579	Cartilage	391
+mass_control	1	12243	14579	Cartilage primordium	1337
+mass_control	1	12243	14579	Connective tissue	2305
+mass_control	1	12243	14579	Epidermis	3985
+mass_control	1	12243	14579	Jaw and tooth	144
+mass_control	1	12243	14579	Kidney	3
+mass_control	1	12243	14579	Lung	10
+mass_control	1	12243	14579	Meninges	654
+mass_control	1	12243	14579	Mucosal epithelium	156
+mass_control	1	12243	14579	Muscle	872
+mass_control	1	12243	14579	Smooth muscle	120
+mass_control	1	12243	14579	Submandibular gland	98
+mass_control	1	12243	14579	Sympathetic nerve	2
+mass_control	2	10179	10735	Adipose tissue	141
+mass_control	2	10179	10735	Bone	3008
+mass_control	2	10179	10735	Brain	44
+mass_control	2	10179	10735	Cartilage	2708
+mass_control	2	10179	10735	Cartilage primordium	2144
+mass_control	2	10179	10735	Choroid plexus	2
+mass_control	2	10179	10735	Connective tissue	480
+mass_control	2	10179	10735	Dorsal root ganglion	70
+mass_control	2	10179	10735	Epidermis	93
+mass_control	2	10179	10735	GI tract	33
+mass_control	2	10179	10735	Heart	9
+mass_control	2	10179	10735	Inner ear	120
+mass_control	2	10179	10735	Jaw and tooth	94
+mass_control	2	10179	10735	Kidney	7
+mass_control	2	10179	10735	Lung	48
+mass_control	2	10179	10735	Meninges	515
+mass_control	2	10179	10735	Mucosal epithelium	126
+mass_control	2	10179	10735	Muscle	436
+mass_control	2	10179	10735	Smooth muscle	30
+mass_control	2	10179	10735	Spinal cord	9
+mass_control	2	10179	10735	Submandibular gland	12
+mass_control	2	10179	10735	Sympathetic nerve	50
+mass_control	3	9583	9677	Adipose tissue	948
+mass_control	3	9583	9677	Cartilage	154
+mass_control	3	9583	9677	Cartilage primordium	647
+mass_control	3	9583	9677	Choroid plexus	4
+mass_control	3	9583	9677	Connective tissue	2382
+mass_control	3	9583	9677	Dorsal root ganglion	7
+mass_control	3	9583	9677	Epidermis	95
+mass_control	3	9583	9677	GI tract	2
+mass_control	3	9583	9677	Inner ear	8
+mass_control	3	9583	9677	Jaw and tooth	43
+mass_control	3	9583	9677	Kidney	137
+mass_control	3	9583	9677	Lung	25
+mass_control	3	9583	9677	Meninges	2
+mass_control	3	9583	9677	Mucosal epithelium	172
+mass_control	3	9583	9677	Muscle	4912
+mass_control	3	9583	9677	Smooth muscle	2
+mass_control	3	9583	9677	Submandibular gland	43
+mass_control	4	8787	8938	Adipose tissue	299
+mass_control	4	8787	8938	Bone	65
+mass_control	4	8787	8938	Brain	3
+mass_control	4	8787	8938	Cartilage	770
+mass_control	4	8787	8938	Cartilage primordium	344
+mass_control	4	8787	8938	Choroid plexus	3
+mass_control	4	8787	8938	Connective tissue	1639
+mass_control	4	8787	8938	Dorsal root ganglion	28
+mass_control	4	8787	8938	Epidermis	42
+mass_control	4	8787	8938	GI tract	10
+mass_control	4	8787	8938	Heart	28
+mass_control	4	8787	8938	Inner ear	10
+mass_control	4	8787	8938	Jaw and tooth	319
+mass_control	4	8787	8938	Kidney	45
+mass_control	4	8787	8938	Liver	13
+mass_control	4	8787	8938	Lung	276
+mass_control	4	8787	8938	Meninges	79
+mass_control	4	8787	8938	Mucosal epithelium	44
+mass_control	4	8787	8938	Muscle	2975
+mass_control	4	8787	8938	Smooth muscle	32
+mass_control	4	8787	8938	Submandibular gland	1754
+mass_control	4	8787	8938	Sympathetic nerve	9
+mass_control	5	6975	6977	Adipose tissue	95
+mass_control	5	6975	6977	Cartilage	1166
+mass_control	5	6975	6977	Cartilage primordium	138
+mass_control	5	6975	6977	Choroid plexus	2
+mass_control	5	6975	6977	Connective tissue	450
+mass_control	5	6975	6977	Dorsal root ganglion	6
+mass_control	5	6975	6977	Epidermis	149
+mass_control	5	6975	6977	Heart	1
+mass_control	5	6975	6977	Inner ear	6
+mass_control	5	6975	6977	Jaw and tooth	1709
+mass_control	5	6975	6977	Kidney	7
+mass_control	5	6975	6977	Lung	24
+mass_control	5	6975	6977	Meninges	55
+mass_control	5	6975	6977	Mucosal epithelium	2931
+mass_control	5	6975	6977	Muscle	179
+mass_control	5	6975	6977	Submandibular gland	57
+mass_control	6	2402	11635	Adipose tissue	2
+mass_control	6	2402	11635	Bone	9
+mass_control	6	2402	11635	Brain	5
+mass_control	6	2402	11635	Cartilage	141
+mass_control	6	2402	11635	Cartilage primordium	122
+mass_control	6	2402	11635	Connective tissue	421
+mass_control	6	2402	11635	Dorsal root ganglion	15
+mass_control	6	2402	11635	Epidermis	32
+mass_control	6	2402	11635	Heart	5
+mass_control	6	2402	11635	Jaw and tooth	34
+mass_control	6	2402	11635	Kidney	4
+mass_control	6	2402	11635	Lung	3
+mass_control	6	2402	11635	Meninges	1548
+mass_control	6	2402	11635	Muscle	3
+mass_control	6	2402	11635	Spinal cord	43
+mass_control	6	2402	11635	Submandibular gland	8
+mass_control	6	2402	11635	Sympathetic nerve	7
+mass_control	7	1185	1186	Adipose tissue	8
+mass_control	7	1185	1186	Cartilage	1
+mass_control	7	1185	1186	Cartilage primordium	927
+mass_control	7	1185	1186	Connective tissue	229
+mass_control	7	1185	1186	Dorsal root ganglion	1
+mass_control	7	1185	1186	Epidermis	5
+mass_control	7	1185	1186	Inner ear	1
+mass_control	7	1185	1186	Jaw and tooth	4
+mass_control	7	1185	1186	Lung	1
+mass_control	7	1185	1186	Meninges	1
+mass_control	7	1185	1186	Mucosal epithelium	4
+mass_control	7	1185	1186	Muscle	1
+mass_control	7	1185	1186	Submandibular gland	2
+mass_control	8	543	5587	Adipose tissue	198
+mass_control	8	543	5587	Cartilage primordium	6
+mass_control	8	543	5587	Connective tissue	5
+mass_control	8	543	5587	Inner ear	11
+mass_control	8	543	5587	Kidney	43
+mass_control	8	543	5587	Lung	276
+mass_control	8	543	5587	Mucosal epithelium	3
+mass_control	8	543	5587	Sympathetic nerve	1
+mass_control	9	399	3085	Adipose tissue	15
+mass_control	9	399	3085	Cartilage primordium	2
+mass_control	9	399	3085	Choroid plexus	2
+mass_control	9	399	3085	Connective tissue	150
+mass_control	9	399	3085	Epidermis	24
+mass_control	9	399	3085	GI tract	50
+mass_control	9	399	3085	Inner ear	1
+mass_control	9	399	3085	Kidney	4
+mass_control	9	399	3085	Liver	11
+mass_control	9	399	3085	Lung	44
+mass_control	9	399	3085	Mucosal epithelium	1
+mass_control	9	399	3085	Muscle	18
+mass_control	9	399	3085	Smooth muscle	61
+mass_control	9	399	3085	Submandibular gland	16
+mass_control	10	258	3356	Bone	56
+mass_control	10	258	3356	Brain	8
+mass_control	10	258	3356	Cartilage	81
+mass_control	10	258	3356	Cartilage primordium	4
+mass_control	10	258	3356	Connective tissue	1
+mass_control	10	258	3356	Dorsal root ganglion	88
+mass_control	10	258	3356	Jaw and tooth	1
+mass_control	10	258	3356	Meninges	8
+mass_control	10	258	3356	Muscle	2
+mass_control	10	258	3356	Submandibular gland	1
+mass_control	10	258	3356	Sympathetic nerve	8
+mass_control	11	74	3684	Heart	72
+mass_control	11	74	3684	Lung	1
+mass_control	11	74	3684	Meninges	1
+mass_control	12	3	5372	Choroid plexus	1
+mass_control	12	3	5372	Inner ear	2
+mass_control	13	2	13242	Inner ear	1
+mass_control	13	2	13242	Liver	1
+mass_control	14	1	3903	Meninges	1
+dual	1	10193	10490	Adipose tissue	323
+dual	1	10193	10490	Bone	40
+dual	1	10193	10490	Cartilage	587
+dual	1	10193	10490	Cartilage primordium	646
+dual	1	10193	10490	Choroid plexus	3
+dual	1	10193	10490	Connective tissue	1468
+dual	1	10193	10490	Dorsal root ganglion	41
+dual	1	10193	10490	Epidermis	34
+dual	1	10193	10490	GI tract	9
+dual	1	10193	10490	Heart	3
+dual	1	10193	10490	Inner ear	6
+dual	1	10193	10490	Jaw and tooth	210
+dual	1	10193	10490	Kidney	36
+dual	1	10193	10490	Liver	13
+dual	1	10193	10490	Lung	46
+dual	1	10193	10490	Meninges	41
+dual	1	10193	10490	Mucosal epithelium	421
+dual	1	10193	10490	Muscle	4800
+dual	1	10193	10490	Smooth muscle	15
+dual	1	10193	10490	Submandibular gland	1441
+dual	1	10193	10490	Sympathetic nerve	10
+dual	2	9465	9752	Adipose tissue	42
+dual	2	9465	9752	Bone	3073
+dual	2	9465	9752	Brain	1
+dual	2	9465	9752	Cartilage	2785
+dual	2	9465	9752	Cartilage primordium	1736
+dual	2	9465	9752	Connective tissue	432
+dual	2	9465	9752	Dorsal root ganglion	55
+dual	2	9465	9752	Epidermis	76
+dual	2	9465	9752	GI tract	17
+dual	2	9465	9752	Heart	5
+dual	2	9465	9752	Inner ear	94
+dual	2	9465	9752	Jaw and tooth	85
+dual	2	9465	9752	Kidney	3
+dual	2	9465	9752	Lung	27
+dual	2	9465	9752	Meninges	444
+dual	2	9465	9752	Mucosal epithelium	61
+dual	2	9465	9752	Muscle	422
+dual	2	9465	9752	Smooth muscle	38
+dual	2	9465	9752	Submandibular gland	58
+dual	2	9465	9752	Sympathetic nerve	11
+dual	3	7084	7620	Adipose tissue	1257
+dual	3	7084	7620	Bone	1
+dual	3	7084	7620	Cartilage	33
+dual	3	7084	7620	Cartilage primordium	281
+dual	3	7084	7620	Connective tissue	1995
+dual	3	7084	7620	Dorsal root ganglion	5
+dual	3	7084	7620	Epidermis	71
+dual	3	7084	7620	Inner ear	3
+dual	3	7084	7620	Jaw and tooth	7
+dual	3	7084	7620	Kidney	81
+dual	3	7084	7620	Liver	1
+dual	3	7084	7620	Lung	16
+dual	3	7084	7620	Meninges	1
+dual	3	7084	7620	Mucosal epithelium	16
+dual	3	7084	7620	Muscle	3298
+dual	3	7084	7620	Smooth muscle	3
+dual	3	7084	7620	Submandibular gland	15
+dual	4	6554	9111	Adipose tissue	263
+dual	4	6554	9111	Bone	48
+dual	4	6554	9111	Cartilage	242
+dual	4	6554	9111	Cartilage primordium	122
+dual	4	6554	9111	Connective tissue	1187
+dual	4	6554	9111	Dorsal root ganglion	2
+dual	4	6554	9111	Epidermis	4058
+dual	4	6554	9111	Inner ear	1
+dual	4	6554	9111	Jaw and tooth	5
+dual	4	6554	9111	Lung	3
+dual	4	6554	9111	Meninges	185
+dual	4	6554	9111	Mucosal epithelium	148
+dual	4	6554	9111	Muscle	217
+dual	4	6554	9111	Smooth muscle	65
+dual	4	6554	9111	Submandibular gland	5
+dual	4	6554	9111	Sympathetic nerve	3
+dual	5	5402	5473	Adipose tissue	30
+dual	5	5402	5473	Cartilage	248
+dual	5	5402	5473	Cartilage primordium	1705
+dual	5	5402	5473	Connective tissue	747
+dual	5	5402	5473	Dorsal root ganglion	5
+dual	5	5402	5473	Epidermis	87
+dual	5	5402	5473	Inner ear	26
+dual	5	5402	5473	Jaw and tooth	208
+dual	5	5402	5473	Kidney	6
+dual	5	5402	5473	Lung	19
+dual	5	5402	5473	Meninges	16
+dual	5	5402	5473	Mucosal epithelium	2182
+dual	5	5402	5473	Muscle	92
+dual	5	5402	5473	Submandibular gland	31
+dual	6	4842	5020	Adipose tissue	998
+dual	6	4842	5020	Bone	36
+dual	6	4842	5020	Cartilage	716
+dual	6	4842	5020	Cartilage primordium	514
+dual	6	4842	5020	Connective tissue	1454
+dual	6	4842	5020	Dorsal root ganglion	3
+dual	6	4842	5020	Epidermis	44
+dual	6	4842	5020	GI tract	16
+dual	6	4842	5020	Heart	19
+dual	6	4842	5020	Jaw and tooth	50
+dual	6	4842	5020	Kidney	8
+dual	6	4842	5020	Lung	26
+dual	6	4842	5020	Meninges	678
+dual	6	4842	5020	Mucosal epithelium	22
+dual	6	4842	5020	Muscle	97
+dual	6	4842	5020	Submandibular gland	161
+dual	7	3576	3612	Adipose tissue	109
+dual	7	3576	3612	Cartilage	766
+dual	7	3576	3612	Cartilage primordium	62
+dual	7	3576	3612	Connective tissue	109
+dual	7	3576	3612	Dorsal root ganglion	3
+dual	7	3576	3612	Epidermis	1
+dual	7	3576	3612	Heart	1
+dual	7	3576	3612	Jaw and tooth	1739
+dual	7	3576	3612	Kidney	3
+dual	7	3576	3612	Lung	39
+dual	7	3576	3612	Meninges	106
+dual	7	3576	3612	Mucosal epithelium	351
+dual	7	3576	3612	Muscle	51
+dual	7	3576	3612	Submandibular gland	236
+dual	8	3328	4263	Adipose tissue	573
+dual	8	3328	4263	Cartilage	19
+dual	8	3328	4263	Cartilage primordium	604
+dual	8	3328	4263	Connective tissue	436
+dual	8	3328	4263	Dorsal root ganglion	14
+dual	8	3328	4263	Epidermis	7
+dual	8	3328	4263	Jaw and tooth	29
+dual	8	3328	4263	Kidney	45
+dual	8	3328	4263	Lung	7
+dual	8	3328	4263	Meninges	1215
+dual	8	3328	4263	Mucosal epithelium	22
+dual	8	3328	4263	Muscle	330
+dual	8	3328	4263	Smooth muscle	1
+dual	8	3328	4263	Spinal cord	1
+dual	8	3328	4263	Submandibular gland	25
+dual	9	954	6068	Adipose tissue	205
+dual	9	954	6068	Cartilage	2
+dual	9	954	6068	Cartilage primordium	1
+dual	9	954	6068	Choroid plexus	6
+dual	9	954	6068	Connective tissue	79
+dual	9	954	6068	GI tract	2
+dual	9	954	6068	Heart	6
+dual	9	954	6068	Inner ear	28
+dual	9	954	6068	Kidney	68
+dual	9	954	6068	Lung	484
+dual	9	954	6068	Mucosal epithelium	24
+dual	9	954	6068	Muscle	44
+dual	9	954	6068	Submandibular gland	3
+dual	9	954	6068	Sympathetic nerve	2
+dual	10	393	10074	Adipose tissue	1
+dual	10	393	10074	Bone	9
+dual	10	393	10074	Brain	57
+dual	10	393	10074	Cartilage	13
+dual	10	393	10074	Connective tissue	2
+dual	10	393	10074	Dorsal root ganglion	18
+dual	10	393	10074	Epidermis	19
+dual	10	393	10074	Heart	6
+dual	10	393	10074	Jaw and tooth	14
+dual	10	393	10074	Meninges	174
+dual	10	393	10074	Spinal cord	51
+dual	10	393	10074	Sympathetic nerve	29
+dual	11	356	2121	Adipose tissue	2
+dual	11	356	2121	Cartilage	1
+dual	11	356	2121	Choroid plexus	5
+dual	11	356	2121	Connective tissue	37
+dual	11	356	2121	Epidermis	28
+dual	11	356	2121	GI tract	51
+dual	11	356	2121	Inner ear	2
+dual	11	356	2121	Jaw and tooth	1
+dual	11	356	2121	Liver	7
+dual	11	356	2121	Lung	41
+dual	11	356	2121	Meninges	1
+dual	11	356	2121	Mucosal epithelium	1
+dual	11	356	2121	Muscle	41
+dual	11	356	2121	Smooth muscle	122
+dual	11	356	2121	Submandibular gland	16
+dual	12	306	306	Connective tissue	116
+dual	12	306	306	Mucosal epithelium	189
+dual	12	306	306	Muscle	1
+dual	13	95	2462	Brain	2
+dual	13	95	2462	Dorsal root ganglion	69
+dual	13	95	2462	Meninges	2
+dual	13	95	2462	Sympathetic nerve	22
+dual	14	77	3681	Heart	75
+dual	14	77	3681	Muscle	2
+dual	15	8	13944	Liver	4
+dual	15	8	13944	Muscle	3
+dual	15	8	13944	Smooth muscle	1
+dual	16	1	3793	Meninges	1
+Novae	1	11194	11598	Adipose tissue	1100
+Novae	1	11194	11598	Bone	219
+Novae	1	11194	11598	Cartilage	3594
+Novae	1	11194	11598	Cartilage primordium	3113
+Novae	1	11194	11598	Connective tissue	831
+Novae	1	11194	11598	Dorsal root ganglion	2
+Novae	1	11194	11598	Epidermis	6
+Novae	1	11194	11598	Inner ear	2
+Novae	1	11194	11598	Jaw and tooth	1243
+Novae	1	11194	11598	Kidney	16
+Novae	1	11194	11598	Lung	114
+Novae	1	11194	11598	Meninges	608
+Novae	1	11194	11598	Mucosal epithelium	243
+Novae	1	11194	11598	Muscle	8
+Novae	1	11194	11598	Spinal cord	5
+Novae	1	11194	11598	Submandibular gland	90
+Novae	2	10140	10511	Adipose tissue	4
+Novae	2	10140	10511	Bone	15
+Novae	2	10140	10511	Cartilage	65
+Novae	2	10140	10511	Cartilage primordium	14
+Novae	2	10140	10511	Connective tissue	1604
+Novae	2	10140	10511	Jaw and tooth	43
+Novae	2	10140	10511	Kidney	5
+Novae	2	10140	10511	Lung	8
+Novae	2	10140	10511	Meninges	1
+Novae	2	10140	10511	Mucosal epithelium	72
+Novae	2	10140	10511	Muscle	7904
+Novae	2	10140	10511	Submandibular gland	405
+Novae	3	8046	8247	Adipose tissue	1964
+Novae	3	8046	8247	Cartilage	114
+Novae	3	8046	8247	Cartilage primordium	1355
+Novae	3	8046	8247	Connective tissue	1807
+Novae	3	8046	8247	Epidermis	5
+Novae	3	8046	8247	Inner ear	1
+Novae	3	8046	8247	Jaw and tooth	365
+Novae	3	8046	8247	Kidney	16
+Novae	3	8046	8247	Lung	26
+Novae	3	8046	8247	Meninges	332
+Novae	3	8046	8247	Mucosal epithelium	71
+Novae	3	8046	8247	Muscle	1358
+Novae	3	8046	8247	Spinal cord	1
+Novae	3	8046	8247	Submandibular gland	631
+Novae	4	6739	8674	Adipose tissue	366
+Novae	4	6739	8674	Bone	10
+Novae	4	6739	8674	Cartilage	125
+Novae	4	6739	8674	Cartilage primordium	16
+Novae	4	6739	8674	Connective tissue	1643
+Novae	4	6739	8674	Epidermis	3941
+Novae	4	6739	8674	Jaw and tooth	5
+Novae	4	6739	8674	Meninges	303
+Novae	4	6739	8674	Mucosal epithelium	289
+Novae	4	6739	8674	Muscle	38
+Novae	4	6739	8674	Smooth muscle	1
+Novae	4	6739	8674	Submandibular gland	2
+Novae	5	3876	4326	Adipose tissue	36
+Novae	5	3876	4326	Bone	2707
+Novae	5	3876	4326	Cartilage	661
+Novae	5	3876	4326	Cartilage primordium	16
+Novae	5	3876	4326	Connective tissue	382
+Novae	5	3876	4326	Dorsal root ganglion	1
+Novae	5	3876	4326	Epidermis	7
+Novae	5	3876	4326	GI tract	8
+Novae	5	3876	4326	Heart	6
+Novae	5	3876	4326	Jaw and tooth	12
+Novae	5	3876	4326	Kidney	1
+Novae	5	3876	4326	Lung	10
+Novae	5	3876	4326	Meninges	2
+Novae	5	3876	4326	Mucosal epithelium	16
+Novae	5	3876	4326	Muscle	5
+Novae	5	3876	4326	Submandibular gland	5
+Novae	5	3876	4326	Sympathetic nerve	1
+Novae	6	3459	3593	Adipose tissue	25
+Novae	6	3459	3593	Bone	88
+Novae	6	3459	3593	Cartilage	456
+Novae	6	3459	3593	Cartilage primordium	1028
+Novae	6	3459	3593	Connective tissue	432
+Novae	6	3459	3593	Dorsal root ganglion	1
+Novae	6	3459	3593	Epidermis	10
+Novae	6	3459	3593	Inner ear	6
+Novae	6	3459	3593	Jaw and tooth	290
+Novae	6	3459	3593	Kidney	5
+Novae	6	3459	3593	Lung	5
+Novae	6	3459	3593	Meninges	24
+Novae	6	3459	3593	Mucosal epithelium	1022
+Novae	6	3459	3593	Muscle	57
+Novae	6	3459	3593	Submandibular gland	8
+Novae	6	3459	3593	Sympathetic nerve	2
+Novae	7	2340	2354	Cartilage	175
+Novae	7	2340	2354	Cartilage primordium	8
+Novae	7	2340	2354	Connective tissue	102
+Novae	7	2340	2354	Epidermis	20
+Novae	7	2340	2354	Jaw and tooth	329
+Novae	7	2340	2354	Kidney	8
+Novae	7	2340	2354	Lung	19
+Novae	7	2340	2354	Meninges	4
+Novae	7	2340	2354	Mucosal epithelium	1670
+Novae	7	2340	2354	Submandibular gland	5
+Novae	8	1399	6206	Adipose tissue	279
+Novae	8	1399	6206	Bone	15
+Novae	8	1399	6206	Cartilage	74
+Novae	8	1399	6206	Cartilage primordium	11
+Novae	8	1399	6206	Connective tissue	291
+Novae	8	1399	6206	Epidermis	3
+Novae	8	1399	6206	GI tract	13
+Novae	8	1399	6206	Inner ear	22
+Novae	8	1399	6206	Jaw and tooth	4
+Novae	8	1399	6206	Kidney	177
+Novae	8	1399	6206	Liver	1
+Novae	8	1399	6206	Lung	433
+Novae	8	1399	6206	Meninges	9
+Novae	8	1399	6206	Mucosal epithelium	27
+Novae	8	1399	6206	Submandibular gland	40
+Novae	9	1255	1978	Adipose tissue	3
+Novae	9	1255	1978	Cartilage	7
+Novae	9	1255	1978	Cartilage primordium	102
+Novae	9	1255	1978	Dorsal root ganglion	1
+Novae	9	1255	1978	Jaw and tooth	17
+Novae	9	1255	1978	Lung	1
+Novae	9	1255	1978	Meninges	1122
+Novae	9	1255	1978	Submandibular gland	2
+Novae	10	1046	1085	Adipose tissue	14
+Novae	10	1046	1085	Bone	4
+Novae	10	1046	1085	Cartilage	15
+Novae	10	1046	1085	Cartilage primordium	3
+Novae	10	1046	1085	Connective tissue	895
+Novae	10	1046	1085	GI tract	3
+Novae	10	1046	1085	Heart	9
+Novae	10	1046	1085	Jaw and tooth	4
+Novae	10	1046	1085	Kidney	3
+Novae	10	1046	1085	Lung	1
+Novae	10	1046	1085	Mucosal epithelium	4
+Novae	10	1046	1085	Muscle	6
+Novae	10	1046	1085	Submandibular gland	85
+Novae	11	1042	1191	Adipose tissue	1
+Novae	11	1042	1191	Choroid plexus	3
+Novae	11	1042	1191	Connective tissue	13
+Novae	11	1042	1191	Epidermis	301
+Novae	11	1042	1191	Jaw and tooth	22
+Novae	11	1042	1191	Kidney	5
+Novae	11	1042	1191	Lung	6
+Novae	11	1042	1191	Meninges	8
+Novae	11	1042	1191	Submandibular gland	683
+Novae	12	522	1863	Connective tissue	8
+Novae	12	522	1863	Epidermis	129
+Novae	12	522	1863	GI tract	55
+Novae	12	522	1863	Jaw and tooth	1
+Novae	12	522	1863	Kidney	4
+Novae	12	522	1863	Liver	2
+Novae	12	522	1863	Lung	72
+Novae	12	522	1863	Smooth muscle	244
+Novae	12	522	1863	Submandibular gland	7
+Novae	13	517	6754	Bone	14
+Novae	13	517	6754	Brain	14
+Novae	13	517	6754	Cartilage	14
+Novae	13	517	6754	Cartilage primordium	1
+Novae	13	517	6754	Dorsal root ganglion	5
+Novae	13	517	6754	Jaw and tooth	5
+Novae	13	517	6754	Kidney	5
+Novae	13	517	6754	Meninges	402
+Novae	13	517	6754	Spinal cord	42
+Novae	13	517	6754	Submandibular gland	10
+Novae	13	517	6754	Sympathetic nerve	5
+Novae	14	432	3085	Bone	8
+Novae	14	432	3085	Brain	3
+Novae	14	432	3085	Cartilage	80
+Novae	14	432	3085	Cartilage primordium	4
+Novae	14	432	3085	Connective tissue	3
+Novae	14	432	3085	Dorsal root ganglion	205
+Novae	14	432	3085	Inner ear	18
+Novae	14	432	3085	Jaw and tooth	8
+Novae	14	432	3085	Meninges	29
+Novae	14	432	3085	Muscle	6
+Novae	14	432	3085	Sympathetic nerve	68
+Novae	15	315	3950	Adipose tissue	11
+Novae	15	315	3950	Bone	127
+Novae	15	315	3950	Cartilage	30
+Novae	15	315	3950	Connective tissue	19
+Novae	15	315	3950	GI tract	9
+Novae	15	315	3950	Heart	98
+Novae	15	315	3950	Lung	1
+Novae	15	315	3950	Muscle	10
+Novae	15	315	3950	Submandibular gland	10
+Novae	16	153	885	Cartilage	2
+Novae	16	153	885	Choroid plexus	11
+Novae	16	153	885	Inner ear	110
+Novae	16	153	885	Lung	7
+Novae	16	153	885	Mucosal epithelium	23
+Novae	17	48	11680	Brain	33
+Novae	17	48	11680	Inner ear	1
+Novae	17	48	11680	Meninges	9
+Novae	17	48	11680	Spinal cord	4
+Novae	17	48	11680	Sympathetic nerve	1
+Novae	18	40	7661	Connective tissue	7
+Novae	18	40	7661	Epidermis	2
+Novae	18	40	7661	GI tract	7
+Novae	18	40	7661	Heart	2
+Novae	18	40	7661	Kidney	2
+Novae	18	40	7661	Liver	19
+Novae	18	40	7661	Submandibular gland	1
+Novae	19	36	566	Connective tissue	22
+Novae	19	36	566	Liver	1
+Novae	19	36	566	Muscle	6
+Novae	19	36	566	Submandibular gland	7
+Novae	20	16	1998	Brain	9
+Novae	20	16	1998	Meninges	7
+Novae	21	14	247	Connective tissue	3
+Novae	21	14	247	Epidermis	1
+Novae	21	14	247	Kidney	3
+Novae	21	14	247	Liver	2
+Novae	21	14	247	Lung	5
+Novae	22	5	4676	Brain	1
+Novae	22	5	4676	Meninges	4
+TERRA	1	8103	8184	Adipose tissue	2631
+TERRA	1	8103	8184	Bone	1
+TERRA	1	8103	8184	Cartilage	245
+TERRA	1	8103	8184	Cartilage primordium	1302
+TERRA	1	8103	8184	Connective tissue	1218
+TERRA	1	8103	8184	Epidermis	2
+TERRA	1	8103	8184	Jaw and tooth	1694
+TERRA	1	8103	8184	Kidney	4
+TERRA	1	8103	8184	Lung	8
+TERRA	1	8103	8184	Meninges	40
+TERRA	1	8103	8184	Mucosal epithelium	470
+TERRA	1	8103	8184	Muscle	444
+TERRA	1	8103	8184	Submandibular gland	44
+TERRA	2	6585	7113	Adipose tissue	45
+TERRA	2	6585	7113	Bone	21
+TERRA	2	6585	7113	Cartilage	47
+TERRA	2	6585	7113	Cartilage primordium	143
+TERRA	2	6585	7113	Connective tissue	1050
+TERRA	2	6585	7113	Epidermis	3
+TERRA	2	6585	7113	Inner ear	3
+TERRA	2	6585	7113	Jaw and tooth	184
+TERRA	2	6585	7113	Kidney	6
+TERRA	2	6585	7113	Liver	1
+TERRA	2	6585	7113	Lung	4
+TERRA	2	6585	7113	Mucosal epithelium	196
+TERRA	2	6585	7113	Muscle	4707
+TERRA	2	6585	7113	Submandibular gland	174
+TERRA	2	6585	7113	Sympathetic nerve	1
+TERRA	3	6236	6550	Adipose tissue	1
+TERRA	3	6236	6550	Bone	2999
+TERRA	3	6236	6550	Cartilage	2275
+TERRA	3	6236	6550	Cartilage primordium	814
+TERRA	3	6236	6550	Choroid plexus	9
+TERRA	3	6236	6550	Connective tissue	67
+TERRA	3	6236	6550	Epidermis	2
+TERRA	3	6236	6550	GI tract	14
+TERRA	3	6236	6550	Inner ear	5
+TERRA	3	6236	6550	Jaw and tooth	14
+TERRA	3	6236	6550	Lung	4
+TERRA	3	6236	6550	Meninges	7
+TERRA	3	6236	6550	Mucosal epithelium	20
+TERRA	3	6236	6550	Muscle	2
+TERRA	3	6236	6550	Submandibular gland	3
+TERRA	4	5961	7946	Adipose tissue	172
+TERRA	4	5961	7946	Cartilage	47
+TERRA	4	5961	7946	Cartilage primordium	1
+TERRA	4	5961	7946	Connective tissue	1112
+TERRA	4	5961	7946	Epidermis	4359
+TERRA	4	5961	7946	Meninges	144
+TERRA	4	5961	7946	Mucosal epithelium	94
+TERRA	4	5961	7946	Muscle	2
+TERRA	4	5961	7946	Smooth muscle	25
+TERRA	4	5961	7946	Submandibular gland	5
+TERRA	5	5890	6094	Adipose tissue	461
+TERRA	5	5890	6094	Bone	78
+TERRA	5	5890	6094	Cartilage	770
+TERRA	5	5890	6094	Cartilage primordium	17
+TERRA	5	5890	6094	Connective tissue	2268
+TERRA	5	5890	6094	Dorsal root ganglion	3
+TERRA	5	5890	6094	Epidermis	13
+TERRA	5	5890	6094	GI tract	5
+TERRA	5	5890	6094	Jaw and tooth	83
+TERRA	5	5890	6094	Kidney	23
+TERRA	5	5890	6094	Lung	28
+TERRA	5	5890	6094	Meninges	68
+TERRA	5	5890	6094	Mucosal epithelium	21
+TERRA	5	5890	6094	Muscle	340
+TERRA	5	5890	6094	Submandibular gland	1705
+TERRA	5	5890	6094	Sympathetic nerve	7
+TERRA	6	5885	5978	Adipose tissue	339
+TERRA	6	5885	5978	Cartilage primordium	335
+TERRA	6	5885	5978	Connective tissue	1303
+TERRA	6	5885	5978	Jaw and tooth	4
+TERRA	6	5885	5978	Lung	1
+TERRA	6	5885	5978	Mucosal epithelium	17
+TERRA	6	5885	5978	Muscle	3885
+TERRA	6	5885	5978	Submandibular gland	1
+TERRA	7	3375	3435	Adipose tissue	31
+TERRA	7	3375	3435	Bone	3
+TERRA	7	3375	3435	Cartilage	1515
+TERRA	7	3375	3435	Cartilage primordium	40
+TERRA	7	3375	3435	Connective tissue	11
+TERRA	7	3375	3435	Epidermis	1
+TERRA	7	3375	3435	Jaw and tooth	256
+TERRA	7	3375	3435	Kidney	4
+TERRA	7	3375	3435	Lung	5
+TERRA	7	3375	3435	Meninges	40
+TERRA	7	3375	3435	Mucosal epithelium	1439
+TERRA	7	3375	3435	Submandibular gland	30
+TERRA	8	3107	3302	Adipose tissue	18
+TERRA	8	3107	3302	Bone	61
+TERRA	8	3107	3302	Cartilage	154
+TERRA	8	3107	3302	Cartilage primordium	2464
+TERRA	8	3107	3302	Connective tissue	361
+TERRA	8	3107	3302	Epidermis	2
+TERRA	8	3107	3302	Jaw and tooth	23
+TERRA	8	3107	3302	Kidney	2
+TERRA	8	3107	3302	Meninges	1
+TERRA	8	3107	3302	Mucosal epithelium	21
+TERRA	9	2997	4462	Adipose tissue	15
+TERRA	9	2997	4462	Bone	10
+TERRA	9	2997	4462	Cartilage	241
+TERRA	9	2997	4462	Cartilage primordium	522
+TERRA	9	2997	4462	Connective tissue	6
+TERRA	9	2997	4462	Dorsal root ganglion	15
+TERRA	9	2997	4462	Epidermis	3
+TERRA	9	2997	4462	Jaw and tooth	41
+TERRA	9	2997	4462	Lung	3
+TERRA	9	2997	4462	Meninges	2140
+TERRA	9	2997	4462	Spinal cord	1
+TERRA	10	1470	1474	Cartilage	1
+TERRA	10	1470	1474	Cartilage primordium	2
+TERRA	10	1470	1474	Connective tissue	320
+TERRA	10	1470	1474	Epidermis	21
+TERRA	10	1470	1474	Jaw and tooth	6
+TERRA	10	1470	1474	Lung	2
+TERRA	10	1470	1474	Mucosal epithelium	1114
+TERRA	10	1470	1474	Muscle	4
+TERRA	11	1146	7900	Adipose tissue	90
+TERRA	11	1146	7900	Bone	1
+TERRA	11	1146	7900	Cartilage	6
+TERRA	11	1146	7900	Cartilage primordium	6
+TERRA	11	1146	7900	Choroid plexus	1
+TERRA	11	1146	7900	Connective tissue	34
+TERRA	11	1146	7900	GI tract	71
+TERRA	11	1146	7900	Inner ear	6
+TERRA	11	1146	7900	Jaw and tooth	13
+TERRA	11	1146	7900	Kidney	211
+TERRA	11	1146	7900	Liver	12
+TERRA	11	1146	7900	Lung	619
+TERRA	11	1146	7900	Mucosal epithelium	42
+TERRA	11	1146	7900	Muscle	3
+TERRA	11	1146	7900	Smooth muscle	3
+TERRA	11	1146	7900	Submandibular gland	27
+TERRA	11	1146	7900	Sympathetic nerve	1
+TERRA	12	483	5111	Bone	1
+TERRA	12	483	5111	Brain	13
+TERRA	12	483	5111	Cartilage	7
+TERRA	12	483	5111	Choroid plexus	1
+TERRA	12	483	5111	Connective tissue	1
+TERRA	12	483	5111	Dorsal root ganglion	2
+TERRA	12	483	5111	Epidermis	2
+TERRA	12	483	5111	Inner ear	1
+TERRA	12	483	5111	Jaw and tooth	2
+TERRA	12	483	5111	Lung	5
+TERRA	12	483	5111	Meninges	404
+TERRA	12	483	5111	Mucosal epithelium	1
+TERRA	12	483	5111	Spinal cord	41
+TERRA	12	483	5111	Submandibular gland	2
+TERRA	13	406	3000	Bone	11
+TERRA	13	406	3000	Brain	9
+TERRA	13	406	3000	Cartilage	89
+TERRA	13	406	3000	Cartilage primordium	3
+TERRA	13	406	3000	Dorsal root ganglion	195
+TERRA	13	406	3000	Jaw and tooth	5
+TERRA	13	406	3000	Meninges	16
+TERRA	13	406	3000	Muscle	11
+TERRA	13	406	3000	Sympathetic nerve	67
+TERRA	14	356	660	Bone	19
+TERRA	14	356	660	Cartilage	1
+TERRA	14	356	660	Cartilage primordium	22
+TERRA	14	356	660	Connective tissue	311
+TERRA	14	356	660	Epidermis	2
+TERRA	14	356	660	Mucosal epithelium	1
+TERRA	15	264	401	Epidermis	15
+TERRA	15	264	401	Jaw and tooth	1
+TERRA	15	264	401	Lung	29
+TERRA	15	264	401	Meninges	1
+TERRA	15	264	401	Mucosal epithelium	1
+TERRA	15	264	401	Smooth muscle	217
+TERRA	16	159	455	Cartilage	14
+TERRA	16	159	455	Inner ear	144
+TERRA	16	159	455	Sympathetic nerve	1
+TERRA	17	113	3804	Heart	113
+TERRA	18	37	9998	Brain	35
+TERRA	18	37	9998	Meninges	1
+TERRA	18	37	9998	Spinal cord	1
+TERRA	19	30	3363	Brain	2
+TERRA	19	30	3363	Choroid plexus	3
+TERRA	19	30	3363	Inner ear	1
+TERRA	19	30	3363	Jaw and tooth	22
+TERRA	19	30	3363	Meninges	2
+TERRA	20	21	13536	Bone	2
+TERRA	20	21	13536	GI tract	5
+TERRA	20	21	13536	Heart	2
+TERRA	20	21	13536	Liver	12
+TERRA	21	9	3270	Spinal cord	9
+TERRA	22	1	1453	Brain	1
