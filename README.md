@@ -4,6 +4,7 @@
 
 | 任务 | 已验收结果 |
 | --- | --- |
+| [K6 · 解码器加入空间坐标](results/K6/two-layer-2026-12-06/README.md) | 已验收 9 个十二轮拟合。完整模型、适用基线与分折结果同列。 |
 | [H2 · E16.5 E2S1 新切片](results/H2/mosta-e16-extra-2026-12-06/README.md) | 冻结 H1 图规则，在第二个胚胎与 Novae、TERRA 同中心比较。 |
 | [K3 · 预训练与动态样本量](results/K3/two-layer-2026-12-06/README.md) | 已验收 8 个十二轮拟合。完整模型、适用基线与分折结果同列。 |
 | [H3 · MOSTA 另五张切片四步推演](results/H3/mosta-extra-sections-2026-12-06/README.md) | 五个冻结预测头同面板比较相邻与累计变化，标明可能的同胚取样。 |
