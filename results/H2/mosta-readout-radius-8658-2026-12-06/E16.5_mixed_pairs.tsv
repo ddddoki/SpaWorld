@@ -1,0 +1,1381 @@
+variant	organ_a	organ_b	pairs
+niche25	Adipose tissue	Adrenal gland	21404
+niche25	Adipose tissue	Bone	198957
+niche25	Adipose tissue	Brain	148114
+niche25	Adipose tissue	Cartilage	1492367
+niche25	Adipose tissue	Cartilage primordium	2086684
+niche25	Adipose tissue	Choroid plexus	71238
+niche25	Adipose tissue	Connective tissue	3276633
+niche25	Adipose tissue	Dorsal root ganglion	147332
+niche25	Adipose tissue	Epidermis	1305981
+niche25	Adipose tissue	GI tract	153381
+niche25	Adipose tissue	Heart	312055
+niche25	Adipose tissue	Inner ear	42925
+niche25	Adipose tissue	Jaw and tooth	1086518
+niche25	Adipose tissue	Kidney	442828
+niche25	Adipose tissue	Liver	307356
+niche25	Adipose tissue	Lung	711891
+niche25	Adipose tissue	Meninges	2240921
+niche25	Adipose tissue	Mucosal epithelium	829066
+niche25	Adipose tissue	Muscle	2358624
+niche25	Adipose tissue	Smooth muscle	119795
+niche25	Adipose tissue	Spinal cord	180018
+niche25	Adipose tissue	Submandibular gland	703004
+niche25	Adipose tissue	Sympathetic nerve	18229
+niche25	Adrenal gland	Bone	2582
+niche25	Adrenal gland	Brain	22910
+niche25	Adrenal gland	Cartilage	16466
+niche25	Adrenal gland	Cartilage primordium	27552
+niche25	Adrenal gland	Choroid plexus	13266
+niche25	Adrenal gland	Connective tissue	41514
+niche25	Adrenal gland	Dorsal root ganglion	3205
+niche25	Adrenal gland	Epidermis	30026
+niche25	Adrenal gland	GI tract	12230
+niche25	Adrenal gland	Heart	21544
+niche25	Adrenal gland	Inner ear	6966
+niche25	Adrenal gland	Jaw and tooth	10011
+niche25	Adrenal gland	Kidney	28548
+niche25	Adrenal gland	Liver	358417
+niche25	Adrenal gland	Lung	53338
+niche25	Adrenal gland	Meninges	36007
+niche25	Adrenal gland	Mucosal epithelium	18280
+niche25	Adrenal gland	Muscle	53624
+niche25	Adrenal gland	Smooth muscle	2913
+niche25	Adrenal gland	Spinal cord	5252
+niche25	Adrenal gland	Submandibular gland	10997
+niche25	Adrenal gland	Sympathetic nerve	368
+niche25	Bone	Brain	63464
+niche25	Bone	Cartilage	2020152
+niche25	Bone	Cartilage primordium	312042
+niche25	Bone	Choroid plexus	10918
+niche25	Bone	Connective tissue	851802
+niche25	Bone	Dorsal root ganglion	18334
+niche25	Bone	Epidermis	1650845
+niche25	Bone	GI tract	47528
+niche25	Bone	Heart	2010971
+niche25	Bone	Inner ear	5625
+niche25	Bone	Jaw and tooth	105623
+niche25	Bone	Kidney	28871
+niche25	Bone	Liver	1075071
+niche25	Bone	Lung	40952
+niche25	Bone	Meninges	672355
+niche25	Bone	Mucosal epithelium	112576
+niche25	Bone	Muscle	202765
+niche25	Bone	Smooth muscle	76938
+niche25	Bone	Spinal cord	770322
+niche25	Bone	Submandibular gland	133085
+niche25	Bone	Sympathetic nerve	1777
+niche25	Brain	Cartilage	128192
+niche25	Brain	Cartilage primordium	182915
+niche25	Brain	Choroid plexus	2155888
+niche25	Brain	Connective tissue	233089
+niche25	Brain	Dorsal root ganglion	3274596
+niche25	Brain	Epidermis	188496
+niche25	Brain	GI tract	108862
+niche25	Brain	Heart	298525
+niche25	Brain	Inner ear	157723
+niche25	Brain	Jaw and tooth	48841
+niche25	Brain	Kidney	276574
+niche25	Brain	Liver	509573
+niche25	Brain	Lung	556135
+niche25	Brain	Meninges	256352
+niche25	Brain	Mucosal epithelium	372366
+niche25	Brain	Muscle	636846
+niche25	Brain	Smooth muscle	14514
+niche25	Brain	Spinal cord	17334142
+niche25	Brain	Submandibular gland	99659
+niche25	Brain	Sympathetic nerve	2358145
+niche25	Cartilage	Cartilage primordium	2606699
+niche25	Cartilage	Choroid plexus	76087
+niche25	Cartilage	Connective tissue	3644536
+niche25	Cartilage	Dorsal root ganglion	175879
+niche25	Cartilage	Epidermis	1788812
+niche25	Cartilage	GI tract	219040
+niche25	Cartilage	Heart	906647
+niche25	Cartilage	Inner ear	84728
+niche25	Cartilage	Jaw and tooth	1295410
+niche25	Cartilage	Kidney	478908
+niche25	Cartilage	Liver	570664
+niche25	Cartilage	Lung	638864
+niche25	Cartilage	Meninges	2988136
+niche25	Cartilage	Mucosal epithelium	1177653
+niche25	Cartilage	Muscle	2982532
+niche25	Cartilage	Smooth muscle	134058
+niche25	Cartilage	Spinal cord	434986
+niche25	Cartilage	Submandibular gland	803259
+niche25	Cartilage	Sympathetic nerve	22157
+niche25	Cartilage primordium	Choroid plexus	105279
+niche25	Cartilage primordium	Connective tissue	4666813
+niche25	Cartilage primordium	Dorsal root ganglion	320950
+niche25	Cartilage primordium	Epidermis	1429196
+niche25	Cartilage primordium	GI tract	336315
+niche25	Cartilage primordium	Heart	158473
+niche25	Cartilage primordium	Inner ear	155496
+niche25	Cartilage primordium	Jaw and tooth	1371650
+niche25	Cartilage primordium	Kidney	844998
+niche25	Cartilage primordium	Liver	276447
+niche25	Cartilage primordium	Lung	1218779
+niche25	Cartilage primordium	Meninges	2718860
+niche25	Cartilage primordium	Mucosal epithelium	1726478
+niche25	Cartilage primordium	Muscle	5412755
+niche25	Cartilage primordium	Smooth muscle	163943
+niche25	Cartilage primordium	Spinal cord	147355
+niche25	Cartilage primordium	Submandibular gland	950414
+niche25	Cartilage primordium	Sympathetic nerve	39730
+niche25	Choroid plexus	Connective tissue	136935
+niche25	Choroid plexus	Dorsal root ganglion	91637
+niche25	Choroid plexus	Epidermis	55000
+niche25	Choroid plexus	GI tract	55864
+niche25	Choroid plexus	Heart	17617
+niche25	Choroid plexus	Inner ear	69738
+niche25	Choroid plexus	Jaw and tooth	26344
+niche25	Choroid plexus	Kidney	181675
+niche25	Choroid plexus	Liver	231944
+niche25	Choroid plexus	Lung	335235
+niche25	Choroid plexus	Meninges	92379
+niche25	Choroid plexus	Mucosal epithelium	199136
+niche25	Choroid plexus	Muscle	387197
+niche25	Choroid plexus	Smooth muscle	5287
+niche25	Choroid plexus	Spinal cord	59741
+niche25	Choroid plexus	Submandibular gland	44724
+niche25	Choroid plexus	Sympathetic nerve	51520
+niche25	Connective tissue	Dorsal root ganglion	368628
+niche25	Connective tissue	Epidermis	2837900
+niche25	Connective tissue	GI tract	413921
+niche25	Connective tissue	Heart	919271
+niche25	Connective tissue	Inner ear	149124
+niche25	Connective tissue	Jaw and tooth	2129637
+niche25	Connective tissue	Kidney	1103888
+niche25	Connective tissue	Liver	691379
+niche25	Connective tissue	Lung	1771156
+niche25	Connective tissue	Meninges	4712820
+niche25	Connective tissue	Mucosal epithelium	2105868
+niche25	Connective tissue	Muscle	6252329
+niche25	Connective tissue	Smooth muscle	249537
+niche25	Connective tissue	Spinal cord	474820
+niche25	Connective tissue	Submandibular gland	1460736
+niche25	Connective tissue	Sympathetic nerve	46453
+niche25	Dorsal root ganglion	Epidermis	141135
+niche25	Dorsal root ganglion	GI tract	62742
+niche25	Dorsal root ganglion	Heart	77044
+niche25	Dorsal root ganglion	Inner ear	50549
+niche25	Dorsal root ganglion	Jaw and tooth	71726
+niche25	Dorsal root ganglion	Kidney	90319
+niche25	Dorsal root ganglion	Liver	134957
+niche25	Dorsal root ganglion	Lung	170644
+niche25	Dorsal root ganglion	Meninges	214595
+niche25	Dorsal root ganglion	Mucosal epithelium	353182
+niche25	Dorsal root ganglion	Muscle	953763
+niche25	Dorsal root ganglion	Smooth muscle	14370
+niche25	Dorsal root ganglion	Spinal cord	944614
+niche25	Dorsal root ganglion	Submandibular gland	109482
+niche25	Dorsal root ganglion	Sympathetic nerve	335105
+niche25	Epidermis	GI tract	173000
+niche25	Epidermis	Heart	2403892
+niche25	Epidermis	Inner ear	40291
+niche25	Epidermis	Jaw and tooth	568840
+niche25	Epidermis	Kidney	302826
+niche25	Epidermis	Liver	1538600
+niche25	Epidermis	Lung	478407
+niche25	Epidermis	Meninges	2005188
+niche25	Epidermis	Mucosal epithelium	728135
+niche25	Epidermis	Muscle	1975375
+niche25	Epidermis	Smooth muscle	155496
+niche25	Epidermis	Spinal cord	879847
+niche25	Epidermis	Submandibular gland	781557
+niche25	Epidermis	Sympathetic nerve	26407
+niche25	GI tract	Heart	92559
+niche25	GI tract	Inner ear	38341
+niche25	GI tract	Jaw and tooth	81525
+niche25	GI tract	Kidney	162825
+niche25	GI tract	Liver	906597
+niche25	GI tract	Lung	290277
+niche25	GI tract	Meninges	195468
+niche25	GI tract	Mucosal epithelium	272946
+niche25	GI tract	Muscle	832956
+niche25	GI tract	Smooth muscle	16928
+niche25	GI tract	Spinal cord	42232
+niche25	GI tract	Submandibular gland	95133
+niche25	GI tract	Sympathetic nerve	11080
+niche25	Heart	Inner ear	5786
+niche25	Heart	Jaw and tooth	65488
+niche25	Heart	Kidney	24893
+niche25	Heart	Liver	5010699
+niche25	Heart	Lung	61154
+niche25	Heart	Meninges	1265611
+niche25	Heart	Mucosal epithelium	154361
+niche25	Heart	Muscle	349527
+niche25	Heart	Smooth muscle	91414
+niche25	Heart	Spinal cord	2705429
+niche25	Heart	Submandibular gland	269149
+niche25	Heart	Sympathetic nerve	11554
+niche25	Inner ear	Jaw and tooth	24948
+niche25	Inner ear	Kidney	126903
+niche25	Inner ear	Liver	41942
+niche25	Inner ear	Lung	218813
+niche25	Inner ear	Meninges	52988
+niche25	Inner ear	Mucosal epithelium	149090
+niche25	Inner ear	Muscle	448977
+niche25	Inner ear	Smooth muscle	4779
+niche25	Inner ear	Spinal cord	18243
+niche25	Inner ear	Submandibular gland	31708
+niche25	Inner ear	Sympathetic nerve	9796
+niche25	Jaw and tooth	Kidney	227269
+niche25	Jaw and tooth	Liver	74726
+niche25	Jaw and tooth	Lung	326760
+niche25	Jaw and tooth	Meninges	2012366
+niche25	Jaw and tooth	Mucosal epithelium	552987
+niche25	Jaw and tooth	Muscle	1152019
+niche25	Jaw and tooth	Smooth muscle	60741
+niche25	Jaw and tooth	Spinal cord	86508
+niche25	Jaw and tooth	Submandibular gland	511102
+niche25	Jaw and tooth	Sympathetic nerve	6914
+niche25	Kidney	Liver	196073
+niche25	Kidney	Lung	1116740
+niche25	Kidney	Meninges	597389
+niche25	Kidney	Mucosal epithelium	565681
+niche25	Kidney	Muscle	1860878
+niche25	Kidney	Smooth muscle	41103
+niche25	Kidney	Spinal cord	36258
+niche25	Kidney	Submandibular gland	206713
+niche25	Kidney	Sympathetic nerve	14534
+niche25	Liver	Lung	385019
+niche25	Liver	Meninges	728953
+niche25	Liver	Mucosal epithelium	281145
+niche25	Liver	Muscle	906865
+niche25	Liver	Smooth muscle	117319
+niche25	Liver	Spinal cord	1176016
+niche25	Liver	Submandibular gland	200593
+niche25	Liver	Sympathetic nerve	23781
+niche25	Lung	Meninges	917621
+niche25	Lung	Mucosal epithelium	855551
+niche25	Lung	Muscle	2936046
+niche25	Lung	Smooth muscle	70661
+niche25	Lung	Spinal cord	76257
+niche25	Lung	Submandibular gland	328434
+niche25	Lung	Sympathetic nerve	24579
+niche25	Meninges	Mucosal epithelium	1076622
+niche25	Meninges	Muscle	2351197
+niche25	Meninges	Smooth muscle	161787
+niche25	Meninges	Spinal cord	652766
+niche25	Meninges	Submandibular gland	1124315
+niche25	Meninges	Sympathetic nerve	27615
+niche25	Mucosal epithelium	Muscle	4187588
+niche25	Mucosal epithelium	Smooth muscle	69569
+niche25	Mucosal epithelium	Spinal cord	135260
+niche25	Mucosal epithelium	Submandibular gland	522735
+niche25	Mucosal epithelium	Sympathetic nerve	63164
+niche25	Muscle	Smooth muscle	255605
+niche25	Muscle	Spinal cord	291073
+niche25	Muscle	Submandibular gland	1481845
+niche25	Muscle	Sympathetic nerve	160515
+niche25	Smooth muscle	Spinal cord	37054
+niche25	Smooth muscle	Submandibular gland	67894
+niche25	Smooth muscle	Sympathetic nerve	1820
+niche25	Spinal cord	Submandibular gland	136766
+niche25	Spinal cord	Sympathetic nerve	496225
+niche25	Submandibular gland	Sympathetic nerve	16671
+niche50	Adipose tissue	Adrenal gland	5702
+niche50	Adipose tissue	Bone	190790
+niche50	Adipose tissue	Brain	46437
+niche50	Adipose tissue	Cartilage	1246072
+niche50	Adipose tissue	Cartilage primordium	2204160
+niche50	Adipose tissue	Choroid plexus	77341
+niche50	Adipose tissue	Connective tissue	3892482
+niche50	Adipose tissue	Dorsal root ganglion	88963
+niche50	Adipose tissue	Epidermis	1419905
+niche50	Adipose tissue	GI tract	126497
+niche50	Adipose tissue	Heart	167205
+niche50	Adipose tissue	Inner ear	60368
+niche50	Adipose tissue	Jaw and tooth	1097804
+niche50	Adipose tissue	Kidney	482299
+niche50	Adipose tissue	Liver	64678
+niche50	Adipose tissue	Lung	768718
+niche50	Adipose tissue	Meninges	1981941
+niche50	Adipose tissue	Mucosal epithelium	708340
+niche50	Adipose tissue	Muscle	2318019
+niche50	Adipose tissue	Smooth muscle	88630
+niche50	Adipose tissue	Spinal cord	83180
+niche50	Adipose tissue	Submandibular gland	562110
+niche50	Adipose tissue	Sympathetic nerve	7440
+niche50	Adrenal gland	Bone	75
+niche50	Adrenal gland	Brain	2046
+niche50	Adrenal gland	Cartilage	1789
+niche50	Adrenal gland	Cartilage primordium	4508
+niche50	Adrenal gland	Choroid plexus	6574
+niche50	Adrenal gland	Connective tissue	9355
+niche50	Adrenal gland	Dorsal root ganglion	426
+niche50	Adrenal gland	Epidermis	2153
+niche50	Adrenal gland	GI tract	3924
+niche50	Adrenal gland	Heart	70
+niche50	Adrenal gland	Inner ear	7232
+niche50	Adrenal gland	Jaw and tooth	2373
+niche50	Adrenal gland	Kidney	37354
+niche50	Adrenal gland	Liver	1990
+niche50	Adrenal gland	Lung	63843
+niche50	Adrenal gland	Meninges	9147
+niche50	Adrenal gland	Mucosal epithelium	4527
+niche50	Adrenal gland	Muscle	6289
+niche50	Adrenal gland	Smooth muscle	606
+niche50	Adrenal gland	Spinal cord	404
+niche50	Adrenal gland	Submandibular gland	1736
+niche50	Adrenal gland	Sympathetic nerve	68
+niche50	Bone	Brain	27890
+niche50	Bone	Cartilage	5604449
+niche50	Bone	Cartilage primordium	1673783
+niche50	Bone	Choroid plexus	35446
+niche50	Bone	Connective tissue	944985
+niche50	Bone	Dorsal root ganglion	27754
+niche50	Bone	Epidermis	1924747
+niche50	Bone	GI tract	128704
+niche50	Bone	Heart	479952
+niche50	Bone	Inner ear	60956
+niche50	Bone	Jaw and tooth	80517
+niche50	Bone	Kidney	10016
+niche50	Bone	Liver	217902
+niche50	Bone	Lung	10060
+niche50	Bone	Meninges	582206
+niche50	Bone	Mucosal epithelium	149395
+niche50	Bone	Muscle	428090
+niche50	Bone	Smooth muscle	115869
+niche50	Bone	Spinal cord	485456
+niche50	Bone	Submandibular gland	135107
+niche50	Bone	Sympathetic nerve	991
+niche50	Brain	Cartilage	48054
+niche50	Brain	Cartilage primordium	44352
+niche50	Brain	Choroid plexus	1847191
+niche50	Brain	Connective tissue	88031
+niche50	Brain	Dorsal root ganglion	4841353
+niche50	Brain	Epidermis	51774
+niche50	Brain	GI tract	45935
+niche50	Brain	Heart	124040
+niche50	Brain	Inner ear	41795
+niche50	Brain	Jaw and tooth	12490
+niche50	Brain	Kidney	132125
+niche50	Brain	Liver	33620
+niche50	Brain	Lung	243088
+niche50	Brain	Meninges	822659
+niche50	Brain	Mucosal epithelium	67425
+niche50	Brain	Muscle	166066
+niche50	Brain	Smooth muscle	5149
+niche50	Brain	Spinal cord	15521770
+niche50	Brain	Submandibular gland	65352
+niche50	Brain	Sympathetic nerve	1622077
+niche50	Cartilage	Cartilage primordium	3222623
+niche50	Cartilage	Choroid plexus	56437
+niche50	Cartilage	Connective tissue	3539169
+niche50	Cartilage	Dorsal root ganglion	105882
+niche50	Cartilage	Epidermis	2386906
+niche50	Cartilage	GI tract	196677
+niche50	Cartilage	Heart	233335
+niche50	Cartilage	Inner ear	83455
+niche50	Cartilage	Jaw and tooth	1539727
+niche50	Cartilage	Kidney	216610
+niche50	Cartilage	Liver	148127
+niche50	Cartilage	Lung	369898
+niche50	Cartilage	Meninges	2739371
+niche50	Cartilage	Mucosal epithelium	1306595
+niche50	Cartilage	Muscle	2838921
+niche50	Cartilage	Smooth muscle	142002
+niche50	Cartilage	Spinal cord	411381
+niche50	Cartilage	Submandibular gland	810854
+niche50	Cartilage	Sympathetic nerve	12088
+niche50	Cartilage primordium	Choroid plexus	47127
+niche50	Cartilage primordium	Connective tissue	4619882
+niche50	Cartilage primordium	Dorsal root ganglion	192663
+niche50	Cartilage primordium	Epidermis	1297053
+niche50	Cartilage primordium	GI tract	293420
+niche50	Cartilage primordium	Heart	55941
+niche50	Cartilage primordium	Inner ear	112516
+niche50	Cartilage primordium	Jaw and tooth	1806142
+niche50	Cartilage primordium	Kidney	500718
+niche50	Cartilage primordium	Liver	93927
+niche50	Cartilage primordium	Lung	746124
+niche50	Cartilage primordium	Meninges	2141170
+niche50	Cartilage primordium	Mucosal epithelium	1847558
+niche50	Cartilage primordium	Muscle	5630479
+niche50	Cartilage primordium	Smooth muscle	137593
+niche50	Cartilage primordium	Spinal cord	105685
+niche50	Cartilage primordium	Submandibular gland	947434
+niche50	Cartilage primordium	Sympathetic nerve	21192
+niche50	Choroid plexus	Connective tissue	118613
+niche50	Choroid plexus	Dorsal root ganglion	76982
+niche50	Choroid plexus	Epidermis	17736
+niche50	Choroid plexus	GI tract	55516
+niche50	Choroid plexus	Heart	3359
+niche50	Choroid plexus	Inner ear	96846
+niche50	Choroid plexus	Jaw and tooth	11996
+niche50	Choroid plexus	Kidney	446709
+niche50	Choroid plexus	Liver	36944
+niche50	Choroid plexus	Lung	798048
+niche50	Choroid plexus	Meninges	147621
+niche50	Choroid plexus	Mucosal epithelium	118905
+niche50	Choroid plexus	Muscle	196605
+niche50	Choroid plexus	Smooth muscle	6587
+niche50	Choroid plexus	Spinal cord	58941
+niche50	Choroid plexus	Submandibular gland	27577
+niche50	Choroid plexus	Sympathetic nerve	142784
+niche50	Connective tissue	Dorsal root ganglion	276921
+niche50	Connective tissue	Epidermis	4023126
+niche50	Connective tissue	GI tract	372820
+niche50	Connective tissue	Heart	210945
+niche50	Connective tissue	Inner ear	144057
+niche50	Connective tissue	Jaw and tooth	2094118
+niche50	Connective tissue	Kidney	848285
+niche50	Connective tissue	Liver	277674
+niche50	Connective tissue	Lung	1467546
+niche50	Connective tissue	Meninges	4552918
+niche50	Connective tissue	Mucosal epithelium	2205973
+niche50	Connective tissue	Muscle	6950655
+niche50	Connective tissue	Smooth muscle	234838
+niche50	Connective tissue	Spinal cord	289501
+niche50	Connective tissue	Submandibular gland	1530145
+niche50	Connective tissue	Sympathetic nerve	32117
+niche50	Dorsal root ganglion	Epidermis	67173
+niche50	Dorsal root ganglion	GI tract	39848
+niche50	Dorsal root ganglion	Heart	4307
+niche50	Dorsal root ganglion	Inner ear	12006
+niche50	Dorsal root ganglion	Jaw and tooth	37564
+niche50	Dorsal root ganglion	Kidney	30659
+niche50	Dorsal root ganglion	Liver	13755
+niche50	Dorsal root ganglion	Lung	67187
+niche50	Dorsal root ganglion	Meninges	453999
+niche50	Dorsal root ganglion	Mucosal epithelium	143354
+niche50	Dorsal root ganglion	Muscle	573782
+niche50	Dorsal root ganglion	Smooth muscle	10223
+niche50	Dorsal root ganglion	Spinal cord	1433905
+niche50	Dorsal root ganglion	Submandibular gland	89919
+niche50	Dorsal root ganglion	Sympathetic nerve	504866
+niche50	Epidermis	GI tract	133820
+niche50	Epidermis	Heart	729207
+niche50	Epidermis	Inner ear	30289
+niche50	Epidermis	Jaw and tooth	273524
+niche50	Epidermis	Kidney	84485
+niche50	Epidermis	Liver	473189
+niche50	Epidermis	Lung	177266
+niche50	Epidermis	Meninges	1504536
+niche50	Epidermis	Mucosal epithelium	500583
+niche50	Epidermis	Muscle	1150352
+niche50	Epidermis	Smooth muscle	275974
+niche50	Epidermis	Spinal cord	249065
+niche50	Epidermis	Submandibular gland	988727
+niche50	Epidermis	Sympathetic nerve	13995
+niche50	GI tract	Heart	12100
+niche50	GI tract	Inner ear	61033
+niche50	GI tract	Jaw and tooth	45898
+niche50	GI tract	Kidney	289459
+niche50	GI tract	Liver	1602423
+niche50	GI tract	Lung	514056
+niche50	GI tract	Meninges	151716
+niche50	GI tract	Mucosal epithelium	226700
+niche50	GI tract	Muscle	762847
+niche50	GI tract	Smooth muscle	17244
+niche50	GI tract	Spinal cord	26614
+niche50	GI tract	Submandibular gland	90200
+niche50	GI tract	Sympathetic nerve	6265
+niche50	Heart	Inner ear	8261
+niche50	Heart	Jaw and tooth	16160
+niche50	Heart	Kidney	1399
+niche50	Heart	Liver	2344929
+niche50	Heart	Lung	4707
+niche50	Heart	Meninges	271258
+niche50	Heart	Mucosal epithelium	57453
+niche50	Heart	Muscle	130259
+niche50	Heart	Smooth muscle	30540
+niche50	Heart	Spinal cord	2354183
+niche50	Heart	Submandibular gland	32214
+niche50	Heart	Sympathetic nerve	10758
+niche50	Inner ear	Jaw and tooth	17291
+niche50	Inner ear	Kidney	494497
+niche50	Inner ear	Liver	24586
+niche50	Inner ear	Lung	878460
+niche50	Inner ear	Meninges	67672
+niche50	Inner ear	Mucosal epithelium	111266
+niche50	Inner ear	Muscle	225112
+niche50	Inner ear	Smooth muscle	7865
+niche50	Inner ear	Spinal cord	8391
+niche50	Inner ear	Submandibular gland	19996
+niche50	Inner ear	Sympathetic nerve	2507
+niche50	Jaw and tooth	Kidney	180124
+niche50	Jaw and tooth	Liver	9393
+niche50	Jaw and tooth	Lung	227890
+niche50	Jaw and tooth	Meninges	1816907
+niche50	Jaw and tooth	Mucosal epithelium	771096
+niche50	Jaw and tooth	Muscle	1088522
+niche50	Jaw and tooth	Smooth muscle	39653
+niche50	Jaw and tooth	Spinal cord	48031
+niche50	Jaw and tooth	Submandibular gland	496796
+niche50	Jaw and tooth	Sympathetic nerve	3390
+niche50	Kidney	Liver	146853
+niche50	Kidney	Lung	4333804
+niche50	Kidney	Meninges	496718
+niche50	Kidney	Mucosal epithelium	479336
+niche50	Kidney	Muscle	925386
+niche50	Kidney	Smooth muscle	38867
+niche50	Kidney	Spinal cord	3537
+niche50	Kidney	Submandibular gland	117606
+niche50	Kidney	Sympathetic nerve	6126
+niche50	Liver	Lung	178534
+niche50	Liver	Meninges	73116
+niche50	Liver	Mucosal epithelium	86420
+niche50	Liver	Muscle	686882
+niche50	Liver	Smooth muscle	89123
+niche50	Liver	Spinal cord	386443
+niche50	Liver	Submandibular gland	59329
+niche50	Liver	Sympathetic nerve	3784
+niche50	Lung	Meninges	824812
+niche50	Lung	Mucosal epithelium	876604
+niche50	Lung	Muscle	1761886
+niche50	Lung	Smooth muscle	71683
+niche50	Lung	Spinal cord	20101
+niche50	Lung	Submandibular gland	233993
+niche50	Lung	Sympathetic nerve	12915
+niche50	Meninges	Mucosal epithelium	763972
+niche50	Meninges	Muscle	1772028
+niche50	Meninges	Smooth muscle	107130
+niche50	Meninges	Spinal cord	1119498
+niche50	Meninges	Submandibular gland	1011165
+niche50	Meninges	Sympathetic nerve	70502
+niche50	Mucosal epithelium	Muscle	4797557
+niche50	Mucosal epithelium	Smooth muscle	73515
+niche50	Mucosal epithelium	Spinal cord	34971
+niche50	Mucosal epithelium	Submandibular gland	683556
+niche50	Mucosal epithelium	Sympathetic nerve	25841
+niche50	Muscle	Smooth muscle	265273
+niche50	Muscle	Spinal cord	128052
+niche50	Muscle	Submandibular gland	2033063
+niche50	Muscle	Sympathetic nerve	86621
+niche50	Smooth muscle	Spinal cord	16642
+niche50	Smooth muscle	Submandibular gland	84129
+niche50	Smooth muscle	Sympathetic nerve	2102
+niche50	Spinal cord	Submandibular gland	100459
+niche50	Spinal cord	Sympathetic nerve	267255
+niche50	Submandibular gland	Sympathetic nerve	16725
+niche100	Adipose tissue	Adrenal gland	194
+niche100	Adipose tissue	Bone	12197180
+niche100	Adipose tissue	Brain	270244
+niche100	Adipose tissue	Cartilage	20582607
+niche100	Adipose tissue	Cartilage primordium	21567596
+niche100	Adipose tissue	Choroid plexus	54126
+niche100	Adipose tissue	Connective tissue	30664457
+niche100	Adipose tissue	Dorsal root ganglion	823141
+niche100	Adipose tissue	Epidermis	16848874
+niche100	Adipose tissue	GI tract	362940
+niche100	Adipose tissue	Heart	437364
+niche100	Adipose tissue	Inner ear	609543
+niche100	Adipose tissue	Jaw and tooth	8929874
+niche100	Adipose tissue	Kidney	956174
+niche100	Adipose tissue	Liver	109761
+niche100	Adipose tissue	Lung	2701405
+niche100	Adipose tissue	Meninges	10903207
+niche100	Adipose tissue	Mucosal epithelium	13071202
+niche100	Adipose tissue	Muscle	35741149
+niche100	Adipose tissue	Smooth muscle	932764
+niche100	Adipose tissue	Spinal cord	211118
+niche100	Adipose tissue	Submandibular gland	7571803
+niche100	Adipose tissue	Sympathetic nerve	294496
+niche100	Adrenal gland	Bone	970
+niche100	Adrenal gland	Brain	194
+niche100	Adrenal gland	Cartilage	0
+niche100	Adrenal gland	Cartilage primordium	582
+niche100	Adrenal gland	Choroid plexus	388
+niche100	Adrenal gland	Connective tissue	63438
+niche100	Adrenal gland	Dorsal root ganglion	0
+niche100	Adrenal gland	Epidermis	1358
+niche100	Adrenal gland	GI tract	205834
+niche100	Adrenal gland	Heart	194
+niche100	Adrenal gland	Inner ear	776
+niche100	Adrenal gland	Jaw and tooth	194
+niche100	Adrenal gland	Kidney	29682
+niche100	Adrenal gland	Liver	2701838
+niche100	Adrenal gland	Lung	27548
+niche100	Adrenal gland	Meninges	0
+niche100	Adrenal gland	Mucosal epithelium	0
+niche100	Adrenal gland	Muscle	76242
+niche100	Adrenal gland	Smooth muscle	11058
+niche100	Adrenal gland	Spinal cord	0
+niche100	Adrenal gland	Submandibular gland	1746
+niche100	Adrenal gland	Sympathetic nerve	0
+niche100	Bone	Brain	542815
+niche100	Bone	Cartilage	17363503
+niche100	Bone	Cartilage primordium	18192350
+niche100	Bone	Choroid plexus	52210
+niche100	Bone	Connective tissue	25884032
+niche100	Bone	Dorsal root ganglion	735257
+niche100	Bone	Epidermis	14316278
+niche100	Bone	GI tract	313159
+niche100	Bone	Heart	368960
+niche100	Bone	Inner ear	515062
+niche100	Bone	Jaw and tooth	7532680
+niche100	Bone	Kidney	804365
+niche100	Bone	Liver	154341
+niche100	Bone	Lung	2274248
+niche100	Bone	Meninges	9279424
+niche100	Bone	Mucosal epithelium	11024167
+niche100	Bone	Muscle	30142669
+niche100	Bone	Smooth muscle	791913
+niche100	Bone	Spinal cord	277439
+niche100	Bone	Submandibular gland	6385285
+niche100	Bone	Sympathetic nerve	259614
+niche100	Brain	Cartilage	1613017
+niche100	Brain	Cartilage primordium	1320568
+niche100	Brain	Choroid plexus	8775153
+niche100	Brain	Connective tissue	639828
+niche100	Brain	Dorsal root ganglion	25634730
+niche100	Brain	Epidermis	274087
+niche100	Brain	GI tract	20977
+niche100	Brain	Heart	90907
+niche100	Brain	Inner ear	89635
+niche100	Brain	Jaw and tooth	309053
+niche100	Brain	Kidney	32466
+niche100	Brain	Liver	15737
+niche100	Brain	Lung	42627
+niche100	Brain	Meninges	52314971
+niche100	Brain	Mucosal epithelium	220336
+niche100	Brain	Muscle	802300
+niche100	Brain	Smooth muscle	15162
+niche100	Brain	Spinal cord	60963599
+niche100	Brain	Submandibular gland	175473
+niche100	Brain	Sympathetic nerve	7075125
+niche100	Cartilage	Cartilage primordium	30700208
+niche100	Cartilage	Choroid plexus	102634
+niche100	Cartilage	Connective tissue	43647766
+niche100	Cartilage	Dorsal root ganglion	1331942
+niche100	Cartilage	Epidermis	24018456
+niche100	Cartilage	GI tract	516020
+niche100	Cartilage	Heart	622932
+niche100	Cartilage	Inner ear	867505
+niche100	Cartilage	Jaw and tooth	12709795
+niche100	Cartilage	Kidney	1354885
+niche100	Cartilage	Liver	137847
+niche100	Cartilage	Lung	3834646
+niche100	Cartilage	Meninges	15843408
+niche100	Cartilage	Mucosal epithelium	18602083
+niche100	Cartilage	Muscle	50864001
+niche100	Cartilage	Smooth muscle	1329261
+niche100	Cartilage	Spinal cord	683017
+niche100	Cartilage	Submandibular gland	10775663
+niche100	Cartilage	Sympathetic nerve	463234
+niche100	Cartilage primordium	Choroid plexus	99844
+niche100	Cartilage primordium	Connective tissue	45738033
+niche100	Cartilage primordium	Dorsal root ganglion	1347369
+niche100	Cartilage primordium	Epidermis	25174848
+niche100	Cartilage primordium	GI tract	544069
+niche100	Cartilage primordium	Heart	652588
+niche100	Cartilage primordium	Inner ear	909237
+niche100	Cartilage primordium	Jaw and tooth	13317861
+niche100	Cartilage primordium	Kidney	1421830
+niche100	Cartilage primordium	Liver	186480
+niche100	Cartilage primordium	Lung	4021359
+niche100	Cartilage primordium	Meninges	16503383
+niche100	Cartilage primordium	Mucosal epithelium	19492386
+niche100	Cartilage primordium	Muscle	53298579
+niche100	Cartilage primordium	Smooth muscle	1393373
+niche100	Cartilage primordium	Spinal cord	600847
+niche100	Cartilage primordium	Submandibular gland	11291274
+niche100	Cartilage primordium	Sympathetic nerve	472117
+niche100	Choroid plexus	Connective tissue	116776
+niche100	Choroid plexus	Dorsal root ganglion	537374
+niche100	Choroid plexus	Epidermis	61964
+niche100	Choroid plexus	GI tract	3794
+niche100	Choroid plexus	Heart	3364
+niche100	Choroid plexus	Inner ear	8487
+niche100	Choroid plexus	Jaw and tooth	36384
+niche100	Choroid plexus	Kidney	9019
+niche100	Choroid plexus	Liver	28214
+niche100	Choroid plexus	Lung	16014
+niche100	Choroid plexus	Meninges	1128923
+niche100	Choroid plexus	Mucosal epithelium	48418
+niche100	Choroid plexus	Muscle	137380
+niche100	Choroid plexus	Smooth muscle	3544
+niche100	Choroid plexus	Spinal cord	1272096
+niche100	Choroid plexus	Submandibular gland	29066
+niche100	Choroid plexus	Sympathetic nerve	148638
+niche100	Connective tissue	Dorsal root ganglion	1753502
+niche100	Connective tissue	Epidermis	36284119
+niche100	Connective tissue	GI tract	1128599
+niche100	Connective tissue	Heart	927523
+niche100	Connective tissue	Inner ear	1304261
+niche100	Connective tissue	Jaw and tooth	18941426
+niche100	Connective tissue	Kidney	2102688
+niche100	Connective tissue	Liver	4777836
+niche100	Connective tissue	Lung	5815773
+niche100	Connective tissue	Meninges	23137633
+niche100	Connective tissue	Mucosal epithelium	27717331
+niche100	Connective tissue	Muscle	75896991
+niche100	Connective tissue	Smooth muscle	2022503
+niche100	Connective tissue	Spinal cord	475968
+niche100	Connective tissue	Submandibular gland	16054492
+niche100	Connective tissue	Sympathetic nerve	627379
+niche100	Dorsal root ganglion	Epidermis	951375
+niche100	Dorsal root ganglion	GI tract	22305
+niche100	Dorsal root ganglion	Heart	35705
+niche100	Dorsal root ganglion	Inner ear	44078
+niche100	Dorsal root ganglion	Jaw and tooth	526786
+niche100	Dorsal root ganglion	Kidney	59084
+niche100	Dorsal root ganglion	Liver	5385
+niche100	Dorsal root ganglion	Lung	158038
+niche100	Dorsal root ganglion	Meninges	7430682
+niche100	Dorsal root ganglion	Mucosal epithelium	740793
+niche100	Dorsal root ganglion	Muscle	2051738
+niche100	Dorsal root ganglion	Smooth muscle	52675
+niche100	Dorsal root ganglion	Spinal cord	7979000
+niche100	Dorsal root ganglion	Submandibular gland	435391
+niche100	Dorsal root ganglion	Sympathetic nerve	940805
+niche100	Epidermis	GI tract	501590
+niche100	Epidermis	Heart	512483
+niche100	Epidermis	Inner ear	744064
+niche100	Epidermis	Jaw and tooth	10444819
+niche100	Epidermis	Kidney	1109037
+niche100	Epidermis	Liver	314506
+niche100	Epidermis	Lung	3135610
+niche100	Epidermis	Meninges	12707521
+niche100	Epidermis	Mucosal epithelium	15248193
+niche100	Epidermis	Muscle	41592333
+niche100	Epidermis	Smooth muscle	1223520
+niche100	Epidermis	Spinal cord	273001
+niche100	Epidermis	Submandibular gland	8810238
+niche100	Epidermis	Sympathetic nerve	340727
+niche100	GI tract	Heart	11992
+niche100	GI tract	Inner ear	26952
+niche100	GI tract	Jaw and tooth	225584
+niche100	GI tract	Kidney	229927
+niche100	GI tract	Liver	14781817
+niche100	GI tract	Lung	290690
+niche100	GI tract	Meninges	276689
+niche100	GI tract	Mucosal epithelium	327605
+niche100	GI tract	Muscle	1310611
+niche100	GI tract	Smooth muscle	87235
+niche100	GI tract	Spinal cord	10369
+niche100	GI tract	Submandibular gland	198773
+niche100	GI tract	Sympathetic nerve	9070
+niche100	Heart	Inner ear	18434
+niche100	Heart	Jaw and tooth	270093
+niche100	Heart	Kidney	28909
+niche100	Heart	Liver	16802
+niche100	Heart	Lung	81562
+niche100	Heart	Meninges	355305
+niche100	Heart	Mucosal epithelium	395261
+niche100	Heart	Muscle	1081265
+niche100	Heart	Smooth muscle	28232
+niche100	Heart	Spinal cord	35705
+niche100	Heart	Submandibular gland	228998
+niche100	Heart	Sympathetic nerve	19087
+niche100	Inner ear	Jaw and tooth	377208
+niche100	Inner ear	Kidney	503169
+niche100	Inner ear	Liver	62330
+niche100	Inner ear	Lung	881845
+niche100	Inner ear	Meninges	477547
+niche100	Inner ear	Mucosal epithelium	551464
+niche100	Inner ear	Muscle	1513035
+niche100	Inner ear	Smooth muscle	41129
+niche100	Inner ear	Spinal cord	30615
+niche100	Inner ear	Submandibular gland	319408
+niche100	Inner ear	Sympathetic nerve	28045
+niche100	Jaw and tooth	Kidney	592453
+niche100	Jaw and tooth	Liver	74626
+niche100	Jaw and tooth	Lung	1671285
+niche100	Jaw and tooth	Meninges	6770003
+niche100	Jaw and tooth	Mucosal epithelium	8070836
+niche100	Jaw and tooth	Muscle	22067252
+niche100	Jaw and tooth	Smooth muscle	577909
+niche100	Jaw and tooth	Spinal cord	175144
+niche100	Jaw and tooth	Submandibular gland	4674934
+niche100	Jaw and tooth	Sympathetic nerve	187006
+niche100	Kidney	Liver	2145903
+niche100	Kidney	Lung	5295295
+niche100	Kidney	Meninges	721497
+niche100	Kidney	Mucosal epithelium	866282
+niche100	Kidney	Muscle	2460456
+niche100	Kidney	Smooth muscle	70052
+niche100	Kidney	Spinal cord	17379
+niche100	Kidney	Submandibular gland	504387
+niche100	Kidney	Sympathetic nerve	107355
+niche100	Liver	Lung	2009941
+niche100	Liver	Meninges	72845
+niche100	Liver	Mucosal epithelium	87371
+niche100	Liver	Muscle	5708530
+niche100	Liver	Smooth muscle	804986
+niche100	Liver	Spinal cord	2850
+niche100	Liver	Submandibular gland	175133
+niche100	Liver	Sympathetic nerve	2175
+niche100	Lung	Meninges	2030641
+niche100	Lung	Mucosal epithelium	2445055
+niche100	Lung	Muscle	6793953
+niche100	Lung	Smooth muscle	181635
+niche100	Lung	Spinal cord	36841
+niche100	Lung	Submandibular gland	1419633
+niche100	Lung	Sympathetic nerve	199966
+niche100	Meninges	Mucosal epithelium	9847756
+niche100	Meninges	Muscle	26979249
+niche100	Meninges	Smooth muscle	703300
+niche100	Meninges	Spinal cord	16363764
+niche100	Meninges	Submandibular gland	5717123
+niche100	Meninges	Sympathetic nerve	2101200
+niche100	Mucosal epithelium	Muscle	32301105
+niche100	Mucosal epithelium	Smooth muscle	843928
+niche100	Mucosal epithelium	Spinal cord	183653
+niche100	Mucosal epithelium	Submandibular gland	6843083
+niche100	Mucosal epithelium	Sympathetic nerve	265354
+niche100	Muscle	Smooth muscle	2325073
+niche100	Muscle	Spinal cord	562764
+niche100	Muscle	Submandibular gland	18715110
+niche100	Muscle	Sympathetic nerve	733681
+niche100	Smooth muscle	Spinal cord	14765
+niche100	Smooth muscle	Submandibular gland	488308
+niche100	Smooth muscle	Sympathetic nerve	18865
+niche100	Spinal cord	Submandibular gland	120948
+niche100	Spinal cord	Sympathetic nerve	2202776
+niche100	Submandibular gland	Sympathetic nerve	155477
+Novae	Adipose tissue	Adrenal gland	0
+Novae	Adipose tissue	Bone	376549
+Novae	Adipose tissue	Brain	2765
+Novae	Adipose tissue	Cartilage	4377949
+Novae	Adipose tissue	Cartilage primordium	6238286
+Novae	Adipose tissue	Choroid plexus	3656
+Novae	Adipose tissue	Connective tissue	5441413
+Novae	Adipose tissue	Dorsal root ganglion	4902
+Novae	Adipose tissue	Epidermis	2122856
+Novae	Adipose tissue	GI tract	17484
+Novae	Adipose tissue	Heart	41398
+Novae	Adipose tissue	Inner ear	13617
+Novae	Adipose tissue	Jaw and tooth	2137867
+Novae	Adipose tissue	Kidney	632708
+Novae	Adipose tissue	Liver	292
+Novae	Adipose tissue	Lung	1169188
+Novae	Adipose tissue	Meninges	1774596
+Novae	Adipose tissue	Mucosal epithelium	550299
+Novae	Adipose tissue	Muscle	2764263
+Novae	Adipose tissue	Smooth muscle	2238
+Novae	Adipose tissue	Spinal cord	19777
+Novae	Adipose tissue	Submandibular gland	1358817
+Novae	Adipose tissue	Sympathetic nerve	1003
+Novae	Adrenal gland	Bone	0
+Novae	Adrenal gland	Brain	0
+Novae	Adrenal gland	Cartilage	0
+Novae	Adrenal gland	Cartilage primordium	0
+Novae	Adrenal gland	Choroid plexus	0
+Novae	Adrenal gland	Connective tissue	582
+Novae	Adrenal gland	Dorsal root ganglion	0
+Novae	Adrenal gland	Epidermis	194
+Novae	Adrenal gland	GI tract	1358
+Novae	Adrenal gland	Heart	0
+Novae	Adrenal gland	Inner ear	0
+Novae	Adrenal gland	Jaw and tooth	0
+Novae	Adrenal gland	Kidney	5820
+Novae	Adrenal gland	Liver	970
+Novae	Adrenal gland	Lung	970
+Novae	Adrenal gland	Meninges	0
+Novae	Adrenal gland	Mucosal epithelium	0
+Novae	Adrenal gland	Muscle	0
+Novae	Adrenal gland	Smooth muscle	0
+Novae	Adrenal gland	Spinal cord	0
+Novae	Adrenal gland	Submandibular gland	388
+Novae	Adrenal gland	Sympathetic nerve	0
+Novae	Bone	Brain	38202
+Novae	Bone	Cartilage	2850860
+Novae	Bone	Cartilage primordium	884198
+Novae	Bone	Choroid plexus	381
+Novae	Bone	Connective tissue	2157146
+Novae	Bone	Dorsal root ganglion	23967
+Novae	Bone	Epidermis	112786
+Novae	Bone	GI tract	39062
+Novae	Bone	Heart	637655
+Novae	Bone	Inner ear	1911
+Novae	Bone	Jaw and tooth	361758
+Novae	Bone	Kidney	66310
+Novae	Bone	Liver	22756
+Novae	Bone	Lung	140405
+Novae	Bone	Meninges	247399
+Novae	Bone	Mucosal epithelium	203370
+Novae	Bone	Muscle	193339
+Novae	Bone	Smooth muscle	838
+Novae	Bone	Spinal cord	42579
+Novae	Bone	Submandibular gland	47180
+Novae	Bone	Sympathetic nerve	12263
+Novae	Brain	Cartilage	44105
+Novae	Brain	Cartilage primordium	6253
+Novae	Brain	Choroid plexus	4146683
+Novae	Brain	Connective tissue	8242
+Novae	Brain	Dorsal root ganglion	132248
+Novae	Brain	Epidermis	11744
+Novae	Brain	GI tract	432
+Novae	Brain	Heart	18
+Novae	Brain	Inner ear	38870
+Novae	Brain	Jaw and tooth	13927
+Novae	Brain	Kidney	23781
+Novae	Brain	Liver	7
+Novae	Brain	Lung	90567
+Novae	Brain	Meninges	6325632
+Novae	Brain	Mucosal epithelium	1487
+Novae	Brain	Muscle	255
+Novae	Brain	Smooth muscle	12
+Novae	Brain	Spinal cord	24981909
+Novae	Brain	Submandibular gland	20480
+Novae	Brain	Sympathetic nerve	120856
+Novae	Cartilage	Cartilage primordium	12233520
+Novae	Cartilage	Choroid plexus	2090
+Novae	Cartilage	Connective tissue	4700787
+Novae	Cartilage	Dorsal root ganglion	245861
+Novae	Cartilage	Epidermis	822921
+Novae	Cartilage	GI tract	13340
+Novae	Cartilage	Heart	138384
+Novae	Cartilage	Inner ear	15896
+Novae	Cartilage	Jaw and tooth	4847968
+Novae	Cartilage	Kidney	270469
+Novae	Cartilage	Liver	111
+Novae	Cartilage	Lung	921504
+Novae	Cartilage	Meninges	2792791
+Novae	Cartilage	Mucosal epithelium	1734860
+Novae	Cartilage	Muscle	913812
+Novae	Cartilage	Smooth muscle	834
+Novae	Cartilage	Spinal cord	81565
+Novae	Cartilage	Submandibular gland	457268
+Novae	Cartilage	Sympathetic nerve	72869
+Novae	Cartilage primordium	Choroid plexus	563
+Novae	Cartilage primordium	Connective tissue	6022720
+Novae	Cartilage primordium	Dorsal root ganglion	46237
+Novae	Cartilage primordium	Epidermis	144308
+Novae	Cartilage primordium	GI tract	867
+Novae	Cartilage primordium	Heart	379
+Novae	Cartilage primordium	Inner ear	15336
+Novae	Cartilage primordium	Jaw and tooth	4834411
+Novae	Cartilage primordium	Kidney	151805
+Novae	Cartilage primordium	Liver	11
+Novae	Cartilage primordium	Lung	664728
+Novae	Cartilage primordium	Meninges	3086625
+Novae	Cartilage primordium	Mucosal epithelium	2014349
+Novae	Cartilage primordium	Muscle	2110106
+Novae	Cartilage primordium	Smooth muscle	114
+Novae	Cartilage primordium	Spinal cord	42281
+Novae	Cartilage primordium	Submandibular gland	1169178
+Novae	Cartilage primordium	Sympathetic nerve	13049
+Novae	Choroid plexus	Connective tissue	4034
+Novae	Choroid plexus	Dorsal root ganglion	95
+Novae	Choroid plexus	Epidermis	1344
+Novae	Choroid plexus	GI tract	780
+Novae	Choroid plexus	Heart	0
+Novae	Choroid plexus	Inner ear	154880
+Novae	Choroid plexus	Jaw and tooth	503
+Novae	Choroid plexus	Kidney	28183
+Novae	Choroid plexus	Liver	13
+Novae	Choroid plexus	Lung	44966
+Novae	Choroid plexus	Meninges	294994
+Novae	Choroid plexus	Mucosal epithelium	12666
+Novae	Choroid plexus	Muscle	0
+Novae	Choroid plexus	Smooth muscle	0
+Novae	Choroid plexus	Spinal cord	15965
+Novae	Choroid plexus	Submandibular gland	2660
+Novae	Choroid plexus	Sympathetic nerve	164
+Novae	Connective tissue	Dorsal root ganglion	16520
+Novae	Connective tissue	Epidermis	9788567
+Novae	Connective tissue	GI tract	59602
+Novae	Connective tissue	Heart	104164
+Novae	Connective tissue	Inner ear	16291
+Novae	Connective tissue	Jaw and tooth	2118913
+Novae	Connective tissue	Kidney	681748
+Novae	Connective tissue	Liver	147470
+Novae	Connective tissue	Lung	1229431
+Novae	Connective tissue	Meninges	2194282
+Novae	Connective tissue	Mucosal epithelium	1621082
+Novae	Connective tissue	Muscle	16287037
+Novae	Connective tissue	Smooth muscle	19793
+Novae	Connective tissue	Spinal cord	19871
+Novae	Connective tissue	Submandibular gland	2045429
+Novae	Connective tissue	Sympathetic nerve	6075
+Novae	Dorsal root ganglion	Epidermis	59
+Novae	Dorsal root ganglion	GI tract	132
+Novae	Dorsal root ganglion	Heart	18
+Novae	Dorsal root ganglion	Inner ear	40475
+Novae	Dorsal root ganglion	Jaw and tooth	33804
+Novae	Dorsal root ganglion	Kidney	4099
+Novae	Dorsal root ganglion	Liver	2
+Novae	Dorsal root ganglion	Lung	6989
+Novae	Dorsal root ganglion	Meninges	526993
+Novae	Dorsal root ganglion	Mucosal epithelium	3670
+Novae	Dorsal root ganglion	Muscle	24412
+Novae	Dorsal root ganglion	Smooth muscle	0
+Novae	Dorsal root ganglion	Spinal cord	60357
+Novae	Dorsal root ganglion	Submandibular gland	2415
+Novae	Dorsal root ganglion	Sympathetic nerve	1207077
+Novae	Epidermis	GI tract	168516
+Novae	Epidermis	Heart	218
+Novae	Epidermis	Inner ear	176
+Novae	Epidermis	Jaw and tooth	57435
+Novae	Epidermis	Kidney	12805
+Novae	Epidermis	Liver	81835
+Novae	Epidermis	Lung	52015
+Novae	Epidermis	Meninges	2353754
+Novae	Epidermis	Mucosal epithelium	1683847
+Novae	Epidermis	Muscle	233246
+Novae	Epidermis	Smooth muscle	96811
+Novae	Epidermis	Spinal cord	79
+Novae	Epidermis	Submandibular gland	309194
+Novae	Epidermis	Sympathetic nerve	45
+Novae	GI tract	Heart	37367
+Novae	GI tract	Inner ear	1980
+Novae	GI tract	Jaw and tooth	2490
+Novae	GI tract	Kidney	144918
+Novae	GI tract	Liver	894052
+Novae	GI tract	Lung	410911
+Novae	GI tract	Meninges	6259
+Novae	GI tract	Mucosal epithelium	1832
+Novae	GI tract	Muscle	3015
+Novae	GI tract	Smooth muscle	377377
+Novae	GI tract	Spinal cord	0
+Novae	GI tract	Submandibular gland	12487
+Novae	GI tract	Sympathetic nerve	84
+Novae	Heart	Inner ear	0
+Novae	Heart	Jaw and tooth	468
+Novae	Heart	Kidney	211
+Novae	Heart	Liver	18686
+Novae	Heart	Lung	3920
+Novae	Heart	Meninges	195
+Novae	Heart	Mucosal epithelium	612
+Novae	Heart	Muscle	80842
+Novae	Heart	Smooth muscle	0
+Novae	Heart	Spinal cord	0
+Novae	Heart	Submandibular gland	39403
+Novae	Heart	Sympathetic nerve	36
+Novae	Inner ear	Jaw and tooth	5125
+Novae	Inner ear	Kidney	67880
+Novae	Inner ear	Liver	33
+Novae	Inner ear	Lung	110258
+Novae	Inner ear	Meninges	22222
+Novae	Inner ear	Mucosal epithelium	18260
+Novae	Inner ear	Muscle	1973
+Novae	Inner ear	Smooth muscle	0
+Novae	Inner ear	Spinal cord	6782
+Novae	Inner ear	Submandibular gland	2265
+Novae	Inner ear	Sympathetic nerve	12026
+Novae	Jaw and tooth	Kidney	59962
+Novae	Jaw and tooth	Liver	87
+Novae	Jaw and tooth	Lung	265633
+Novae	Jaw and tooth	Meninges	1111044
+Novae	Jaw and tooth	Mucosal epithelium	1196624
+Novae	Jaw and tooth	Muscle	909896
+Novae	Jaw and tooth	Smooth muscle	784
+Novae	Jaw and tooth	Spinal cord	29062
+Novae	Jaw and tooth	Submandibular gland	387776
+Novae	Jaw and tooth	Sympathetic nerve	9759
+Novae	Kidney	Liver	198023
+Novae	Kidney	Lung	6437109
+Novae	Kidney	Meninges	238715
+Novae	Kidney	Mucosal epithelium	83507
+Novae	Kidney	Muscle	79964
+Novae	Kidney	Smooth muscle	8671
+Novae	Kidney	Spinal cord	11591
+Novae	Kidney	Submandibular gland	106367
+Novae	Kidney	Sympathetic nerve	2128
+Novae	Liver	Lung	12124
+Novae	Liver	Meninges	15095
+Novae	Liver	Mucosal epithelium	27
+Novae	Liver	Muscle	37829
+Novae	Liver	Smooth muscle	15457
+Novae	Liver	Spinal cord	0
+Novae	Liver	Submandibular gland	17515
+Novae	Liver	Sympathetic nerve	1
+Novae	Lung	Meninges	468651
+Novae	Lung	Mucosal epithelium	186545
+Novae	Lung	Muscle	110784
+Novae	Lung	Smooth muscle	81432
+Novae	Lung	Spinal cord	19352
+Novae	Lung	Submandibular gland	184318
+Novae	Lung	Sympathetic nerve	3375
+Novae	Meninges	Mucosal epithelium	379863
+Novae	Meninges	Muscle	634777
+Novae	Meninges	Smooth muscle	2484
+Novae	Meninges	Spinal cord	5678714
+Novae	Meninges	Submandibular gland	376208
+Novae	Meninges	Sympathetic nerve	206748
+Novae	Mucosal epithelium	Muscle	759028
+Novae	Mucosal epithelium	Smooth muscle	1740
+Novae	Mucosal epithelium	Spinal cord	2542
+Novae	Mucosal epithelium	Submandibular gland	115086
+Novae	Mucosal epithelium	Sympathetic nerve	2135
+Novae	Muscle	Smooth muscle	240
+Novae	Muscle	Spinal cord	7054
+Novae	Muscle	Submandibular gland	4228966
+Novae	Muscle	Sympathetic nerve	7304
+Novae	Smooth muscle	Spinal cord	0
+Novae	Smooth muscle	Submandibular gland	3405
+Novae	Smooth muscle	Sympathetic nerve	0
+Novae	Spinal cord	Submandibular gland	26414
+Novae	Spinal cord	Sympathetic nerve	74589
+Novae	Submandibular gland	Sympathetic nerve	906
+TERRA	Adipose tissue	Adrenal gland	17401
+TERRA	Adipose tissue	Bone	50715
+TERRA	Adipose tissue	Brain	149
+TERRA	Adipose tissue	Cartilage	1115827
+TERRA	Adipose tissue	Cartilage primordium	3641716
+TERRA	Adipose tissue	Choroid plexus	241
+TERRA	Adipose tissue	Connective tissue	5069239
+TERRA	Adipose tissue	Dorsal root ganglion	4842
+TERRA	Adipose tissue	Epidermis	1113409
+TERRA	Adipose tissue	GI tract	109495
+TERRA	Adipose tissue	Heart	0
+TERRA	Adipose tissue	Inner ear	860
+TERRA	Adipose tissue	Jaw and tooth	4597623
+TERRA	Adipose tissue	Kidney	215095
+TERRA	Adipose tissue	Liver	54708
+TERRA	Adipose tissue	Lung	364832
+TERRA	Adipose tissue	Meninges	269135
+TERRA	Adipose tissue	Mucosal epithelium	1330156
+TERRA	Adipose tissue	Muscle	2909923
+TERRA	Adipose tissue	Smooth muscle	9126
+TERRA	Adipose tissue	Spinal cord	304
+TERRA	Adipose tissue	Submandibular gland	923010
+TERRA	Adipose tissue	Sympathetic nerve	4056
+TERRA	Adrenal gland	Bone	1163
+TERRA	Adrenal gland	Brain	0
+TERRA	Adrenal gland	Cartilage	2685
+TERRA	Adrenal gland	Cartilage primordium	1198
+TERRA	Adrenal gland	Choroid plexus	386
+TERRA	Adrenal gland	Connective tissue	11013
+TERRA	Adrenal gland	Dorsal root ganglion	386
+TERRA	Adrenal gland	Epidermis	1
+TERRA	Adrenal gland	GI tract	221564
+TERRA	Adrenal gland	Heart	0
+TERRA	Adrenal gland	Inner ear	1544
+TERRA	Adrenal gland	Jaw and tooth	3153
+TERRA	Adrenal gland	Kidney	404728
+TERRA	Adrenal gland	Liver	104992
+TERRA	Adrenal gland	Lung	701946
+TERRA	Adrenal gland	Meninges	443
+TERRA	Adrenal gland	Mucosal epithelium	9760
+TERRA	Adrenal gland	Muscle	772
+TERRA	Adrenal gland	Smooth muscle	1351
+TERRA	Adrenal gland	Spinal cord	0
+TERRA	Adrenal gland	Submandibular gland	6206
+TERRA	Adrenal gland	Sympathetic nerve	193
+TERRA	Bone	Brain	5392
+TERRA	Bone	Cartilage	7451189
+TERRA	Bone	Cartilage primordium	2866170
+TERRA	Bone	Choroid plexus	41090
+TERRA	Bone	Connective tissue	616107
+TERRA	Bone	Dorsal root ganglion	32384
+TERRA	Bone	Epidermis	20508
+TERRA	Bone	GI tract	58463
+TERRA	Bone	Heart	20
+TERRA	Bone	Inner ear	15822
+TERRA	Bone	Jaw and tooth	71375
+TERRA	Bone	Kidney	15285
+TERRA	Bone	Liver	81761
+TERRA	Bone	Lung	37041
+TERRA	Bone	Meninges	85751
+TERRA	Bone	Mucosal epithelium	88284
+TERRA	Bone	Muscle	149319
+TERRA	Bone	Smooth muscle	90
+TERRA	Bone	Spinal cord	6446
+TERRA	Bone	Submandibular gland	157260
+TERRA	Bone	Sympathetic nerve	10582
+TERRA	Brain	Cartilage	28564
+TERRA	Brain	Cartilage primordium	2391
+TERRA	Brain	Choroid plexus	3038110
+TERRA	Brain	Connective tissue	1199
+TERRA	Brain	Dorsal root ganglion	295055
+TERRA	Brain	Epidermis	1504
+TERRA	Brain	GI tract	0
+TERRA	Brain	Heart	3719
+TERRA	Brain	Inner ear	5581
+TERRA	Brain	Jaw and tooth	44389
+TERRA	Brain	Kidney	1821
+TERRA	Brain	Liver	84
+TERRA	Brain	Lung	5555
+TERRA	Brain	Meninges	2231847
+TERRA	Brain	Mucosal epithelium	752
+TERRA	Brain	Muscle	1937
+TERRA	Brain	Smooth muscle	0
+TERRA	Brain	Spinal cord	4090217
+TERRA	Brain	Submandibular gland	1504
+TERRA	Brain	Sympathetic nerve	94034
+TERRA	Cartilage	Cartilage primordium	2979475
+TERRA	Cartilage	Choroid plexus	31966
+TERRA	Cartilage	Connective tissue	2683285
+TERRA	Cartilage	Dorsal root ganglion	269061
+TERRA	Cartilage	Epidermis	334357
+TERRA	Cartilage	GI tract	54377
+TERRA	Cartilage	Heart	0
+TERRA	Cartilage	Inner ear	18083
+TERRA	Cartilage	Jaw and tooth	968079
+TERRA	Cartilage	Kidney	46064
+TERRA	Cartilage	Liver	19261
+TERRA	Cartilage	Lung	65715
+TERRA	Cartilage	Meninges	1100005
+TERRA	Cartilage	Mucosal epithelium	2442807
+TERRA	Cartilage	Muscle	699212
+TERRA	Cartilage	Smooth muscle	2442
+TERRA	Cartilage	Spinal cord	25025
+TERRA	Cartilage	Submandibular gland	1440548
+TERRA	Cartilage	Sympathetic nerve	84006
+TERRA	Cartilage primordium	Choroid plexus	12931
+TERRA	Cartilage primordium	Connective tissue	3583530
+TERRA	Cartilage primordium	Dorsal root ganglion	67909
+TERRA	Cartilage primordium	Epidermis	32456
+TERRA	Cartilage primordium	GI tract	21581
+TERRA	Cartilage primordium	Heart	0
+TERRA	Cartilage primordium	Inner ear	4774
+TERRA	Cartilage primordium	Jaw and tooth	2390721
+TERRA	Cartilage primordium	Kidney	30252
+TERRA	Cartilage primordium	Liver	12428
+TERRA	Cartilage primordium	Lung	41027
+TERRA	Cartilage primordium	Meninges	2047720
+TERRA	Cartilage primordium	Mucosal epithelium	786103
+TERRA	Cartilage primordium	Muscle	2650237
+TERRA	Cartilage primordium	Smooth muscle	186
+TERRA	Cartilage primordium	Spinal cord	12299
+TERRA	Cartilage primordium	Submandibular gland	120378
+TERRA	Cartilage primordium	Sympathetic nerve	7258
+TERRA	Choroid plexus	Connective tissue	1567
+TERRA	Choroid plexus	Dorsal root ganglion	535
+TERRA	Choroid plexus	Epidermis	175
+TERRA	Choroid plexus	GI tract	2504
+TERRA	Choroid plexus	Heart	0
+TERRA	Choroid plexus	Inner ear	3205
+TERRA	Choroid plexus	Jaw and tooth	33721
+TERRA	Choroid plexus	Kidney	5699
+TERRA	Choroid plexus	Liver	1127
+TERRA	Choroid plexus	Lung	7680
+TERRA	Choroid plexus	Meninges	183879
+TERRA	Choroid plexus	Mucosal epithelium	442
+TERRA	Choroid plexus	Muscle	34
+TERRA	Choroid plexus	Smooth muscle	14
+TERRA	Choroid plexus	Spinal cord	91252
+TERRA	Choroid plexus	Submandibular gland	217
+TERRA	Choroid plexus	Sympathetic nerve	116
+TERRA	Connective tissue	Dorsal root ganglion	13595
+TERRA	Connective tissue	Epidermis	7371977
+TERRA	Connective tissue	GI tract	103660
+TERRA	Connective tissue	Heart	0
+TERRA	Connective tissue	Inner ear	4408
+TERRA	Connective tissue	Jaw and tooth	2553561
+TERRA	Connective tissue	Kidney	208395
+TERRA	Connective tissue	Liver	101610
+TERRA	Connective tissue	Lung	291878
+TERRA	Connective tissue	Meninges	477647
+TERRA	Connective tissue	Mucosal epithelium	1375511
+TERRA	Connective tissue	Muscle	12407347
+TERRA	Connective tissue	Smooth muscle	56847
+TERRA	Connective tissue	Spinal cord	1678
+TERRA	Connective tissue	Submandibular gland	4322015
+TERRA	Connective tissue	Sympathetic nerve	20813
+TERRA	Dorsal root ganglion	Epidermis	295
+TERRA	Dorsal root ganglion	GI tract	2332
+TERRA	Dorsal root ganglion	Heart	0
+TERRA	Dorsal root ganglion	Inner ear	26
+TERRA	Dorsal root ganglion	Jaw and tooth	21505
+TERRA	Dorsal root ganglion	Kidney	4269
+TERRA	Dorsal root ganglion	Liver	1112
+TERRA	Dorsal root ganglion	Lung	21401
+TERRA	Dorsal root ganglion	Meninges	471686
+TERRA	Dorsal root ganglion	Mucosal epithelium	154
+TERRA	Dorsal root ganglion	Muscle	26512
+TERRA	Dorsal root ganglion	Smooth muscle	14
+TERRA	Dorsal root ganglion	Spinal cord	9378
+TERRA	Dorsal root ganglion	Submandibular gland	5195
+TERRA	Dorsal root ganglion	Sympathetic nerve	1214088
+TERRA	Epidermis	GI tract	12700
+TERRA	Epidermis	Heart	0
+TERRA	Epidermis	Inner ear	33
+TERRA	Epidermis	Jaw and tooth	5787
+TERRA	Epidermis	Kidney	6624
+TERRA	Epidermis	Liver	251
+TERRA	Epidermis	Lung	1284
+TERRA	Epidermis	Meninges	1019294
+TERRA	Epidermis	Mucosal epithelium	622649
+TERRA	Epidermis	Muscle	33353
+TERRA	Epidermis	Smooth muscle	303720
+TERRA	Epidermis	Spinal cord	3185
+TERRA	Epidermis	Submandibular gland	53996
+TERRA	Epidermis	Sympathetic nerve	101
+TERRA	GI tract	Heart	172
+TERRA	GI tract	Inner ear	9279
+TERRA	GI tract	Jaw and tooth	19437
+TERRA	GI tract	Kidney	2407743
+TERRA	GI tract	Liver	1204650
+TERRA	GI tract	Lung	4175749
+TERRA	GI tract	Meninges	3763
+TERRA	GI tract	Mucosal epithelium	51155
+TERRA	GI tract	Muscle	34294
+TERRA	GI tract	Smooth muscle	8460
+TERRA	GI tract	Spinal cord	0
+TERRA	GI tract	Submandibular gland	58231
+TERRA	GI tract	Sympathetic nerve	1242
+TERRA	Heart	Inner ear	0
+TERRA	Heart	Jaw and tooth	0
+TERRA	Heart	Kidney	0
+TERRA	Heart	Liver	366328
+TERRA	Heart	Lung	0
+TERRA	Heart	Meninges	0
+TERRA	Heart	Mucosal epithelium	0
+TERRA	Heart	Muscle	0
+TERRA	Heart	Smooth muscle	0
+TERRA	Heart	Spinal cord	0
+TERRA	Heart	Submandibular gland	4
+TERRA	Heart	Sympathetic nerve	0
+TERRA	Inner ear	Jaw and tooth	818
+TERRA	Inner ear	Kidney	17266
+TERRA	Inner ear	Liver	4502
+TERRA	Inner ear	Lung	29140
+TERRA	Inner ear	Meninges	5919
+TERRA	Inner ear	Mucosal epithelium	1049
+TERRA	Inner ear	Muscle	15228
+TERRA	Inner ear	Smooth muscle	56
+TERRA	Inner ear	Spinal cord	3128
+TERRA	Inner ear	Submandibular gland	821
+TERRA	Inner ear	Sympathetic nerve	455
+TERRA	Jaw and tooth	Kidney	47240
+TERRA	Jaw and tooth	Liver	17298
+TERRA	Jaw and tooth	Lung	74887
+TERRA	Jaw and tooth	Meninges	280713
+TERRA	Jaw and tooth	Mucosal epithelium	1232524
+TERRA	Jaw and tooth	Muscle	1757300
+TERRA	Jaw and tooth	Smooth muscle	761
+TERRA	Jaw and tooth	Spinal cord	7092
+TERRA	Jaw and tooth	Submandibular gland	261429
+TERRA	Jaw and tooth	Sympathetic nerve	6574
+TERRA	Kidney	Liver	1141733
+TERRA	Kidney	Lung	7627638
+TERRA	Kidney	Meninges	7096
+TERRA	Kidney	Mucosal epithelium	106783
+TERRA	Kidney	Muscle	109700
+TERRA	Kidney	Smooth muscle	14727
+TERRA	Kidney	Spinal cord	0
+TERRA	Kidney	Submandibular gland	113309
+TERRA	Kidney	Sympathetic nerve	2307
+TERRA	Liver	Lung	1978944
+TERRA	Liver	Meninges	1774
+TERRA	Liver	Mucosal epithelium	32449
+TERRA	Liver	Muscle	232876
+TERRA	Liver	Smooth muscle	3808
+TERRA	Liver	Spinal cord	0
+TERRA	Liver	Submandibular gland	52746
+TERRA	Liver	Sympathetic nerve	690
+TERRA	Lung	Meninges	41088
+TERRA	Lung	Mucosal epithelium	171694
+TERRA	Lung	Muscle	53021
+TERRA	Lung	Smooth muscle	42843
+TERRA	Lung	Spinal cord	9460
+TERRA	Lung	Submandibular gland	165479
+TERRA	Lung	Sympathetic nerve	8200
+TERRA	Meninges	Mucosal epithelium	129178
+TERRA	Meninges	Muscle	55694
+TERRA	Meninges	Smooth muscle	8070
+TERRA	Meninges	Spinal cord	4296841
+TERRA	Meninges	Submandibular gland	150393
+TERRA	Meninges	Sympathetic nerve	61236
+TERRA	Mucosal epithelium	Muscle	1280627
+TERRA	Mucosal epithelium	Smooth muscle	5189
+TERRA	Mucosal epithelium	Spinal cord	1564
+TERRA	Mucosal epithelium	Submandibular gland	137968
+TERRA	Mucosal epithelium	Sympathetic nerve	584
+TERRA	Muscle	Smooth muscle	124
+TERRA	Muscle	Spinal cord	0
+TERRA	Muscle	Submandibular gland	1564563
+TERRA	Muscle	Sympathetic nerve	20742
+TERRA	Smooth muscle	Spinal cord	0
+TERRA	Smooth muscle	Submandibular gland	464
+TERRA	Smooth muscle	Sympathetic nerve	7
+TERRA	Spinal cord	Submandibular gland	3128
+TERRA	Spinal cord	Sympathetic nerve	3128
+TERRA	Submandibular gland	Sympathetic nerve	12349
