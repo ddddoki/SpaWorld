@@ -1,0 +1,3 @@
+arm	assay	fold	init	epochs	updates	full_updates	training_groups	training_group_fraction	coord_column_norm	checkpoint_sha256	seed	state	position	growth	platform_hsic
+dual	development	rollout_E9.5_4steps	H1	12	4848	4848	NA	NA	NA	ccec6429b41829ac7fc1470286ed16bb35dc8b39451554f71a85a7d8ed55ae52	20261204	2590428	0	0	310272
+dual	development	hold_E11.5	H1	12	8904	8904	NA	NA	NA	7ebc06271e37882af26a1b289986848fab47ee436b6876e525a6ae01b282ea94	20261204	4427088	0	0	569856
