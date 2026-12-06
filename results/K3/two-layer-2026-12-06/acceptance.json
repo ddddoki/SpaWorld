@@ -1,0 +1,18 @@
+{
+  "task": "K3",
+  "training_folds": 8,
+  "twelve_epochs": true,
+  "H1": "bc55b6fafee9a12bfe7181b84ab161cb7246868a3e7891a017fd4b18282f7ba5",
+  "seeds": [
+    20261203
+  ],
+  "total_updates": 9792,
+  "sha256": {
+    "audit.tsv": "34be06b0ab397aabb0b2ecaba87ef36520e5d3f30e86ca792cc7a6526b3d0d1e",
+    "comparators.tsv": "7653384a980afc1a3f4345c2e2b9a1a835cc45a946c1e2087f37006b26a8c99b",
+    "folds.tsv": "41de0852701f699b3e16a1118b07ff148c505c6a73e012b284ba3f48d51ff349",
+    "paired_effects.tsv": "7b7b475e52daba2da632959311340cf83a7fa05c759c58e96ccb43fcdde49015",
+    "scores.tsv": "954ebaa5ccd7b38bdd235476312d346569ea5d1efc6950e56bba9a0b023b2de7",
+    "training.tsv": "4b6297d4a2637fb1370f154fb9dfa062125feeaf84e2afb51202078e803351b1"
+  }
+}
