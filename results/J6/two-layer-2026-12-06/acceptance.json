@@ -1,0 +1,35 @@
+{
+  "H1_sha256": "bc55b6fafee9a12bfe7181b84ab161cb7246868a3e7891a017fd4b18282f7ba5",
+  "accepted_model_folds": 10,
+  "accepted_baseline_folds": 80,
+  "initial_fit_epochs": 12,
+  "optimizer_updates_this_replay": 0,
+  "external_donor_groups": [
+    9,
+    9
+  ],
+  "donor_crosses": 81,
+  "max_source_mean_difference": 1.1777766051324082e-07,
+  "max_target_mean_difference": 1.046715714103641e-07,
+  "score_rows": 136,
+  "baseline_prior_PCC_comparisons": 67,
+  "baseline_max_abs_previous_PCC_difference": 4.3398103000136246e-08,
+  "scoring_code": {
+    "dynamic_eval.py": "cf1af42d817456ab0ca793025eb7bc27fc9bdd48ec5377229c497378b244c5f6",
+    "summarize_dynamic.py": "a14a27c87250f44bada2b8777c1317a278c442fc82e3f1a46a3390c3559a73ab",
+    "pure_profiles.py": "75583ffe3fa679f045cdc69c57ce02bee43444709f4d130ec412e6fc7b0ca7bc"
+  },
+  "baseline_methods": [
+    "CPA",
+    "CellOT",
+    "CellWorld",
+    "GEARS",
+    "GraphDDPM",
+    "Moscot",
+    "NRDO",
+    "Novae",
+    "OTCFM",
+    "TERRA"
+  ],
+  "baseline_applicable_folds": 80
+}

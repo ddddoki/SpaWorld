@@ -1,0 +1,22 @@
+{
+  "slides": 10,
+  "cores": 2093080,
+  "blocks": 1206,
+  "half_masks_per_slide": 3,
+  "checkpoint": "bc55b6fafee9a12bfe7181b84ab161cb7246868a3e7891a017fd4b18282f7ba5",
+  "measured_hidden_across_masks": 1346651838,
+  "equal_slide_mean": {
+    "full_nll": 0.7526857404994636,
+    "half_nll": 0.7318079281454419,
+    "full_positive_rmse": 0.7253842219983818,
+    "half_positive_rmse": 0.7590150556283218,
+    "centered_cos": 0.6748747874292815,
+    "shifted_cos": 0.11862938941856731
+  },
+  "all_entries_nll": {
+    "full_nll": 0.5649733400206891,
+    "half_nll": 0.5528332125481165
+  },
+  "seed_scheme": "202612030 + original split row index * 10 + zero-based replicate",
+  "scoring_code_sha256": "27d6ebb5d4b52a451ebfb3584cbb22485702e70b1adcffcebc63c74ec314f4c3"
+}
