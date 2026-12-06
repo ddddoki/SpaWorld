@@ -1,0 +1,42 @@
+{
+  "source": {
+    "sha256": "5573ee7f2a9a50c813e747f826e64a3ce1ecce1b70cc2b603e08446046c0937a",
+    "bytes": 2162880792,
+    "etag": "\"6881e61e-80eaf118\"",
+    "url": "https://ftp.cngb.org/pub/SciRAID/stomics/STDS0000058/stomics/E16.5_E2S1.MOSTA.h5ad"
+  },
+  "slide": "E16.5_E2S1",
+  "primary_section": "E16.5_E1S1",
+  "primary_identity": {
+    "atlas_section": "E16.5",
+    "matched_author_section": "E16.5_E1S1",
+    "matched_ordered_grid_positions": 121767,
+    "source": "https://ftp.cngb.org/pub/SciRAID/stomics/STDS0000058/stomics/E16.5_E1S1.MOSTA.h5ad",
+    "extra_section": "E16.5_E2S1"
+  },
+  "cohort": "STDS0000058",
+  "heldout_rows": 48328,
+  "external_optimizer_updates": 0,
+  "score_panel_sha256": "affae4819c1b802cbafaf1a8494f9398fbe9bc2519db2b9321aa35a16cc31b25",
+  "features": {
+    "H1": "bc55b6fafee9a12bfe7181b84ab161cb7246868a3e7891a017fd4b18282f7ba5",
+    "Novae": "1608516f94852e75975fd544550ff78aefebfb5f8834c0a3eefebce8fcb611b9",
+    "TERRA": "501150719e94a3bf7b36beed82975555e50b73c44d43b6dedfe301baaff4e013"
+  },
+  "author_barcode_position_metadata": {
+    "source": "https://ftp.cngb.org/pub/SciRAID/stomics/STDS0000058/Barcode_Position/E16.5_E2S1.barcodeToPos.h5",
+    "etag": "\"6881e2b4-19d12e21e\"",
+    "attribute": "bpMatrix_1/dnbInfo",
+    "dnbInfo": [
+      38220,
+      0,
+      25,
+      500,
+      0,
+      0
+    ],
+    "pitch_nm": 500,
+    "bin_side_DNBs": 50,
+    "bin_pitch_um": 25.0
+  }
+}
