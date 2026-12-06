@@ -4,6 +4,7 @@
 
 | 任务 | 已验收结果 |
 | --- | --- |
+| [K1 · 物理流场分支](results/K1/two-layer-2026-12-06/README.md) | 已验收 12 个十二轮拟合。完整模型、适用基线与分折结果同列。 |
 | [H2 · 两层蓝图静态主表](results/H2/two-layer-2026-12-06/README.md) | Atera 六片、MOSTA 九片 99 个读出组合、宫颈七种面板与中心口径均完成。 |
 | [I3 · 绝对质量与位移的独立谱系对照](results/I3/two-layer-2026-12-06/README.md) | 从同一影片实测细胞核、分裂与位置复核梯度，单列于四个组织基准。 |
 | [I2 · 外部 Xenium 分环复算](results/I2/two-layer-2026-12-06/README.md) | 同片 19 个 guide 组的描述性关联，主 B1 严格 BR-W₂ 与衰减误差继续缺真值。 |

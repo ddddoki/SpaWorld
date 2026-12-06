@@ -1,0 +1,13 @@
+arm	assay	fold	init	epochs	updates	full_updates	training_groups	training_group_fraction	coord_column_norm	checkpoint_sha256	seed	state	position	growth	platform_hsic
+no_macro	pmap	held_mouse_1	H1	12	48	48	2	NA	NA	45a8fe1c48dc893d91fda96e92cb4a901209fd44c4eef4696911eae320670295	20261203	4272	0	0	4608
+no_contact	pmap	held_mouse_1	H1	12	48	48	2	NA	NA	8690a66da16719f7c242c45278644bb1395b46c9a7e451c62071f9cd750bf4e1	20261203	4272	0	0	4608
+no_contact	pmap	held_mouse_2	H1	12	48	48	2	NA	NA	f0ddd5ca903cf55c43c2c172796e0af3882f54c718164f6395ed0162dbe8c24e	20261204	10728	0	0	9216
+no_contact	pmap	held_mouse_3	H1	12	96	96	2	NA	NA	b87cbed4592acaf8d57039f2b2d6ed14f1e50d4df3ed23446b9499269ae6a071	20261205	10008	0	0	15360
+no_macro	pmap	held_mouse_2	H1	12	48	48	2	NA	NA	034d2b79630f833090772d5c956de6e6b1c80a6d868daca428e5789c8175f16a	20261204	10728	0	0	9216
+no_macro	pmap	held_mouse_3	H1	12	96	96	2	NA	NA	8e4affdf67c4f540093c5041d9adf0a8d0b8d2b77c10667e9553a8e4af7a218b	20261205	10008	0	0	15360
+no_lr	pmap	held_mouse_1	H1	12	48	48	2	NA	NA	e6976a56c9387ac738bcfcb1e6e4939329be0d7fb53a5c41a9b9a9d9ef6fada3	20261203	4272	0	0	4608
+no_lr	pmap	held_mouse_2	H1	12	48	48	2	NA	NA	c675c51675a6376cc28adfa965ce3e739cce3a755e7152db4dc70f5b621877e2	20261204	10728	0	0	9216
+no_lr	pmap	held_mouse_3	H1	12	96	96	2	NA	NA	a843f3e0cab9b77471411141b915ec5f59d74563a7da3ff2d63f3cdc7c7cc177	20261205	10008	0	0	15360
+transformer	pmap	held_mouse_1	H1	12	48	48	2	NA	NA	92c1bc8b2957959b3f79e4c158ca0b488915ae8f2992fa04d1eaacfdfa468ae1	20261203	4272	0	0	4608
+transformer	pmap	held_mouse_2	H1	12	48	48	2	NA	NA	8d0f0e36ee7e2746557f8d58f588a5da0a2816d3f7f0b5485cbd50770348612a	20261204	10728	0	0	9216
+transformer	pmap	held_mouse_3	H1	12	96	96	2	NA	NA	0568ca42ca9bb08500561cbe6a6ca838768c7ac15ef5d0d007f5ec99eb53696d	20261205	10008	0	0	15360
