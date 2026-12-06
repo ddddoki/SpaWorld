@@ -4,6 +4,7 @@
 
 | 任务 | 已验收结果 |
 | --- | --- |
+| [H2 · MOSTA 器官区域与 B2 四步推演](results/H2/mosta-organ-8658-2026-12-06/README.md) | 八个胚龄 461,277 个同中心有标注 bin。H1 的片等权 ARI/NMI/FIDE 为 0.150/0.232/0.351，各片均低于 Novae 和 TERRA。另列补充 E9.5 切片，并与同胚龄的逐间隔表达预测对照。 |
 | [H2 · 冻结 H1 的六片 Atera 细胞类型评测](results/H2/atera-cell-8658-2026-12-06/README.md) | 2,244,229 个同中心逐片比较。H1 在 Azimuth 四片上的等权 ARI/NMI 为 0.2701/0.3569，在 10x custom 两片上为 0.1251/0.2896。TERRA 六片两项均居首。 |
 | [H3 · STAMP 独立胎盘四步验证](results/H3/bench2-stamp-fixed-reference-2026-12-05/README.md) | 固定第二步的解码参照后，第二至四步 PCC Δ50 为 −0.379、−0.367、−0.615。第四步方向准确率升至 72%，后两步 PCC 均低于原两步 C。 |
 | [H3 · MOSTA 两步 C 后两步反向诊断](results/H3/bench2-late-restart-2026-12-05/README.md) | 从实测 E11.5 重启，后两步 PCC Δ50 为 0.861、−0.109。从 E9.5 推演并固定第二步的解码参照，后两步为 0.331、0.245。 |
