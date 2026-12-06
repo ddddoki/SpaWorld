@@ -1,0 +1,46 @@
+{
+  "seal": "a6e41df5d5131a3cd5d0b14042e8cff58ef8a65a378916b3afabdc1d65122047",
+  "weights": {
+    "previous_C": "f4af8e0f2c2b1c0b3dfc0ee160bee0a59e7679e34613723c3b32d1c9407f3b3b",
+    "two_step_C": "0026dd1f8ab327d715f00e0d9261bc48a0bcdeb79474325a998bb230617c93ba",
+    "moscot": "cc5b0e623bf76725931e033748e05c8212c963ceee9456ecd6938201de34c0f1",
+    "C_plus_F": "ca691761b610b19af3aa60d0fa760c8e59fbbbf6dab0de724a6124e7e29a642e"
+  },
+  "updates": 12312,
+  "external_updates": 0,
+  "initialization": "bc55b6fafee9a12bfe7181b84ab161cb7246868a3e7891a017fd4b18282f7ba5",
+  "train_sha256": "2941effacbac696eba62e275ab2f563b22e3a9ff3b4753c30847f416ce0ada3f",
+  "scoring_genes": 477,
+  "sections": [
+    "E9.5_E2S1",
+    "E10.5_E2S1",
+    "E11.5_E1S2",
+    "E12.5_E2S1",
+    "E13.5_E1S2"
+  ],
+  "collection": "STDS0000058",
+  "independent_study": false,
+  "shared_specimen_possible_at": [
+    "E11.5",
+    "E13.5"
+  ],
+  "target_expression_used_for_forecasts": false,
+  "source_pitch_um": 25.0,
+  "device": "cpu",
+  "author_barcode_position_metadata": {
+    "source": "https://ftp.cngb.org/pub/SciRAID/stomics/STDS0000058/Barcode_Position/E9.5_E2S1.barcodeToPos.h5",
+    "etag": "\"6881e3aa-1154ebf25\"",
+    "attribute": "bpMatrix_1/dnbInfo",
+    "dnbInfo": [
+      17640,
+      0,
+      25,
+      500,
+      0,
+      0
+    ],
+    "pitch_nm": 500,
+    "bin_side_DNBs": 50,
+    "bin_pitch_um": 25.0
+  }
+}
