@@ -1,0 +1,153 @@
+{
+  "scopes": [
+    "B2_training_only_core_audit",
+    "B2_train_checks",
+    "B1_B3_B4_frozen_population_endpoints"
+  ],
+  "population_folds": 8,
+  "population_frozen_weight_updates": 0,
+  "prior_metric_replay_absolute_tolerance": 2e-06,
+  "B2_training_only": {
+    "hold_E11.5": {
+      "protocol": {
+        "arm": "CDEF_R4",
+        "fold": "hold_E11.5",
+        "h1": "bc55b6fafee9a12bfe7181b84ab161cb7246868a3e7891a017fd4b18282f7ba5",
+        "seed": 20261204,
+        "code": "b3c664d47e6c804343daebcc208e1d4c99593285597ea5bf733794bb74f893b1",
+        "train": "ed2fc53fd00d02b65f329a744487060e831671fa2510935b485b778378849908",
+        "config": "7d7c4ef44f11b54509dc3b6984f7dc6169fd02e57f2c872ce20f7de341e4c891",
+        "budgets": [
+          8904,
+          21348
+        ],
+        "option": {
+          "epsilon": 0.3,
+          "multiplier": 0.5
+        },
+        "scale": 1.8075355291366577,
+        "lambdas": [
+          1.0,
+          0.23377054855030507,
+          0.8696498690922247,
+          5.0,
+          4.61982054352536
+        ],
+        "panel": 491,
+        "test": "ba4263c5b420d5b2a5e350884eb3df13e266efd2fee786059a35bf873e11b2fb",
+        "g2_weights": {
+          "original": 0.5,
+          "two_step": 0.5,
+          "two_step_components": "equal"
+        }
+      },
+      "checks": {
+        "checked_split": "train",
+        "zero_elapsed_identity": true,
+        "one_plus_one_matches_two": true,
+        "max_panel_mass_error": 1.52587890625e-05,
+        "paired_core_mean_verified": true,
+        "head_gradient_norms": {
+          "C_distribution": 0.11112619936466217,
+          "C_rate": 0.038013290613889694,
+          "D_age": 3.4504781069699675e-05,
+          "E_speed": 6.528758866863882e-09
+        },
+        "F_permutation_and_duplication_verified": true,
+        "F_baseline_match": 0.5,
+        "F_RNA_match": 0.9933071732521057,
+        "F_absolute_growth_support": 0
+      },
+      "two_step_audit": {
+        "train_infer_match": true,
+        "gradient_norms": [
+          0.05674480274319649,
+          1.9243896007537842,
+          1.1617993116378784,
+          3.529458999633789
+        ],
+        "start": "E12.5",
+        "middle": "E13.5",
+        "final": "E14.5"
+      },
+      "optimizer_updates": 1,
+      "support": {
+        "state": 627,
+        "position": 0,
+        "growth": 0,
+        "platform_hsic": 64
+      }
+    },
+    "rollout_E9.5_4steps": {
+      "protocol": {
+        "arm": "CDEF_R4",
+        "fold": "rollout_E9.5_4steps",
+        "h1": "bc55b6fafee9a12bfe7181b84ab161cb7246868a3e7891a017fd4b18282f7ba5",
+        "seed": 20261204,
+        "code": "b3c664d47e6c804343daebcc208e1d4c99593285597ea5bf733794bb74f893b1",
+        "train": "2941effacbac696eba62e275ab2f563b22e3a9ff3b4753c30847f416ce0ada3f",
+        "config": "4596bbbf6ff33fe00cb917c79c00c26b89fb233dff06f5bd589794279c9b7dca",
+        "budgets": [
+          4848,
+          12312
+        ],
+        "option": {
+          "epsilon": 0.2,
+          "multiplier": 1.0
+        },
+        "scale": 1.1276590824127197,
+        "lambdas": [
+          1.0,
+          0.17576328912676892,
+          7.68177929735963,
+          10.0,
+          3.980887859167315
+        ],
+        "panel": 491,
+        "test": "f619c2703a720fc737d92357fcb6a5dd24c4ad19aa3f1934a69bc7a1041db7df",
+        "g2_weights": {
+          "original": 0.5,
+          "two_step": 0.5,
+          "two_step_components": "equal"
+        }
+      },
+      "checks": {
+        "checked_split": "train",
+        "zero_elapsed_identity": true,
+        "one_plus_one_matches_two": true,
+        "max_panel_mass_error": 1.52587890625e-05,
+        "paired_core_mean_verified": true,
+        "head_gradient_norms": {
+          "C_distribution": 0.0848245769739151,
+          "C_rate": 0.044454846531152725,
+          "D_age": 2.4878183467080817e-05,
+          "E_speed": 2.8139485408473774e-08
+        },
+        "F_permutation_and_duplication_verified": true,
+        "F_baseline_match": 0.5,
+        "F_RNA_match": 0.9933071732521057,
+        "F_absolute_growth_support": 0
+      },
+      "two_step_audit": {
+        "train_infer_match": true,
+        "gradient_norms": [
+          0.05064540356397629,
+          4.164572238922119,
+          1.6950602531433105,
+          6.777022838592529
+        ],
+        "start": "E14.5",
+        "middle": "E15.5",
+        "final": "E16.5"
+      },
+      "optimizer_updates": 1,
+      "support": {
+        "state": 578,
+        "position": 0,
+        "growth": 0,
+        "platform_hsic": 64
+      }
+    }
+  },
+  "B2_formal_outcomes_in_this_archive": false
+}
