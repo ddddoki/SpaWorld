@@ -1,0 +1,13 @@
+arm	assay	fold	init	epochs	updates	full_updates	training_groups	training_group_fraction	coord_column_norm	checkpoint_sha256	seed	state	position	growth	platform_hsic
+balanced	clinical	melanoma_primary_1	H1	12	648	648	NA	NA	NA	81873d3d9a22f6b46d423bdbd99e43f7f89eb76244c28a99490ecbe8ded79f20	20261204	482472	0	0	41472
+balanced	pmap	held_mouse_1	H1	12	48	48	2.0	NA	NA	0f25b60012a5e6a6e762a06325e31508933d74e91d6faf02abb28c6c0fa0c543	20261203	4272	0	0	4608
+balanced	pmap	held_mouse_2	H1	12	48	48	2.0	NA	NA	9545487ea07388886e70382ce962039d17f692ff45c31cba676235c3ad5d335d	20261204	10728	0	0	9216
+balanced	pmap	held_mouse_3	H1	12	96	96	2.0	NA	NA	0b3c3ae69caedaae6d6726763cece22264ab0940ee69050f20734ea49246c766	20261205	10008	0	0	15360
+balanced	clinical	melanoma_primary_2	H1	12	864	864	NA	NA	NA	452ee9c2c3ddc157182b87473753c1e5d572d476f7a66e93936501cd09ec46b7	20261204	443748	0	0	55296
+balanced	clinical	melanoma_primary_3	H1	12	1200	1200	NA	NA	NA	e7a4f960245bc3cde1d72280e9a2d5691982b0b770235575226477ac639ae0d9	20261204	759084	0	0	76800
+nearest	pmap	held_mouse_1	H1	12	48	48	2.0	NA	NA	a98060b8deeebdb2cd7870ee9841f39b6c1e65db40b632fefe8e294ab0e69c10	20261203	4272	0	0	4608
+nearest	pmap	held_mouse_2	H1	12	48	48	2.0	NA	NA	5a9e13fc96b562ce0ae56d2b0ad7c1e7e8825233d011c80ae8c9c6999c820fce	20261204	10728	0	0	9216
+nearest	pmap	held_mouse_3	H1	12	96	96	2.0	NA	NA	8ee17acee4195fc85869d5db32554f69992139cf5e15be47218e43f62ac95ba4	20261205	10008	0	0	15360
+nearest	clinical	melanoma_primary_1	H1	12	648	648	NA	NA	NA	8d7823d6f5a1df2943213385ab3a071c57be9643520a72a56d2d0eadf127f9e6	20261204	482472	0	0	41472
+nearest	clinical	melanoma_primary_2	H1	12	864	864	NA	NA	NA	cc7aaa624d397c9db3e79003ee6345cd24ca45a022158142febcd8cc9a2f2bef	20261204	443748	0	0	55296
+nearest	clinical	melanoma_primary_3	H1	12	1200	1200	NA	NA	NA	2ade4048d904a7dd43b1ca81647f6b047b29cec793898447aef48ebcb83a6ed9	20261204	759084	0	0	76800
