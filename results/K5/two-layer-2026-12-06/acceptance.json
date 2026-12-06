@@ -1,0 +1,19 @@
+{
+  "task": "K5",
+  "training_folds": 1,
+  "twelve_epochs": true,
+  "H1": "bc55b6fafee9a12bfe7181b84ab161cb7246868a3e7891a017fd4b18282f7ba5",
+  "seeds": [
+    20261204
+  ],
+  "total_updates": 4848,
+  "sha256": {
+    "audit.tsv": "497ad5f1fd89171748a139ff6bbc402adf0e4d41a347d68504fe775b8539198f",
+    "comparators.tsv": "39338d17663bb3f1b2a4b68fe0aaf7f3cc201d7418d62b6eb8c5327a738ab187",
+    "folds.tsv": "93000f18eaeaf81d2760cc34c52a9705f0c4ce2bdb2373182c48f1e5834c1825",
+    "paired_effects.tsv": "440bf3e4190daee9bbc5daf5554701e727d4b7fe9a69f1d373af543010b2858a",
+    "scores.tsv": "52003da0e93e76ab851059d782d528022a073b0167db687661846191e71f3e02",
+    "training.tsv": "50dd4753f9d7a8b712e8403b67b6cab9cd868aa424cb720c85965aedeaf40251",
+    "zero_action.tsv": "ce58b9475c5252fd340c57e71d9d356acb95e5d11b468cfe721f98249168fbcc"
+  }
+}
