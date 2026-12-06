@@ -16,3 +16,5 @@ FISH 的七种留出扰动等权。Map 先对同鼠终点求均值，再对三�
 相邻变化用本步预测减去上步预测，与两次实测的差比较。累计和相邻分别以对应实测效应排序。方向、PCC、MAE、RMSE 均在相同的前 50、前 200 或全部实测基因上计算。PCC 对常数向量留空。空间指标均沿用原协议，基线的相对组成可来自保持来源标签及单位质量。ZeroDrift 的跨模型比较受隐状态量纲影响。各终点最高基线按 PCC Δ50 选取，未作显著性宣称。
 
 [主模型、简单对照及十种基线](scores.tsv) · [逐折](folds.tsv) · [留出单位及同单位多终点](units.tsv) · [五维覆盖](coverage.tsv) · [MOSTA 与 STAMP 解码变体](b2_decoder_trajectories.tsv) · [折与指纹](audit.tsv) · [验收](acceptance.json) · [结果图](comparison.png)
+
+[两层评测、七组消融与 B2 双尺度总览](ablations.md)
