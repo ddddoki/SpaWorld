@@ -1,0 +1,834 @@
+fold	step	target	method	budget	updates	comparison	metric	value
+hold_E11.5	1	E11.5	moscot adapted	moscot	21348	from_source	PCC_delta_50	0.5644770910057024
+hold_E11.5	1	E11.5	moscot adapted	moscot	21348	adjacent	PCC_delta_50	0.5644770910057024
+hold_E11.5	1	E11.5	moscot adapted	moscot	21348	from_source	DirAcc_delta_50	0.88
+hold_E11.5	1	E11.5	moscot adapted	moscot	21348	adjacent	DirAcc_delta_50	0.88
+hold_E11.5	1	E11.5	moscot adapted	moscot	21348	from_source	PCC_delta_200	0.5090312692026302
+hold_E11.5	1	E11.5	moscot adapted	moscot	21348	adjacent	PCC_delta_200	0.5090312692026302
+hold_E11.5	1	E11.5	moscot adapted	moscot	21348	from_source	DirAcc_delta_200	0.785
+hold_E11.5	1	E11.5	moscot adapted	moscot	21348	adjacent	DirAcc_delta_200	0.785
+hold_E11.5	1	E11.5	moscot adapted	moscot	21348	from_source	JSD_target	0.36808691566816276
+hold_E11.5	1	E11.5	moscot adapted	moscot	21348	from_source	Moran_agreement_component	0.9414826163845845
+hold_E11.5	1	E11.5	moscot adapted	moscot	21348	from_source	LR_CoLoc_F1	0.75
+hold_E11.5	1	E11.5	C endpoint	R3	8904	from_source	PCC_delta_50	0.2970319947529614
+hold_E11.5	1	E11.5	C endpoint	R3	8904	from_source	DirAcc_delta_50	0.74
+hold_E11.5	1	E11.5	C endpoint	R3	8904	from_source	PCC_delta_200	0.3016938160441579
+hold_E11.5	1	E11.5	C endpoint	R3	8904	from_source	DirAcc_delta_200	0.72
+hold_E11.5	1	E11.5	C endpoint	R3	8904	from_source	Moran_agreement_component	0.8682343181763617
+hold_E11.5	1	E11.5	C endpoint	R3	8904	from_source	LR_CoLoc_F1	0.5925925925925926
+hold_E11.5	1	E11.5	C endpoint	R3	8904	from_source	Moran_target_variable_genes	491.0
+hold_E11.5	1	E11.5	C endpoint	R3	8904	from_source	Moran_joint_variable_genes	491.0
+hold_E11.5	1	E11.5	C endpoint	R3	8904	from_source	LR_evaluable_pairs	22.0
+hold_E11.5	1	E11.5	C endpoint	R3	8904	from_source	ZeroDrift	1.7408162192714727
+hold_E11.5	1	E11.5	C endpoint	R3	8904	from_source	JSD_target	0.36808993975133547
+hold_E11.5	1	E11.5	C endpoint	R3	8904	adjacent	PCC_delta_50	0.2970319947529614
+hold_E11.5	1	E11.5	C endpoint	R3	8904	adjacent	DirAcc_delta_50	0.74
+hold_E11.5	1	E11.5	C endpoint	R3	8904	adjacent	PCC_delta_200	0.3016938160441579
+hold_E11.5	1	E11.5	C endpoint	R3	8904	adjacent	DirAcc_delta_200	0.72
+hold_E11.5	1	E11.5	C endpoint	R3	8904	adjacent	RMSE_delta_50	0.36811019627674446
+hold_E11.5	1	E11.5	C endpoint	R3	8904	adjacent	RMSE_delta_200	0.2100271845642255
+hold_E11.5	1	E11.5	C endpoint	moscot	21348	from_source	PCC_delta_50	0.2642552828680139
+hold_E11.5	1	E11.5	C endpoint	moscot	21348	from_source	DirAcc_delta_50	0.78
+hold_E11.5	1	E11.5	C endpoint	moscot	21348	from_source	PCC_delta_200	0.26885752142008235
+hold_E11.5	1	E11.5	C endpoint	moscot	21348	from_source	DirAcc_delta_200	0.7
+hold_E11.5	1	E11.5	C endpoint	moscot	21348	from_source	Moran_agreement_component	0.8485548293175299
+hold_E11.5	1	E11.5	C endpoint	moscot	21348	from_source	LR_CoLoc_F1	0.6666666666666666
+hold_E11.5	1	E11.5	C endpoint	moscot	21348	from_source	Moran_target_variable_genes	491.0
+hold_E11.5	1	E11.5	C endpoint	moscot	21348	from_source	Moran_joint_variable_genes	491.0
+hold_E11.5	1	E11.5	C endpoint	moscot	21348	from_source	LR_evaluable_pairs	22.0
+hold_E11.5	1	E11.5	C endpoint	moscot	21348	from_source	ZeroDrift	1.8423404269072607
+hold_E11.5	1	E11.5	C endpoint	moscot	21348	from_source	JSD_target	0.3680744040028988
+hold_E11.5	1	E11.5	C endpoint	moscot	21348	adjacent	PCC_delta_50	0.2642552828680139
+hold_E11.5	1	E11.5	C endpoint	moscot	21348	adjacent	DirAcc_delta_50	0.78
+hold_E11.5	1	E11.5	C endpoint	moscot	21348	adjacent	PCC_delta_200	0.26885752142008235
+hold_E11.5	1	E11.5	C endpoint	moscot	21348	adjacent	DirAcc_delta_200	0.7
+hold_E11.5	1	E11.5	C endpoint	moscot	21348	adjacent	RMSE_delta_50	0.33701107596131175
+hold_E11.5	1	E11.5	C endpoint	moscot	21348	adjacent	RMSE_delta_200	0.1937544445069043
+hold_E11.5	1	E11.5	C + F regional RNA	R3	8904	from_source	PCC_delta_50	0.3260507895590336
+hold_E11.5	1	E11.5	C + F regional RNA	R3	8904	from_source	DirAcc_delta_50	0.8
+hold_E11.5	1	E11.5	C + F regional RNA	R3	8904	from_source	PCC_delta_200	0.3337157937299003
+hold_E11.5	1	E11.5	C + F regional RNA	R3	8904	from_source	DirAcc_delta_200	0.735
+hold_E11.5	1	E11.5	C + F regional RNA	R3	8904	from_source	Moran_agreement_component	0.8729502837074442
+hold_E11.5	1	E11.5	C + F regional RNA	R3	8904	from_source	LR_CoLoc_F1	0.6428571428571429
+hold_E11.5	1	E11.5	C + F regional RNA	R3	8904	from_source	Moran_target_variable_genes	491.0
+hold_E11.5	1	E11.5	C + F regional RNA	R3	8904	from_source	Moran_joint_variable_genes	491.0
+hold_E11.5	1	E11.5	C + F regional RNA	R3	8904	from_source	LR_evaluable_pairs	22.0
+hold_E11.5	1	E11.5	C + F regional RNA	R3	8904	from_source	ZeroDrift	1.717942148414657
+hold_E11.5	1	E11.5	C + F regional RNA	R3	8904	from_source	JSD_target	0.3680852414021451
+hold_E11.5	1	E11.5	C + F regional RNA	R3	8904	adjacent	PCC_delta_50	0.3260507895590336
+hold_E11.5	1	E11.5	C + F regional RNA	R3	8904	adjacent	DirAcc_delta_50	0.8
+hold_E11.5	1	E11.5	C + F regional RNA	R3	8904	adjacent	PCC_delta_200	0.3337157937299003
+hold_E11.5	1	E11.5	C + F regional RNA	R3	8904	adjacent	DirAcc_delta_200	0.735
+hold_E11.5	1	E11.5	C + F regional RNA	R3	8904	adjacent	RMSE_delta_50	0.3412385124911631
+hold_E11.5	1	E11.5	C + F regional RNA	R3	8904	adjacent	RMSE_delta_200	0.1939293798784433
+hold_E11.5	1	E11.5	C + F regional RNA	moscot	21348	from_source	PCC_delta_50	0.2849810619790428
+hold_E11.5	1	E11.5	C + F regional RNA	moscot	21348	from_source	DirAcc_delta_50	0.78
+hold_E11.5	1	E11.5	C + F regional RNA	moscot	21348	from_source	PCC_delta_200	0.2951241398347989
+hold_E11.5	1	E11.5	C + F regional RNA	moscot	21348	from_source	DirAcc_delta_200	0.75
+hold_E11.5	1	E11.5	C + F regional RNA	moscot	21348	from_source	Moran_agreement_component	0.8843387201719822
+hold_E11.5	1	E11.5	C + F regional RNA	moscot	21348	from_source	LR_CoLoc_F1	0.46153846153846156
+hold_E11.5	1	E11.5	C + F regional RNA	moscot	21348	from_source	Moran_target_variable_genes	491.0
+hold_E11.5	1	E11.5	C + F regional RNA	moscot	21348	from_source	Moran_joint_variable_genes	491.0
+hold_E11.5	1	E11.5	C + F regional RNA	moscot	21348	from_source	LR_evaluable_pairs	22.0
+hold_E11.5	1	E11.5	C + F regional RNA	moscot	21348	from_source	ZeroDrift	2.099939032786828
+hold_E11.5	1	E11.5	C + F regional RNA	moscot	21348	from_source	JSD_target	0.3681208501597199
+hold_E11.5	1	E11.5	C + F regional RNA	moscot	21348	adjacent	PCC_delta_50	0.2849810619790428
+hold_E11.5	1	E11.5	C + F regional RNA	moscot	21348	adjacent	DirAcc_delta_50	0.78
+hold_E11.5	1	E11.5	C + F regional RNA	moscot	21348	adjacent	PCC_delta_200	0.2951241398347989
+hold_E11.5	1	E11.5	C + F regional RNA	moscot	21348	adjacent	DirAcc_delta_200	0.75
+hold_E11.5	1	E11.5	C + F regional RNA	moscot	21348	adjacent	RMSE_delta_50	0.3281467044063206
+hold_E11.5	1	E11.5	C + F regional RNA	moscot	21348	adjacent	RMSE_delta_200	0.18697123815706002
+hold_E11.5	1	E11.5	C two-step	R3	8904	adjacent	PCC_delta_50	0.2424450611584341
+hold_E11.5	1	E11.5	C two-step	R3	8904	adjacent	DirAcc_delta_50	0.74
+hold_E11.5	1	E11.5	C two-step	R3	8904	adjacent	PCC_delta_200	0.24591461511704732
+hold_E11.5	1	E11.5	C two-step	R3	8904	adjacent	DirAcc_delta_200	0.705
+hold_E11.5	1	E11.5	C two-step	R3	8904	adjacent	RMSE_delta_50	0.4106961585896381
+hold_E11.5	1	E11.5	C two-step	R3	8904	adjacent	RMSE_delta_200	0.23423389657345053
+hold_E11.5	1	E11.5	C two-step	R3	8904	from_source	PCC_delta_50	0.2424450611584341
+hold_E11.5	1	E11.5	C two-step	R3	8904	from_source	DirAcc_delta_50	0.74
+hold_E11.5	1	E11.5	C two-step	R3	8904	from_source	PCC_delta_200	0.24591461511704732
+hold_E11.5	1	E11.5	C two-step	R3	8904	from_source	DirAcc_delta_200	0.705
+hold_E11.5	1	E11.5	C two-step	R3	8904	from_source	Moran_agreement_component	0.8823564404929898
+hold_E11.5	1	E11.5	C two-step	R3	8904	from_source	LR_CoLoc_F1	0.5714285714285714
+hold_E11.5	1	E11.5	C two-step	R3	8904	from_source	Moran_target_variable_genes	491
+hold_E11.5	1	E11.5	C two-step	R3	8904	from_source	Moran_joint_variable_genes	491
+hold_E11.5	1	E11.5	C two-step	R3	8904	from_source	LR_evaluable_pairs	22
+hold_E11.5	1	E11.5	C two-step	R3	8904	from_source	ZeroDrift	1.5786417715416583
+hold_E11.5	1	E11.5	C two-step	R3	8904	from_source	JSD_target	0.36810460676913587
+hold_E11.5	1	E11.5	C two-step	moscot	21348	adjacent	PCC_delta_50	0.26200223442434106
+hold_E11.5	1	E11.5	C two-step	moscot	21348	adjacent	DirAcc_delta_50	0.76
+hold_E11.5	1	E11.5	C two-step	moscot	21348	adjacent	PCC_delta_200	0.26804454439889225
+hold_E11.5	1	E11.5	C two-step	moscot	21348	adjacent	DirAcc_delta_200	0.705
+hold_E11.5	1	E11.5	C two-step	moscot	21348	adjacent	RMSE_delta_50	0.380290746926771
+hold_E11.5	1	E11.5	C two-step	moscot	21348	adjacent	RMSE_delta_200	0.21638942027249633
+hold_E11.5	1	E11.5	C two-step	moscot	21348	from_source	PCC_delta_50	0.26200223442434106
+hold_E11.5	1	E11.5	C two-step	moscot	21348	from_source	DirAcc_delta_50	0.76
+hold_E11.5	1	E11.5	C two-step	moscot	21348	from_source	PCC_delta_200	0.26804454439889225
+hold_E11.5	1	E11.5	C two-step	moscot	21348	from_source	DirAcc_delta_200	0.705
+hold_E11.5	1	E11.5	C two-step	moscot	21348	from_source	Moran_agreement_component	0.8398251517799054
+hold_E11.5	1	E11.5	C two-step	moscot	21348	from_source	LR_CoLoc_F1	0.6206896551724138
+hold_E11.5	1	E11.5	C two-step	moscot	21348	from_source	Moran_target_variable_genes	491
+hold_E11.5	1	E11.5	C two-step	moscot	21348	from_source	Moran_joint_variable_genes	491
+hold_E11.5	1	E11.5	C two-step	moscot	21348	from_source	LR_evaluable_pairs	22
+hold_E11.5	1	E11.5	C two-step	moscot	21348	from_source	ZeroDrift	3.439379333416854
+hold_E11.5	1	E11.5	C two-step	moscot	21348	from_source	JSD_target	0.3685621671014126
+hold_E11.5	1	E11.5	CDEF R4	R3	8904	adjacent	PCC_delta_50	0.14883715710629405
+hold_E11.5	1	E11.5	CDEF R4	R3	8904	adjacent	DirAcc_delta_50	0.7
+hold_E11.5	1	E11.5	CDEF R4	R3	8904	adjacent	PCC_delta_200	0.16214140463466692
+hold_E11.5	1	E11.5	CDEF R4	R3	8904	adjacent	DirAcc_delta_200	0.595
+hold_E11.5	1	E11.5	CDEF R4	R3	8904	adjacent	predicted_RMS_50	0.25610462064253225
+hold_E11.5	1	E11.5	CDEF R4	R3	8904	adjacent	observed_RMS_50	0.22547938458730246
+hold_E11.5	1	E11.5	CDEF R4	R3	8904	adjacent	RMSE_delta_50	0.29764404852636256
+hold_E11.5	1	E11.5	CDEF R4	R3	8904	adjacent	predicted_RMS_200	0.1693994600166088
+hold_E11.5	1	E11.5	CDEF R4	R3	8904	adjacent	observed_RMS_200	0.1169684832470292
+hold_E11.5	1	E11.5	CDEF R4	R3	8904	adjacent	RMSE_delta_200	0.1865208267688324
+hold_E11.5	1	E11.5	CDEF R4	R3	8904	from_source	PCC_delta_50	0.14883715710629405
+hold_E11.5	1	E11.5	CDEF R4	R3	8904	from_source	DirAcc_delta_50	0.7
+hold_E11.5	1	E11.5	CDEF R4	R3	8904	from_source	PCC_delta_200	0.16214140463466692
+hold_E11.5	1	E11.5	CDEF R4	R3	8904	from_source	DirAcc_delta_200	0.595
+hold_E11.5	1	E11.5	CDEF R4	R3	8904	from_source	Moran_agreement_component	0.8839135142675334
+hold_E11.5	1	E11.5	CDEF R4	R3	8904	from_source	LR_CoLoc_F1	0.8148148148148148
+hold_E11.5	1	E11.5	CDEF R4	R3	8904	from_source	Moran_target_variable_genes	491
+hold_E11.5	1	E11.5	CDEF R4	R3	8904	from_source	Moran_joint_variable_genes	491
+hold_E11.5	1	E11.5	CDEF R4	R3	8904	from_source	LR_evaluable_pairs	22
+hold_E11.5	1	E11.5	CDEF R4	R3	8904	from_source	ZeroDrift	1.986583739920628
+hold_E11.5	1	E11.5	CDEF R4	R3	8904	from_source	JSD_target	0.3680867795083727
+hold_E11.5	1	E11.5	CDEF R4	moscot	21348	adjacent	PCC_delta_50	0.2490918723724918
+hold_E11.5	1	E11.5	CDEF R4	moscot	21348	adjacent	DirAcc_delta_50	0.82
+hold_E11.5	1	E11.5	CDEF R4	moscot	21348	adjacent	PCC_delta_200	0.22600257243177843
+hold_E11.5	1	E11.5	CDEF R4	moscot	21348	adjacent	DirAcc_delta_200	0.73
+hold_E11.5	1	E11.5	CDEF R4	moscot	21348	adjacent	predicted_RMS_50	0.1085450009599554
+hold_E11.5	1	E11.5	CDEF R4	moscot	21348	adjacent	observed_RMS_50	0.22547938458730246
+hold_E11.5	1	E11.5	CDEF R4	moscot	21348	adjacent	RMSE_delta_50	0.21648416169201845
+hold_E11.5	1	E11.5	CDEF R4	moscot	21348	adjacent	predicted_RMS_200	0.08189672084366043
+hold_E11.5	1	E11.5	CDEF R4	moscot	21348	adjacent	observed_RMS_200	0.1169684832470292
+hold_E11.5	1	E11.5	CDEF R4	moscot	21348	adjacent	RMSE_delta_200	0.12565905741849406
+hold_E11.5	1	E11.5	CDEF R4	moscot	21348	from_source	PCC_delta_50	0.2490918723724918
+hold_E11.5	1	E11.5	CDEF R4	moscot	21348	from_source	DirAcc_delta_50	0.82
+hold_E11.5	1	E11.5	CDEF R4	moscot	21348	from_source	PCC_delta_200	0.22600257243177843
+hold_E11.5	1	E11.5	CDEF R4	moscot	21348	from_source	DirAcc_delta_200	0.73
+hold_E11.5	1	E11.5	CDEF R4	moscot	21348	from_source	Moran_agreement_component	0.9109587064734583
+hold_E11.5	1	E11.5	CDEF R4	moscot	21348	from_source	LR_CoLoc_F1	0.7692307692307693
+hold_E11.5	1	E11.5	CDEF R4	moscot	21348	from_source	Moran_target_variable_genes	491
+hold_E11.5	1	E11.5	CDEF R4	moscot	21348	from_source	Moran_joint_variable_genes	491
+hold_E11.5	1	E11.5	CDEF R4	moscot	21348	from_source	LR_evaluable_pairs	22
+hold_E11.5	1	E11.5	CDEF R4	moscot	21348	from_source	ZeroDrift	1.9334796030221686
+hold_E11.5	1	E11.5	CDEF R4	moscot	21348	from_source	JSD_target	0.36808541082739016
+rollout_E9.5_4steps	1	E10.5	moscot adapted	moscot	12312	from_source	PCC_delta_50	0.4541915969802199
+rollout_E9.5_4steps	1	E10.5	moscot adapted	moscot	12312	from_source	DirAcc_delta_50	0.7
+rollout_E9.5_4steps	1	E10.5	moscot adapted	moscot	12312	from_source	PCC_delta_200	0.3855781106818416
+rollout_E9.5_4steps	1	E10.5	moscot adapted	moscot	12312	from_source	DirAcc_delta_200	0.725
+rollout_E9.5_4steps	1	E10.5	moscot adapted	moscot	12312	from_source	JSD_target	0.4063627133982924
+rollout_E9.5_4steps	1	E10.5	moscot adapted	moscot	12312	from_source	Moran_agreement_component	0.8842440487300297
+rollout_E9.5_4steps	1	E10.5	moscot adapted	moscot	12312	from_source	LR_CoLoc_F1	0.8
+rollout_E9.5_4steps	1	E10.5	moscot adapted	moscot	12312	from_source	rollout_expression_JSD	0.11457300476640914
+rollout_E9.5_4steps	1	E10.5	moscot adapted	moscot	12312	adjacent	PCC_delta_50	0.45419159120032154
+rollout_E9.5_4steps	1	E10.5	moscot adapted	moscot	12312	adjacent	DirAcc_delta_50	0.7
+rollout_E9.5_4steps	1	E10.5	moscot adapted	moscot	12312	adjacent	PCC_delta_200	0.3855781066871556
+rollout_E9.5_4steps	1	E10.5	moscot adapted	moscot	12312	adjacent	DirAcc_delta_200	0.725
+rollout_E9.5_4steps	1	E10.5	moscot adapted	moscot	12312	adjacent	RMSE_delta_50	0.3539875897014049
+rollout_E9.5_4steps	2	E11.5	moscot adapted	moscot	12312	from_source	PCC_delta_50	0.695591559897706
+rollout_E9.5_4steps	2	E11.5	moscot adapted	moscot	12312	from_source	DirAcc_delta_50	0.78
+rollout_E9.5_4steps	2	E11.5	moscot adapted	moscot	12312	from_source	PCC_delta_200	0.4726351073364848
+rollout_E9.5_4steps	2	E11.5	moscot adapted	moscot	12312	from_source	DirAcc_delta_200	0.8
+rollout_E9.5_4steps	2	E11.5	moscot adapted	moscot	12312	from_source	JSD_target	0.38915726621993046
+rollout_E9.5_4steps	2	E11.5	moscot adapted	moscot	12312	from_source	Moran_agreement_component	0.7725073578695275
+rollout_E9.5_4steps	2	E11.5	moscot adapted	moscot	12312	from_source	LR_CoLoc_F1	0.7333333333333333
+rollout_E9.5_4steps	2	E11.5	moscot adapted	moscot	12312	from_source	rollout_expression_JSD	0.13737564921452425
+rollout_E9.5_4steps	2	E11.5	moscot adapted	moscot	12312	adjacent	PCC_delta_50	0.3202362193700436
+rollout_E9.5_4steps	2	E11.5	moscot adapted	moscot	12312	adjacent	DirAcc_delta_50	0.7
+rollout_E9.5_4steps	2	E11.5	moscot adapted	moscot	12312	adjacent	PCC_delta_200	0.22186803635563584
+rollout_E9.5_4steps	2	E11.5	moscot adapted	moscot	12312	adjacent	DirAcc_delta_200	0.59
+rollout_E9.5_4steps	2	E11.5	moscot adapted	moscot	12312	adjacent	RMSE_delta_50	0.21142613943598126
+rollout_E9.5_4steps	3	E12.5	moscot adapted	moscot	12312	from_source	PCC_delta_50	0.9557599840079595
+rollout_E9.5_4steps	3	E12.5	moscot adapted	moscot	12312	from_source	DirAcc_delta_50	0.96
+rollout_E9.5_4steps	3	E12.5	moscot adapted	moscot	12312	from_source	PCC_delta_200	0.9184340508243136
+rollout_E9.5_4steps	3	E12.5	moscot adapted	moscot	12312	from_source	DirAcc_delta_200	0.845
+rollout_E9.5_4steps	3	E12.5	moscot adapted	moscot	12312	from_source	JSD_target	0.5092395553342332
+rollout_E9.5_4steps	3	E12.5	moscot adapted	moscot	12312	from_source	Moran_agreement_component	0.7737600865650872
+rollout_E9.5_4steps	3	E12.5	moscot adapted	moscot	12312	from_source	LR_CoLoc_F1	0.625
+rollout_E9.5_4steps	3	E12.5	moscot adapted	moscot	12312	from_source	RolloutDiv_T3	0.015487339853431592
+rollout_E9.5_4steps	3	E12.5	moscot adapted	moscot	12312	from_source	rollout_expression_JSD	0.14554768447327232
+rollout_E9.5_4steps	3	E12.5	moscot adapted	moscot	12312	adjacent	PCC_delta_50	0.36067279831055343
+rollout_E9.5_4steps	3	E12.5	moscot adapted	moscot	12312	adjacent	DirAcc_delta_50	0.46
+rollout_E9.5_4steps	3	E12.5	moscot adapted	moscot	12312	adjacent	PCC_delta_200	0.23196091743757746
+rollout_E9.5_4steps	3	E12.5	moscot adapted	moscot	12312	adjacent	DirAcc_delta_200	0.5
+rollout_E9.5_4steps	3	E12.5	moscot adapted	moscot	12312	adjacent	RMSE_delta_50	0.2524316978396233
+rollout_E9.5_4steps	4	E13.5	moscot adapted	moscot	12312	from_source	PCC_delta_50	0.9530285222159616
+rollout_E9.5_4steps	4	E13.5	moscot adapted	moscot	12312	from_source	DirAcc_delta_50	0.96
+rollout_E9.5_4steps	4	E13.5	moscot adapted	moscot	12312	from_source	PCC_delta_200	0.9267617026678883
+rollout_E9.5_4steps	4	E13.5	moscot adapted	moscot	12312	from_source	DirAcc_delta_200	0.895
+rollout_E9.5_4steps	4	E13.5	moscot adapted	moscot	12312	from_source	JSD_target	0.5274468634733585
+rollout_E9.5_4steps	4	E13.5	moscot adapted	moscot	12312	from_source	Moran_agreement_component	0.7482362271098791
+rollout_E9.5_4steps	4	E13.5	moscot adapted	moscot	12312	from_source	LR_CoLoc_F1	0.6666666666666666
+rollout_E9.5_4steps	4	E13.5	moscot adapted	moscot	12312	from_source	RolloutDiv_T4	0.009799003916449842
+rollout_E9.5_4steps	4	E13.5	moscot adapted	moscot	12312	from_source	rollout_expression_JSD	0.14397001651575866
+rollout_E9.5_4steps	4	E13.5	moscot adapted	moscot	12312	adjacent	PCC_delta_50	0.12560702284535138
+rollout_E9.5_4steps	4	E13.5	moscot adapted	moscot	12312	adjacent	DirAcc_delta_50	0.68
+rollout_E9.5_4steps	4	E13.5	moscot adapted	moscot	12312	adjacent	PCC_delta_200	0.11931721644552451
+rollout_E9.5_4steps	4	E13.5	moscot adapted	moscot	12312	adjacent	DirAcc_delta_200	0.57
+rollout_E9.5_4steps	4	E13.5	moscot adapted	moscot	12312	adjacent	RMSE_delta_50	0.23061792332811806
+rollout_E9.5_4steps	1	E10.5	C endpoint	R3	4848	from_source	PCC_delta_50	0.38278520517342407
+rollout_E9.5_4steps	1	E10.5	C endpoint	R3	4848	from_source	DirAcc_delta_50	0.68
+rollout_E9.5_4steps	1	E10.5	C endpoint	R3	4848	from_source	PCC_delta_200	0.25419153394702076
+rollout_E9.5_4steps	1	E10.5	C endpoint	R3	4848	from_source	DirAcc_delta_200	0.6
+rollout_E9.5_4steps	1	E10.5	C endpoint	R3	4848	from_source	Moran_agreement_component	0.9490689320297844
+rollout_E9.5_4steps	1	E10.5	C endpoint	R3	4848	from_source	LR_CoLoc_F1	0.6875
+rollout_E9.5_4steps	1	E10.5	C endpoint	R3	4848	from_source	Moran_target_variable_genes	491.0
+rollout_E9.5_4steps	1	E10.5	C endpoint	R3	4848	from_source	Moran_joint_variable_genes	491.0
+rollout_E9.5_4steps	1	E10.5	C endpoint	R3	4848	from_source	LR_evaluable_pairs	22.0
+rollout_E9.5_4steps	1	E10.5	C endpoint	R3	4848	from_source	ZeroDrift	1.365003392425423
+rollout_E9.5_4steps	1	E10.5	C endpoint	R3	4848	from_source	JSD_target	0.4064001084548466
+rollout_E9.5_4steps	1	E10.5	C endpoint	R3	4848	from_source	rollout_expression_JSD	0.1254560657009574
+rollout_E9.5_4steps	1	E10.5	C endpoint	R3	4848	adjacent	PCC_delta_50	0.38278520517342407
+rollout_E9.5_4steps	1	E10.5	C endpoint	R3	4848	adjacent	DirAcc_delta_50	0.68
+rollout_E9.5_4steps	1	E10.5	C endpoint	R3	4848	adjacent	PCC_delta_200	0.25419153394702076
+rollout_E9.5_4steps	1	E10.5	C endpoint	R3	4848	adjacent	DirAcc_delta_200	0.6
+rollout_E9.5_4steps	1	E10.5	C endpoint	R3	4848	adjacent	RMSE_delta_50	0.39064751206166254
+rollout_E9.5_4steps	1	E10.5	C endpoint	R3	4848	adjacent	RMSE_delta_200	0.23315326603179387
+rollout_E9.5_4steps	2	E11.5	C endpoint	R3	4848	from_source	PCC_delta_50	0.5640010266482988
+rollout_E9.5_4steps	2	E11.5	C endpoint	R3	4848	from_source	DirAcc_delta_50	0.72
+rollout_E9.5_4steps	2	E11.5	C endpoint	R3	4848	from_source	PCC_delta_200	0.4171266197712859
+rollout_E9.5_4steps	2	E11.5	C endpoint	R3	4848	from_source	DirAcc_delta_200	0.685
+rollout_E9.5_4steps	2	E11.5	C endpoint	R3	4848	from_source	Moran_agreement_component	0.9124641790292013
+rollout_E9.5_4steps	2	E11.5	C endpoint	R3	4848	from_source	LR_CoLoc_F1	0.7741935483870968
+rollout_E9.5_4steps	2	E11.5	C endpoint	R3	4848	from_source	Moran_target_variable_genes	491.0
+rollout_E9.5_4steps	2	E11.5	C endpoint	R3	4848	from_source	Moran_joint_variable_genes	491.0
+rollout_E9.5_4steps	2	E11.5	C endpoint	R3	4848	from_source	LR_evaluable_pairs	22.0
+rollout_E9.5_4steps	2	E11.5	C endpoint	R3	4848	from_source	ZeroDrift	1.365003392425423
+rollout_E9.5_4steps	2	E11.5	C endpoint	R3	4848	from_source	JSD_target	0.38913258961046193
+rollout_E9.5_4steps	2	E11.5	C endpoint	R3	4848	from_source	rollout_expression_JSD	0.09053414647548166
+rollout_E9.5_4steps	2	E11.5	C endpoint	R3	4848	adjacent	PCC_delta_50	-0.2820245037424384
+rollout_E9.5_4steps	2	E11.5	C endpoint	R3	4848	adjacent	DirAcc_delta_50	0.52
+rollout_E9.5_4steps	2	E11.5	C endpoint	R3	4848	adjacent	PCC_delta_200	-0.169115927050911
+rollout_E9.5_4steps	2	E11.5	C endpoint	R3	4848	adjacent	DirAcc_delta_200	0.545
+rollout_E9.5_4steps	2	E11.5	C endpoint	R3	4848	adjacent	RMSE_delta_50	0.2447625119729051
+rollout_E9.5_4steps	2	E11.5	C endpoint	R3	4848	adjacent	RMSE_delta_200	0.13437835091978378
+rollout_E9.5_4steps	3	E12.5	C endpoint	R3	4848	from_source	PCC_delta_50	0.8557934679549702
+rollout_E9.5_4steps	3	E12.5	C endpoint	R3	4848	from_source	DirAcc_delta_50	0.86
+rollout_E9.5_4steps	3	E12.5	C endpoint	R3	4848	from_source	PCC_delta_200	0.8216829502975291
+rollout_E9.5_4steps	3	E12.5	C endpoint	R3	4848	from_source	DirAcc_delta_200	0.755
+rollout_E9.5_4steps	3	E12.5	C endpoint	R3	4848	from_source	Moran_agreement_component	0.8936868580171798
+rollout_E9.5_4steps	3	E12.5	C endpoint	R3	4848	from_source	LR_CoLoc_F1	0.8108108108108109
+rollout_E9.5_4steps	3	E12.5	C endpoint	R3	4848	from_source	Moran_target_variable_genes	491.0
+rollout_E9.5_4steps	3	E12.5	C endpoint	R3	4848	from_source	Moran_joint_variable_genes	491.0
+rollout_E9.5_4steps	3	E12.5	C endpoint	R3	4848	from_source	LR_evaluable_pairs	22.0
+rollout_E9.5_4steps	3	E12.5	C endpoint	R3	4848	from_source	ZeroDrift	1.365003392425423
+rollout_E9.5_4steps	3	E12.5	C endpoint	R3	4848	from_source	JSD_target	0.5093127614886438
+rollout_E9.5_4steps	3	E12.5	C endpoint	R3	4848	from_source	rollout_expression_JSD	0.07793942492200928
+rollout_E9.5_4steps	3	E12.5	C endpoint	R3	4848	from_source	RolloutDiv_T3	-0.023758320389474064
+rollout_E9.5_4steps	3	E12.5	C endpoint	R3	4848	adjacent	PCC_delta_50	0.3848617902939481
+rollout_E9.5_4steps	3	E12.5	C endpoint	R3	4848	adjacent	DirAcc_delta_50	0.62
+rollout_E9.5_4steps	3	E12.5	C endpoint	R3	4848	adjacent	PCC_delta_200	0.33223669776196163
+rollout_E9.5_4steps	3	E12.5	C endpoint	R3	4848	adjacent	DirAcc_delta_200	0.39
+rollout_E9.5_4steps	3	E12.5	C endpoint	R3	4848	adjacent	RMSE_delta_50	0.2410012512074082
+rollout_E9.5_4steps	3	E12.5	C endpoint	R3	4848	adjacent	RMSE_delta_200	0.12881605438162258
+rollout_E9.5_4steps	4	E13.5	C endpoint	R3	4848	from_source	PCC_delta_50	0.8060276085478626
+rollout_E9.5_4steps	4	E13.5	C endpoint	R3	4848	from_source	DirAcc_delta_50	0.88
+rollout_E9.5_4steps	4	E13.5	C endpoint	R3	4848	from_source	PCC_delta_200	0.7380918166368717
+rollout_E9.5_4steps	4	E13.5	C endpoint	R3	4848	from_source	DirAcc_delta_200	0.8
+rollout_E9.5_4steps	4	E13.5	C endpoint	R3	4848	from_source	Moran_agreement_component	0.9433179816704195
+rollout_E9.5_4steps	4	E13.5	C endpoint	R3	4848	from_source	LR_CoLoc_F1	0.8235294117647058
+rollout_E9.5_4steps	4	E13.5	C endpoint	R3	4848	from_source	Moran_target_variable_genes	491.0
+rollout_E9.5_4steps	4	E13.5	C endpoint	R3	4848	from_source	Moran_joint_variable_genes	491.0
+rollout_E9.5_4steps	4	E13.5	C endpoint	R3	4848	from_source	LR_evaluable_pairs	22.0
+rollout_E9.5_4steps	4	E13.5	C endpoint	R3	4848	from_source	ZeroDrift	1.365003392425423
+rollout_E9.5_4steps	4	E13.5	C endpoint	R3	4848	from_source	JSD_target	0.527587538994559
+rollout_E9.5_4steps	4	E13.5	C endpoint	R3	4848	from_source	rollout_expression_JSD	0.07307701581588408
+rollout_E9.5_4steps	4	E13.5	C endpoint	R3	4848	from_source	RolloutDiv_T4	-0.017459683295024443
+rollout_E9.5_4steps	4	E13.5	C endpoint	R3	4848	adjacent	PCC_delta_50	-0.04969772421207064
+rollout_E9.5_4steps	4	E13.5	C endpoint	R3	4848	adjacent	DirAcc_delta_50	0.64
+rollout_E9.5_4steps	4	E13.5	C endpoint	R3	4848	adjacent	PCC_delta_200	0.019128360531327163
+rollout_E9.5_4steps	4	E13.5	C endpoint	R3	4848	adjacent	DirAcc_delta_200	0.675
+rollout_E9.5_4steps	4	E13.5	C endpoint	R3	4848	adjacent	RMSE_delta_50	0.230867628119343
+rollout_E9.5_4steps	4	E13.5	C endpoint	R3	4848	adjacent	RMSE_delta_200	0.1201538872425238
+rollout_E9.5_4steps	1	E10.5	C endpoint	moscot	12312	from_source	PCC_delta_50	0.4461577138676163
+rollout_E9.5_4steps	1	E10.5	C endpoint	moscot	12312	from_source	DirAcc_delta_50	0.8
+rollout_E9.5_4steps	1	E10.5	C endpoint	moscot	12312	from_source	PCC_delta_200	0.34469113640646465
+rollout_E9.5_4steps	1	E10.5	C endpoint	moscot	12312	from_source	DirAcc_delta_200	0.68
+rollout_E9.5_4steps	1	E10.5	C endpoint	moscot	12312	from_source	Moran_agreement_component	0.9434528687652254
+rollout_E9.5_4steps	1	E10.5	C endpoint	moscot	12312	from_source	LR_CoLoc_F1	0.6428571428571429
+rollout_E9.5_4steps	1	E10.5	C endpoint	moscot	12312	from_source	Moran_target_variable_genes	491.0
+rollout_E9.5_4steps	1	E10.5	C endpoint	moscot	12312	from_source	Moran_joint_variable_genes	491.0
+rollout_E9.5_4steps	1	E10.5	C endpoint	moscot	12312	from_source	LR_evaluable_pairs	22.0
+rollout_E9.5_4steps	1	E10.5	C endpoint	moscot	12312	from_source	ZeroDrift	1.7999455694536983
+rollout_E9.5_4steps	1	E10.5	C endpoint	moscot	12312	from_source	JSD_target	0.40662899367818645
+rollout_E9.5_4steps	1	E10.5	C endpoint	moscot	12312	from_source	rollout_expression_JSD	0.09282974210587797
+rollout_E9.5_4steps	1	E10.5	C endpoint	moscot	12312	adjacent	PCC_delta_50	0.4461577138676163
+rollout_E9.5_4steps	1	E10.5	C endpoint	moscot	12312	adjacent	DirAcc_delta_50	0.8
+rollout_E9.5_4steps	1	E10.5	C endpoint	moscot	12312	adjacent	PCC_delta_200	0.34469113640646465
+rollout_E9.5_4steps	1	E10.5	C endpoint	moscot	12312	adjacent	DirAcc_delta_200	0.68
+rollout_E9.5_4steps	1	E10.5	C endpoint	moscot	12312	adjacent	RMSE_delta_50	0.35577438363019553
+rollout_E9.5_4steps	1	E10.5	C endpoint	moscot	12312	adjacent	RMSE_delta_200	0.21245291205200342
+rollout_E9.5_4steps	2	E11.5	C endpoint	moscot	12312	from_source	PCC_delta_50	0.6752177777913975
+rollout_E9.5_4steps	2	E11.5	C endpoint	moscot	12312	from_source	DirAcc_delta_50	0.74
+rollout_E9.5_4steps	2	E11.5	C endpoint	moscot	12312	from_source	PCC_delta_200	0.43132755765069114
+rollout_E9.5_4steps	2	E11.5	C endpoint	moscot	12312	from_source	DirAcc_delta_200	0.72
+rollout_E9.5_4steps	2	E11.5	C endpoint	moscot	12312	from_source	Moran_agreement_component	0.9040445373234244
+rollout_E9.5_4steps	2	E11.5	C endpoint	moscot	12312	from_source	LR_CoLoc_F1	0.6666666666666666
+rollout_E9.5_4steps	2	E11.5	C endpoint	moscot	12312	from_source	Moran_target_variable_genes	491.0
+rollout_E9.5_4steps	2	E11.5	C endpoint	moscot	12312	from_source	Moran_joint_variable_genes	491.0
+rollout_E9.5_4steps	2	E11.5	C endpoint	moscot	12312	from_source	LR_evaluable_pairs	22.0
+rollout_E9.5_4steps	2	E11.5	C endpoint	moscot	12312	from_source	ZeroDrift	1.7999455694536983
+rollout_E9.5_4steps	2	E11.5	C endpoint	moscot	12312	from_source	JSD_target	0.3889599843952173
+rollout_E9.5_4steps	2	E11.5	C endpoint	moscot	12312	from_source	rollout_expression_JSD	0.06296635029172451
+rollout_E9.5_4steps	2	E11.5	C endpoint	moscot	12312	adjacent	PCC_delta_50	-0.46319968162123015
+rollout_E9.5_4steps	2	E11.5	C endpoint	moscot	12312	adjacent	DirAcc_delta_50	0.52
+rollout_E9.5_4steps	2	E11.5	C endpoint	moscot	12312	adjacent	PCC_delta_200	-0.3154325896844408
+rollout_E9.5_4steps	2	E11.5	C endpoint	moscot	12312	adjacent	DirAcc_delta_200	0.55
+rollout_E9.5_4steps	2	E11.5	C endpoint	moscot	12312	adjacent	RMSE_delta_50	0.27558880119955753
+rollout_E9.5_4steps	2	E11.5	C endpoint	moscot	12312	adjacent	RMSE_delta_200	0.15122236211779833
+rollout_E9.5_4steps	3	E12.5	C endpoint	moscot	12312	from_source	PCC_delta_50	0.854978244098443
+rollout_E9.5_4steps	3	E12.5	C endpoint	moscot	12312	from_source	DirAcc_delta_50	0.84
+rollout_E9.5_4steps	3	E12.5	C endpoint	moscot	12312	from_source	PCC_delta_200	0.8328021130884833
+rollout_E9.5_4steps	3	E12.5	C endpoint	moscot	12312	from_source	DirAcc_delta_200	0.73
+rollout_E9.5_4steps	3	E12.5	C endpoint	moscot	12312	from_source	Moran_agreement_component	0.889874793965181
+rollout_E9.5_4steps	3	E12.5	C endpoint	moscot	12312	from_source	LR_CoLoc_F1	0.5185185185185185
+rollout_E9.5_4steps	3	E12.5	C endpoint	moscot	12312	from_source	Moran_target_variable_genes	491.0
+rollout_E9.5_4steps	3	E12.5	C endpoint	moscot	12312	from_source	Moran_joint_variable_genes	491.0
+rollout_E9.5_4steps	3	E12.5	C endpoint	moscot	12312	from_source	LR_evaluable_pairs	22.0
+rollout_E9.5_4steps	3	E12.5	C endpoint	moscot	12312	from_source	ZeroDrift	1.7999455694536983
+rollout_E9.5_4steps	3	E12.5	C endpoint	moscot	12312	from_source	JSD_target	0.5093533393690581
+rollout_E9.5_4steps	3	E12.5	C endpoint	moscot	12312	from_source	rollout_expression_JSD	0.051491153449344663
+rollout_E9.5_4steps	3	E12.5	C endpoint	moscot	12312	from_source	RolloutDiv_T3	-0.02066929432826665
+rollout_E9.5_4steps	3	E12.5	C endpoint	moscot	12312	adjacent	PCC_delta_50	0.46638194870319183
+rollout_E9.5_4steps	3	E12.5	C endpoint	moscot	12312	adjacent	DirAcc_delta_50	0.7
+rollout_E9.5_4steps	3	E12.5	C endpoint	moscot	12312	adjacent	PCC_delta_200	0.4293149237766143
+rollout_E9.5_4steps	3	E12.5	C endpoint	moscot	12312	adjacent	DirAcc_delta_200	0.41
+rollout_E9.5_4steps	3	E12.5	C endpoint	moscot	12312	adjacent	RMSE_delta_50	0.22428237103842727
+rollout_E9.5_4steps	3	E12.5	C endpoint	moscot	12312	adjacent	RMSE_delta_200	0.12296499616223275
+rollout_E9.5_4steps	4	E13.5	C endpoint	moscot	12312	from_source	PCC_delta_50	0.8550983625848576
+rollout_E9.5_4steps	4	E13.5	C endpoint	moscot	12312	from_source	DirAcc_delta_50	0.84
+rollout_E9.5_4steps	4	E13.5	C endpoint	moscot	12312	from_source	PCC_delta_200	0.8022539813197147
+rollout_E9.5_4steps	4	E13.5	C endpoint	moscot	12312	from_source	DirAcc_delta_200	0.805
+rollout_E9.5_4steps	4	E13.5	C endpoint	moscot	12312	from_source	Moran_agreement_component	0.9352868722330075
+rollout_E9.5_4steps	4	E13.5	C endpoint	moscot	12312	from_source	LR_CoLoc_F1	0.6363636363636364
+rollout_E9.5_4steps	4	E13.5	C endpoint	moscot	12312	from_source	Moran_target_variable_genes	491.0
+rollout_E9.5_4steps	4	E13.5	C endpoint	moscot	12312	from_source	Moran_joint_variable_genes	491.0
+rollout_E9.5_4steps	4	E13.5	C endpoint	moscot	12312	from_source	LR_evaluable_pairs	22.0
+rollout_E9.5_4steps	4	E13.5	C endpoint	moscot	12312	from_source	ZeroDrift	1.7999455694536983
+rollout_E9.5_4steps	4	E13.5	C endpoint	moscot	12312	from_source	JSD_target	0.5282821561964752
+rollout_E9.5_4steps	4	E13.5	C endpoint	moscot	12312	from_source	rollout_expression_JSD	0.04632125588489478
+rollout_E9.5_4steps	4	E13.5	C endpoint	moscot	12312	from_source	RolloutDiv_T4	-0.015502828740327728
+rollout_E9.5_4steps	4	E13.5	C endpoint	moscot	12312	adjacent	PCC_delta_50	0.24775058826627572
+rollout_E9.5_4steps	4	E13.5	C endpoint	moscot	12312	adjacent	DirAcc_delta_50	0.68
+rollout_E9.5_4steps	4	E13.5	C endpoint	moscot	12312	adjacent	PCC_delta_200	0.20984737308725945
+rollout_E9.5_4steps	4	E13.5	C endpoint	moscot	12312	adjacent	DirAcc_delta_200	0.66
+rollout_E9.5_4steps	4	E13.5	C endpoint	moscot	12312	adjacent	RMSE_delta_50	0.22155381615588354
+rollout_E9.5_4steps	4	E13.5	C endpoint	moscot	12312	adjacent	RMSE_delta_200	0.11679177807542525
+rollout_E9.5_4steps	1	E10.5	C + F regional RNA	R3	4848	from_source	PCC_delta_50	0.4060182561406417
+rollout_E9.5_4steps	1	E10.5	C + F regional RNA	R3	4848	from_source	DirAcc_delta_50	0.68
+rollout_E9.5_4steps	1	E10.5	C + F regional RNA	R3	4848	from_source	PCC_delta_200	0.2774319157561473
+rollout_E9.5_4steps	1	E10.5	C + F regional RNA	R3	4848	from_source	DirAcc_delta_200	0.575
+rollout_E9.5_4steps	1	E10.5	C + F regional RNA	R3	4848	from_source	Moran_agreement_component	0.9461577344386414
+rollout_E9.5_4steps	1	E10.5	C + F regional RNA	R3	4848	from_source	LR_CoLoc_F1	0.6896551724137931
+rollout_E9.5_4steps	1	E10.5	C + F regional RNA	R3	4848	from_source	Moran_target_variable_genes	491.0
+rollout_E9.5_4steps	1	E10.5	C + F regional RNA	R3	4848	from_source	Moran_joint_variable_genes	491.0
+rollout_E9.5_4steps	1	E10.5	C + F regional RNA	R3	4848	from_source	LR_evaluable_pairs	22.0
+rollout_E9.5_4steps	1	E10.5	C + F regional RNA	R3	4848	from_source	ZeroDrift	1.2757268330479523
+rollout_E9.5_4steps	1	E10.5	C + F regional RNA	R3	4848	from_source	JSD_target	0.4063635703481361
+rollout_E9.5_4steps	1	E10.5	C + F regional RNA	R3	4848	from_source	rollout_expression_JSD	0.12836407971288516
+rollout_E9.5_4steps	1	E10.5	C + F regional RNA	R3	4848	adjacent	PCC_delta_50	0.4060182561406417
+rollout_E9.5_4steps	1	E10.5	C + F regional RNA	R3	4848	adjacent	DirAcc_delta_50	0.68
+rollout_E9.5_4steps	1	E10.5	C + F regional RNA	R3	4848	adjacent	PCC_delta_200	0.2774319157561473
+rollout_E9.5_4steps	1	E10.5	C + F regional RNA	R3	4848	adjacent	DirAcc_delta_200	0.575
+rollout_E9.5_4steps	1	E10.5	C + F regional RNA	R3	4848	adjacent	RMSE_delta_50	0.37469784058931815
+rollout_E9.5_4steps	1	E10.5	C + F regional RNA	R3	4848	adjacent	RMSE_delta_200	0.225978381120564
+rollout_E9.5_4steps	2	E11.5	C + F regional RNA	R3	4848	from_source	PCC_delta_50	0.5734110777670469
+rollout_E9.5_4steps	2	E11.5	C + F regional RNA	R3	4848	from_source	DirAcc_delta_50	0.74
+rollout_E9.5_4steps	2	E11.5	C + F regional RNA	R3	4848	from_source	PCC_delta_200	0.42916993099121864
+rollout_E9.5_4steps	2	E11.5	C + F regional RNA	R3	4848	from_source	DirAcc_delta_200	0.665
+rollout_E9.5_4steps	2	E11.5	C + F regional RNA	R3	4848	from_source	Moran_agreement_component	0.9100506164191638
+rollout_E9.5_4steps	2	E11.5	C + F regional RNA	R3	4848	from_source	LR_CoLoc_F1	0.7142857142857143
+rollout_E9.5_4steps	2	E11.5	C + F regional RNA	R3	4848	from_source	Moran_target_variable_genes	491.0
+rollout_E9.5_4steps	2	E11.5	C + F regional RNA	R3	4848	from_source	Moran_joint_variable_genes	491.0
+rollout_E9.5_4steps	2	E11.5	C + F regional RNA	R3	4848	from_source	LR_evaluable_pairs	22.0
+rollout_E9.5_4steps	2	E11.5	C + F regional RNA	R3	4848	from_source	ZeroDrift	1.2757268330479523
+rollout_E9.5_4steps	2	E11.5	C + F regional RNA	R3	4848	from_source	JSD_target	0.3891575883311335
+rollout_E9.5_4steps	2	E11.5	C + F regional RNA	R3	4848	from_source	rollout_expression_JSD	0.09260361124559681
+rollout_E9.5_4steps	2	E11.5	C + F regional RNA	R3	4848	adjacent	PCC_delta_50	-0.30887860434962633
+rollout_E9.5_4steps	2	E11.5	C + F regional RNA	R3	4848	adjacent	DirAcc_delta_50	0.5
+rollout_E9.5_4steps	2	E11.5	C + F regional RNA	R3	4848	adjacent	PCC_delta_200	-0.1999492520799077
+rollout_E9.5_4steps	2	E11.5	C + F regional RNA	R3	4848	adjacent	DirAcc_delta_200	0.55
+rollout_E9.5_4steps	2	E11.5	C + F regional RNA	R3	4848	adjacent	RMSE_delta_50	0.24714448321520308
+rollout_E9.5_4steps	2	E11.5	C + F regional RNA	R3	4848	adjacent	RMSE_delta_200	0.13462509808314863
+rollout_E9.5_4steps	3	E12.5	C + F regional RNA	R3	4848	from_source	PCC_delta_50	0.8553126202337854
+rollout_E9.5_4steps	3	E12.5	C + F regional RNA	R3	4848	from_source	DirAcc_delta_50	0.84
+rollout_E9.5_4steps	3	E12.5	C + F regional RNA	R3	4848	from_source	PCC_delta_200	0.8308270813180224
+rollout_E9.5_4steps	3	E12.5	C + F regional RNA	R3	4848	from_source	DirAcc_delta_200	0.77
+rollout_E9.5_4steps	3	E12.5	C + F regional RNA	R3	4848	from_source	Moran_agreement_component	0.8923289245708257
+rollout_E9.5_4steps	3	E12.5	C + F regional RNA	R3	4848	from_source	LR_CoLoc_F1	0.7428571428571429
+rollout_E9.5_4steps	3	E12.5	C + F regional RNA	R3	4848	from_source	Moran_target_variable_genes	491.0
+rollout_E9.5_4steps	3	E12.5	C + F regional RNA	R3	4848	from_source	Moran_joint_variable_genes	491.0
+rollout_E9.5_4steps	3	E12.5	C + F regional RNA	R3	4848	from_source	LR_evaluable_pairs	22.0
+rollout_E9.5_4steps	3	E12.5	C + F regional RNA	R3	4848	from_source	ZeroDrift	1.2757268330479523
+rollout_E9.5_4steps	3	E12.5	C + F regional RNA	R3	4848	from_source	JSD_target	0.5092430516842008
+rollout_E9.5_4steps	3	E12.5	C + F regional RNA	R3	4848	from_source	rollout_expression_JSD	0.07824946400766114
+rollout_E9.5_4steps	3	E12.5	C + F regional RNA	R3	4848	from_source	RolloutDiv_T3	-0.02505730785261201
+rollout_E9.5_4steps	3	E12.5	C + F regional RNA	R3	4848	adjacent	PCC_delta_50	0.3333783084217398
+rollout_E9.5_4steps	3	E12.5	C + F regional RNA	R3	4848	adjacent	DirAcc_delta_50	0.64
+rollout_E9.5_4steps	3	E12.5	C + F regional RNA	R3	4848	adjacent	PCC_delta_200	0.2940170030069223
+rollout_E9.5_4steps	3	E12.5	C + F regional RNA	R3	4848	adjacent	DirAcc_delta_200	0.385
+rollout_E9.5_4steps	3	E12.5	C + F regional RNA	R3	4848	adjacent	RMSE_delta_50	0.24267891278940024
+rollout_E9.5_4steps	3	E12.5	C + F regional RNA	R3	4848	adjacent	RMSE_delta_200	0.12953330790039402
+rollout_E9.5_4steps	4	E13.5	C + F regional RNA	R3	4848	from_source	PCC_delta_50	0.816095903430509
+rollout_E9.5_4steps	4	E13.5	C + F regional RNA	R3	4848	from_source	DirAcc_delta_50	0.86
+rollout_E9.5_4steps	4	E13.5	C + F regional RNA	R3	4848	from_source	PCC_delta_200	0.754527801838635
+rollout_E9.5_4steps	4	E13.5	C + F regional RNA	R3	4848	from_source	DirAcc_delta_200	0.78
+rollout_E9.5_4steps	4	E13.5	C + F regional RNA	R3	4848	from_source	Moran_agreement_component	0.9360943098453408
+rollout_E9.5_4steps	4	E13.5	C + F regional RNA	R3	4848	from_source	LR_CoLoc_F1	0.7333333333333333
+rollout_E9.5_4steps	4	E13.5	C + F regional RNA	R3	4848	from_source	Moran_target_variable_genes	491.0
+rollout_E9.5_4steps	4	E13.5	C + F regional RNA	R3	4848	from_source	Moran_joint_variable_genes	491.0
+rollout_E9.5_4steps	4	E13.5	C + F regional RNA	R3	4848	from_source	LR_evaluable_pairs	22.0
+rollout_E9.5_4steps	4	E13.5	C + F regional RNA	R3	4848	from_source	ZeroDrift	1.2757268330479523
+rollout_E9.5_4steps	4	E13.5	C + F regional RNA	R3	4848	from_source	JSD_target	0.5274514016825391
+rollout_E9.5_4steps	4	E13.5	C + F regional RNA	R3	4848	from_source	rollout_expression_JSD	0.07146868042053907
+rollout_E9.5_4steps	4	E13.5	C + F regional RNA	R3	4848	from_source	RolloutDiv_T4	-0.018965133097448697
+rollout_E9.5_4steps	4	E13.5	C + F regional RNA	R3	4848	adjacent	PCC_delta_50	0.20717678074103343
+rollout_E9.5_4steps	4	E13.5	C + F regional RNA	R3	4848	adjacent	DirAcc_delta_50	0.62
+rollout_E9.5_4steps	4	E13.5	C + F regional RNA	R3	4848	adjacent	PCC_delta_200	0.19373813489593777
+rollout_E9.5_4steps	4	E13.5	C + F regional RNA	R3	4848	adjacent	DirAcc_delta_200	0.62
+rollout_E9.5_4steps	4	E13.5	C + F regional RNA	R3	4848	adjacent	RMSE_delta_50	0.22641365079370004
+rollout_E9.5_4steps	4	E13.5	C + F regional RNA	R3	4848	adjacent	RMSE_delta_200	0.11826584846460327
+rollout_E9.5_4steps	1	E10.5	C + F regional RNA	moscot	12312	from_source	PCC_delta_50	0.4708888037978458
+rollout_E9.5_4steps	1	E10.5	C + F regional RNA	moscot	12312	from_source	DirAcc_delta_50	0.78
+rollout_E9.5_4steps	1	E10.5	C + F regional RNA	moscot	12312	from_source	PCC_delta_200	0.3834252008991508
+rollout_E9.5_4steps	1	E10.5	C + F regional RNA	moscot	12312	from_source	DirAcc_delta_200	0.68
+rollout_E9.5_4steps	1	E10.5	C + F regional RNA	moscot	12312	from_source	Moran_agreement_component	0.9588946908646429
+rollout_E9.5_4steps	1	E10.5	C + F regional RNA	moscot	12312	from_source	LR_CoLoc_F1	0.6896551724137931
+rollout_E9.5_4steps	1	E10.5	C + F regional RNA	moscot	12312	from_source	Moran_target_variable_genes	491.0
+rollout_E9.5_4steps	1	E10.5	C + F regional RNA	moscot	12312	from_source	Moran_joint_variable_genes	491.0
+rollout_E9.5_4steps	1	E10.5	C + F regional RNA	moscot	12312	from_source	LR_evaluable_pairs	22.0
+rollout_E9.5_4steps	1	E10.5	C + F regional RNA	moscot	12312	from_source	ZeroDrift	1.8486923175920151
+rollout_E9.5_4steps	1	E10.5	C + F regional RNA	moscot	12312	from_source	JSD_target	0.40671389964687105
+rollout_E9.5_4steps	1	E10.5	C + F regional RNA	moscot	12312	from_source	rollout_expression_JSD	0.08982782376299975
+rollout_E9.5_4steps	1	E10.5	C + F regional RNA	moscot	12312	adjacent	PCC_delta_50	0.4708888037978458
+rollout_E9.5_4steps	1	E10.5	C + F regional RNA	moscot	12312	adjacent	DirAcc_delta_50	0.78
+rollout_E9.5_4steps	1	E10.5	C + F regional RNA	moscot	12312	adjacent	PCC_delta_200	0.3834252008991508
+rollout_E9.5_4steps	1	E10.5	C + F regional RNA	moscot	12312	adjacent	DirAcc_delta_200	0.68
+rollout_E9.5_4steps	1	E10.5	C + F regional RNA	moscot	12312	adjacent	RMSE_delta_50	0.3557210481657173
+rollout_E9.5_4steps	1	E10.5	C + F regional RNA	moscot	12312	adjacent	RMSE_delta_200	0.20803246741263293
+rollout_E9.5_4steps	2	E11.5	C + F regional RNA	moscot	12312	from_source	PCC_delta_50	0.6464507991280634
+rollout_E9.5_4steps	2	E11.5	C + F regional RNA	moscot	12312	from_source	DirAcc_delta_50	0.74
+rollout_E9.5_4steps	2	E11.5	C + F regional RNA	moscot	12312	from_source	PCC_delta_200	0.41894529366825767
+rollout_E9.5_4steps	2	E11.5	C + F regional RNA	moscot	12312	from_source	DirAcc_delta_200	0.745
+rollout_E9.5_4steps	2	E11.5	C + F regional RNA	moscot	12312	from_source	Moran_agreement_component	0.9119002400174562
+rollout_E9.5_4steps	2	E11.5	C + F regional RNA	moscot	12312	from_source	LR_CoLoc_F1	0.6086956521739131
+rollout_E9.5_4steps	2	E11.5	C + F regional RNA	moscot	12312	from_source	Moran_target_variable_genes	491.0
+rollout_E9.5_4steps	2	E11.5	C + F regional RNA	moscot	12312	from_source	Moran_joint_variable_genes	491.0
+rollout_E9.5_4steps	2	E11.5	C + F regional RNA	moscot	12312	from_source	LR_evaluable_pairs	22.0
+rollout_E9.5_4steps	2	E11.5	C + F regional RNA	moscot	12312	from_source	ZeroDrift	1.8486923175920151
+rollout_E9.5_4steps	2	E11.5	C + F regional RNA	moscot	12312	from_source	JSD_target	0.38948121918243095
+rollout_E9.5_4steps	2	E11.5	C + F regional RNA	moscot	12312	from_source	rollout_expression_JSD	0.06321081640437112
+rollout_E9.5_4steps	2	E11.5	C + F regional RNA	moscot	12312	adjacent	PCC_delta_50	-0.3365034621508259
+rollout_E9.5_4steps	2	E11.5	C + F regional RNA	moscot	12312	adjacent	DirAcc_delta_50	0.52
+rollout_E9.5_4steps	2	E11.5	C + F regional RNA	moscot	12312	adjacent	PCC_delta_200	-0.21200859304682237
+rollout_E9.5_4steps	2	E11.5	C + F regional RNA	moscot	12312	adjacent	DirAcc_delta_200	0.545
+rollout_E9.5_4steps	2	E11.5	C + F regional RNA	moscot	12312	adjacent	RMSE_delta_50	0.2660434661647127
+rollout_E9.5_4steps	2	E11.5	C + F regional RNA	moscot	12312	adjacent	RMSE_delta_200	0.14540995176778726
+rollout_E9.5_4steps	3	E12.5	C + F regional RNA	moscot	12312	from_source	PCC_delta_50	0.8536995823840979
+rollout_E9.5_4steps	3	E12.5	C + F regional RNA	moscot	12312	from_source	DirAcc_delta_50	0.84
+rollout_E9.5_4steps	3	E12.5	C + F regional RNA	moscot	12312	from_source	PCC_delta_200	0.841057631819062
+rollout_E9.5_4steps	3	E12.5	C + F regional RNA	moscot	12312	from_source	DirAcc_delta_200	0.775
+rollout_E9.5_4steps	3	E12.5	C + F regional RNA	moscot	12312	from_source	Moran_agreement_component	0.8902211081800779
+rollout_E9.5_4steps	3	E12.5	C + F regional RNA	moscot	12312	from_source	LR_CoLoc_F1	0.6206896551724138
+rollout_E9.5_4steps	3	E12.5	C + F regional RNA	moscot	12312	from_source	Moran_target_variable_genes	491.0
+rollout_E9.5_4steps	3	E12.5	C + F regional RNA	moscot	12312	from_source	Moran_joint_variable_genes	491.0
+rollout_E9.5_4steps	3	E12.5	C + F regional RNA	moscot	12312	from_source	LR_evaluable_pairs	22.0
+rollout_E9.5_4steps	3	E12.5	C + F regional RNA	moscot	12312	from_source	ZeroDrift	1.8486923175920151
+rollout_E9.5_4steps	3	E12.5	C + F regional RNA	moscot	12312	from_source	JSD_target	0.5094938344428378
+rollout_E9.5_4steps	3	E12.5	C + F regional RNA	moscot	12312	from_source	rollout_expression_JSD	0.05165993058852007
+rollout_E9.5_4steps	3	E12.5	C + F regional RNA	moscot	12312	from_source	RolloutDiv_T3	-0.019083946587239838
+rollout_E9.5_4steps	3	E12.5	C + F regional RNA	moscot	12312	adjacent	PCC_delta_50	0.3548445135287964
+rollout_E9.5_4steps	3	E12.5	C + F regional RNA	moscot	12312	adjacent	DirAcc_delta_50	0.66
+rollout_E9.5_4steps	3	E12.5	C + F regional RNA	moscot	12312	adjacent	PCC_delta_200	0.32522557770033433
+rollout_E9.5_4steps	3	E12.5	C + F regional RNA	moscot	12312	adjacent	DirAcc_delta_200	0.395
+rollout_E9.5_4steps	3	E12.5	C + F regional RNA	moscot	12312	adjacent	RMSE_delta_50	0.23545013869281675
+rollout_E9.5_4steps	3	E12.5	C + F regional RNA	moscot	12312	adjacent	RMSE_delta_200	0.1271035030985768
+rollout_E9.5_4steps	4	E13.5	C + F regional RNA	moscot	12312	from_source	PCC_delta_50	0.8365611118702868
+rollout_E9.5_4steps	4	E13.5	C + F regional RNA	moscot	12312	from_source	DirAcc_delta_50	0.78
+rollout_E9.5_4steps	4	E13.5	C + F regional RNA	moscot	12312	from_source	PCC_delta_200	0.7996855542620115
+rollout_E9.5_4steps	4	E13.5	C + F regional RNA	moscot	12312	from_source	DirAcc_delta_200	0.8
+rollout_E9.5_4steps	4	E13.5	C + F regional RNA	moscot	12312	from_source	Moran_agreement_component	0.946550176846675
+rollout_E9.5_4steps	4	E13.5	C + F regional RNA	moscot	12312	from_source	LR_CoLoc_F1	0.8148148148148148
+rollout_E9.5_4steps	4	E13.5	C + F regional RNA	moscot	12312	from_source	Moran_target_variable_genes	491.0
+rollout_E9.5_4steps	4	E13.5	C + F regional RNA	moscot	12312	from_source	Moran_joint_variable_genes	491.0
+rollout_E9.5_4steps	4	E13.5	C + F regional RNA	moscot	12312	from_source	LR_evaluable_pairs	22.0
+rollout_E9.5_4steps	4	E13.5	C + F regional RNA	moscot	12312	from_source	ZeroDrift	1.8486923175920151
+rollout_E9.5_4steps	4	E13.5	C + F regional RNA	moscot	12312	from_source	JSD_target	0.5270638103635804
+rollout_E9.5_4steps	4	E13.5	C + F regional RNA	moscot	12312	from_source	rollout_expression_JSD	0.04575162528359096
+rollout_E9.5_4steps	4	E13.5	C + F regional RNA	moscot	12312	from_source	RolloutDiv_T4	-0.01469206615980293
+rollout_E9.5_4steps	4	E13.5	C + F regional RNA	moscot	12312	adjacent	PCC_delta_50	0.005492186764798909
+rollout_E9.5_4steps	4	E13.5	C + F regional RNA	moscot	12312	adjacent	DirAcc_delta_50	0.56
+rollout_E9.5_4steps	4	E13.5	C + F regional RNA	moscot	12312	adjacent	PCC_delta_200	0.004596429078021288
+rollout_E9.5_4steps	4	E13.5	C + F regional RNA	moscot	12312	adjacent	DirAcc_delta_200	0.62
+rollout_E9.5_4steps	4	E13.5	C + F regional RNA	moscot	12312	adjacent	RMSE_delta_50	0.23193508264428292
+rollout_E9.5_4steps	4	E13.5	C + F regional RNA	moscot	12312	adjacent	RMSE_delta_200	0.12179320709278132
+rollout_E9.5_4steps	1	E10.5	C two-step	R3	4848	adjacent	PCC_delta_50	0.3987197119021509
+rollout_E9.5_4steps	1	E10.5	C two-step	R3	4848	adjacent	DirAcc_delta_50	0.7
+rollout_E9.5_4steps	1	E10.5	C two-step	R3	4848	adjacent	PCC_delta_200	0.2591983908196255
+rollout_E9.5_4steps	1	E10.5	C two-step	R3	4848	adjacent	DirAcc_delta_200	0.62
+rollout_E9.5_4steps	1	E10.5	C two-step	R3	4848	adjacent	RMSE_delta_50	0.4014778392368351
+rollout_E9.5_4steps	1	E10.5	C two-step	R3	4848	adjacent	RMSE_delta_200	0.2385742317894746
+rollout_E9.5_4steps	1	E10.5	C two-step	R3	4848	from_source	PCC_delta_50	0.3987197119021509
+rollout_E9.5_4steps	1	E10.5	C two-step	R3	4848	from_source	DirAcc_delta_50	0.7
+rollout_E9.5_4steps	1	E10.5	C two-step	R3	4848	from_source	PCC_delta_200	0.2591983908196255
+rollout_E9.5_4steps	1	E10.5	C two-step	R3	4848	from_source	DirAcc_delta_200	0.62
+rollout_E9.5_4steps	1	E10.5	C two-step	R3	4848	from_source	Moran_agreement_component	0.9438036396972107
+rollout_E9.5_4steps	1	E10.5	C two-step	R3	4848	from_source	LR_CoLoc_F1	0.7272727272727273
+rollout_E9.5_4steps	1	E10.5	C two-step	R3	4848	from_source	Moran_target_variable_genes	491
+rollout_E9.5_4steps	1	E10.5	C two-step	R3	4848	from_source	Moran_joint_variable_genes	491
+rollout_E9.5_4steps	1	E10.5	C two-step	R3	4848	from_source	LR_evaluable_pairs	22
+rollout_E9.5_4steps	1	E10.5	C two-step	R3	4848	from_source	ZeroDrift	1.3349625473999844
+rollout_E9.5_4steps	1	E10.5	C two-step	R3	4848	from_source	JSD_target	0.40642160886150935
+rollout_E9.5_4steps	1	E10.5	C two-step	R3	4848	from_source	rollout_expression_JSD	0.12964722020522312
+rollout_E9.5_4steps	2	E11.5	C two-step	R3	4848	adjacent	PCC_delta_50	0.32660289794005004
+rollout_E9.5_4steps	2	E11.5	C two-step	R3	4848	adjacent	DirAcc_delta_50	0.54
+rollout_E9.5_4steps	2	E11.5	C two-step	R3	4848	adjacent	PCC_delta_200	0.27782635735405253
+rollout_E9.5_4steps	2	E11.5	C two-step	R3	4848	adjacent	DirAcc_delta_200	0.52
+rollout_E9.5_4steps	2	E11.5	C two-step	R3	4848	adjacent	RMSE_delta_50	0.22357241310697787
+rollout_E9.5_4steps	2	E11.5	C two-step	R3	4848	adjacent	RMSE_delta_200	0.13027376636718957
+rollout_E9.5_4steps	2	E11.5	C two-step	R3	4848	from_source	PCC_delta_50	0.5408367271903235
+rollout_E9.5_4steps	2	E11.5	C two-step	R3	4848	from_source	DirAcc_delta_50	0.76
+rollout_E9.5_4steps	2	E11.5	C two-step	R3	4848	from_source	PCC_delta_200	0.4091836933440486
+rollout_E9.5_4steps	2	E11.5	C two-step	R3	4848	from_source	DirAcc_delta_200	0.62
+rollout_E9.5_4steps	2	E11.5	C two-step	R3	4848	from_source	Moran_agreement_component	0.8962106944832093
+rollout_E9.5_4steps	2	E11.5	C two-step	R3	4848	from_source	LR_CoLoc_F1	0.5925925925925926
+rollout_E9.5_4steps	2	E11.5	C two-step	R3	4848	from_source	Moran_target_variable_genes	491
+rollout_E9.5_4steps	2	E11.5	C two-step	R3	4848	from_source	Moran_joint_variable_genes	491
+rollout_E9.5_4steps	2	E11.5	C two-step	R3	4848	from_source	LR_evaluable_pairs	22
+rollout_E9.5_4steps	2	E11.5	C two-step	R3	4848	from_source	ZeroDrift	1.3349625473999844
+rollout_E9.5_4steps	2	E11.5	C two-step	R3	4848	from_source	JSD_target	0.3890178811666987
+rollout_E9.5_4steps	2	E11.5	C two-step	R3	4848	from_source	rollout_expression_JSD	0.22908116664251138
+rollout_E9.5_4steps	3	E12.5	C two-step	R3	4848	adjacent	PCC_delta_50	-0.09675641634964235
+rollout_E9.5_4steps	3	E12.5	C two-step	R3	4848	adjacent	DirAcc_delta_50	0.46
+rollout_E9.5_4steps	3	E12.5	C two-step	R3	4848	adjacent	PCC_delta_200	0.04363498329649043
+rollout_E9.5_4steps	3	E12.5	C two-step	R3	4848	adjacent	DirAcc_delta_200	0.615
+rollout_E9.5_4steps	3	E12.5	C two-step	R3	4848	adjacent	RMSE_delta_50	0.279749198733454
+rollout_E9.5_4steps	3	E12.5	C two-step	R3	4848	adjacent	RMSE_delta_200	0.14674906171705243
+rollout_E9.5_4steps	3	E12.5	C two-step	R3	4848	from_source	PCC_delta_50	0.7338318021165386
+rollout_E9.5_4steps	3	E12.5	C two-step	R3	4848	from_source	DirAcc_delta_50	0.86
+rollout_E9.5_4steps	3	E12.5	C two-step	R3	4848	from_source	PCC_delta_200	0.6761941097792844
+rollout_E9.5_4steps	3	E12.5	C two-step	R3	4848	from_source	DirAcc_delta_200	0.75
+rollout_E9.5_4steps	3	E12.5	C two-step	R3	4848	from_source	Moran_agreement_component	0.8841441826527168
+rollout_E9.5_4steps	3	E12.5	C two-step	R3	4848	from_source	LR_CoLoc_F1	0.7096774193548387
+rollout_E9.5_4steps	3	E12.5	C two-step	R3	4848	from_source	Moran_target_variable_genes	491
+rollout_E9.5_4steps	3	E12.5	C two-step	R3	4848	from_source	Moran_joint_variable_genes	491
+rollout_E9.5_4steps	3	E12.5	C two-step	R3	4848	from_source	LR_evaluable_pairs	22
+rollout_E9.5_4steps	3	E12.5	C two-step	R3	4848	from_source	ZeroDrift	1.3349625473999844
+rollout_E9.5_4steps	3	E12.5	C two-step	R3	4848	from_source	JSD_target	0.5092537828032453
+rollout_E9.5_4steps	3	E12.5	C two-step	R3	4848	from_source	rollout_expression_JSD	0.32223353211681394
+rollout_E9.5_4steps	3	E12.5	C two-step	R3	4848	from_source	RolloutDiv_T3	0.0962931559557954
+rollout_E9.5_4steps	4	E13.5	C two-step	R3	4848	adjacent	PCC_delta_50	-0.188690649827899
+rollout_E9.5_4steps	4	E13.5	C two-step	R3	4848	adjacent	DirAcc_delta_50	0.54
+rollout_E9.5_4steps	4	E13.5	C two-step	R3	4848	adjacent	PCC_delta_200	-0.074327015394087
+rollout_E9.5_4steps	4	E13.5	C two-step	R3	4848	adjacent	DirAcc_delta_200	0.47
+rollout_E9.5_4steps	4	E13.5	C two-step	R3	4848	adjacent	RMSE_delta_50	0.23849866931011404
+rollout_E9.5_4steps	4	E13.5	C two-step	R3	4848	adjacent	RMSE_delta_200	0.12569675962539578
+rollout_E9.5_4steps	4	E13.5	C two-step	R3	4848	from_source	PCC_delta_50	0.5787976408426624
+rollout_E9.5_4steps	4	E13.5	C two-step	R3	4848	from_source	DirAcc_delta_50	0.84
+rollout_E9.5_4steps	4	E13.5	C two-step	R3	4848	from_source	PCC_delta_200	0.5272611512766141
+rollout_E9.5_4steps	4	E13.5	C two-step	R3	4848	from_source	DirAcc_delta_200	0.68
+rollout_E9.5_4steps	4	E13.5	C two-step	R3	4848	from_source	Moran_agreement_component	0.8837866482276213
+rollout_E9.5_4steps	4	E13.5	C two-step	R3	4848	from_source	LR_CoLoc_F1	0.5833333333333334
+rollout_E9.5_4steps	4	E13.5	C two-step	R3	4848	from_source	Moran_target_variable_genes	491
+rollout_E9.5_4steps	4	E13.5	C two-step	R3	4848	from_source	Moran_joint_variable_genes	491
+rollout_E9.5_4steps	4	E13.5	C two-step	R3	4848	from_source	LR_evaluable_pairs	22
+rollout_E9.5_4steps	4	E13.5	C two-step	R3	4848	from_source	ZeroDrift	1.3349625473999844
+rollout_E9.5_4steps	4	E13.5	C two-step	R3	4848	from_source	JSD_target	0.5275482392606753
+rollout_E9.5_4steps	4	E13.5	C two-step	R3	4848	from_source	rollout_expression_JSD	0.34575807192184144
+rollout_E9.5_4steps	4	E13.5	C two-step	R3	4848	from_source	RolloutDiv_T4	0.0720369505722061
+rollout_E9.5_4steps	1	E10.5	C two-step	moscot	12312	adjacent	PCC_delta_50	0.4396411297872978
+rollout_E9.5_4steps	1	E10.5	C two-step	moscot	12312	adjacent	DirAcc_delta_50	0.78
+rollout_E9.5_4steps	1	E10.5	C two-step	moscot	12312	adjacent	PCC_delta_200	0.334523781274678
+rollout_E9.5_4steps	1	E10.5	C two-step	moscot	12312	adjacent	DirAcc_delta_200	0.695
+rollout_E9.5_4steps	1	E10.5	C two-step	moscot	12312	adjacent	RMSE_delta_50	0.3729958643797741
+rollout_E9.5_4steps	1	E10.5	C two-step	moscot	12312	adjacent	RMSE_delta_200	0.21955452182700416
+rollout_E9.5_4steps	1	E10.5	C two-step	moscot	12312	from_source	PCC_delta_50	0.4396411297872978
+rollout_E9.5_4steps	1	E10.5	C two-step	moscot	12312	from_source	DirAcc_delta_50	0.78
+rollout_E9.5_4steps	1	E10.5	C two-step	moscot	12312	from_source	PCC_delta_200	0.334523781274678
+rollout_E9.5_4steps	1	E10.5	C two-step	moscot	12312	from_source	DirAcc_delta_200	0.695
+rollout_E9.5_4steps	1	E10.5	C two-step	moscot	12312	from_source	Moran_agreement_component	0.9481168161677702
+rollout_E9.5_4steps	1	E10.5	C two-step	moscot	12312	from_source	LR_CoLoc_F1	0.7333333333333333
+rollout_E9.5_4steps	1	E10.5	C two-step	moscot	12312	from_source	Moran_target_variable_genes	491
+rollout_E9.5_4steps	1	E10.5	C two-step	moscot	12312	from_source	Moran_joint_variable_genes	491
+rollout_E9.5_4steps	1	E10.5	C two-step	moscot	12312	from_source	LR_evaluable_pairs	22
+rollout_E9.5_4steps	1	E10.5	C two-step	moscot	12312	from_source	ZeroDrift	1.7891296696767738
+rollout_E9.5_4steps	1	E10.5	C two-step	moscot	12312	from_source	JSD_target	0.406352020485372
+rollout_E9.5_4steps	1	E10.5	C two-step	moscot	12312	from_source	rollout_expression_JSD	0.09544593126676348
+rollout_E9.5_4steps	2	E11.5	C two-step	moscot	12312	adjacent	PCC_delta_50	0.4330761522792669
+rollout_E9.5_4steps	2	E11.5	C two-step	moscot	12312	adjacent	DirAcc_delta_50	0.56
+rollout_E9.5_4steps	2	E11.5	C two-step	moscot	12312	adjacent	PCC_delta_200	0.36373910002007354
+rollout_E9.5_4steps	2	E11.5	C two-step	moscot	12312	adjacent	DirAcc_delta_200	0.53
+rollout_E9.5_4steps	2	E11.5	C two-step	moscot	12312	adjacent	RMSE_delta_50	0.21293867665603874
+rollout_E9.5_4steps	2	E11.5	C two-step	moscot	12312	adjacent	RMSE_delta_200	0.11727065012287827
+rollout_E9.5_4steps	2	E11.5	C two-step	moscot	12312	from_source	PCC_delta_50	0.6675887048402075
+rollout_E9.5_4steps	2	E11.5	C two-step	moscot	12312	from_source	DirAcc_delta_50	0.82
+rollout_E9.5_4steps	2	E11.5	C two-step	moscot	12312	from_source	PCC_delta_200	0.4728637578283686
+rollout_E9.5_4steps	2	E11.5	C two-step	moscot	12312	from_source	DirAcc_delta_200	0.68
+rollout_E9.5_4steps	2	E11.5	C two-step	moscot	12312	from_source	Moran_agreement_component	0.9014272931014483
+rollout_E9.5_4steps	2	E11.5	C two-step	moscot	12312	from_source	LR_CoLoc_F1	0.6086956521739131
+rollout_E9.5_4steps	2	E11.5	C two-step	moscot	12312	from_source	Moran_target_variable_genes	491
+rollout_E9.5_4steps	2	E11.5	C two-step	moscot	12312	from_source	Moran_joint_variable_genes	491
+rollout_E9.5_4steps	2	E11.5	C two-step	moscot	12312	from_source	LR_evaluable_pairs	22
+rollout_E9.5_4steps	2	E11.5	C two-step	moscot	12312	from_source	ZeroDrift	1.7891296696767738
+rollout_E9.5_4steps	2	E11.5	C two-step	moscot	12312	from_source	JSD_target	0.3891515190733896
+rollout_E9.5_4steps	2	E11.5	C two-step	moscot	12312	from_source	rollout_expression_JSD	0.15456392647050352
+rollout_E9.5_4steps	3	E12.5	C two-step	moscot	12312	adjacent	PCC_delta_50	-0.09715129884133922
+rollout_E9.5_4steps	3	E12.5	C two-step	moscot	12312	adjacent	DirAcc_delta_50	0.56
+rollout_E9.5_4steps	3	E12.5	C two-step	moscot	12312	adjacent	PCC_delta_200	0.052353054464998175
+rollout_E9.5_4steps	3	E12.5	C two-step	moscot	12312	adjacent	DirAcc_delta_200	0.665
+rollout_E9.5_4steps	3	E12.5	C two-step	moscot	12312	adjacent	RMSE_delta_50	0.2855503435102717
+rollout_E9.5_4steps	3	E12.5	C two-step	moscot	12312	adjacent	RMSE_delta_200	0.15015295851326063
+rollout_E9.5_4steps	3	E12.5	C two-step	moscot	12312	from_source	PCC_delta_50	0.8316530024989134
+rollout_E9.5_4steps	3	E12.5	C two-step	moscot	12312	from_source	DirAcc_delta_50	0.86
+rollout_E9.5_4steps	3	E12.5	C two-step	moscot	12312	from_source	PCC_delta_200	0.7770840084704993
+rollout_E9.5_4steps	3	E12.5	C two-step	moscot	12312	from_source	DirAcc_delta_200	0.765
+rollout_E9.5_4steps	3	E12.5	C two-step	moscot	12312	from_source	Moran_agreement_component	0.874884835745925
+rollout_E9.5_4steps	3	E12.5	C two-step	moscot	12312	from_source	LR_CoLoc_F1	0.6896551724137931
+rollout_E9.5_4steps	3	E12.5	C two-step	moscot	12312	from_source	Moran_target_variable_genes	491
+rollout_E9.5_4steps	3	E12.5	C two-step	moscot	12312	from_source	Moran_joint_variable_genes	491
+rollout_E9.5_4steps	3	E12.5	C two-step	moscot	12312	from_source	LR_evaluable_pairs	22
+rollout_E9.5_4steps	3	E12.5	C two-step	moscot	12312	from_source	ZeroDrift	1.7891296696767738
+rollout_E9.5_4steps	3	E12.5	C two-step	moscot	12312	from_source	JSD_target	0.5092279185330291
+rollout_E9.5_4steps	3	E12.5	C two-step	moscot	12312	from_source	rollout_expression_JSD	0.23465696685078302
+rollout_E9.5_4steps	3	E12.5	C two-step	moscot	12312	from_source	RolloutDiv_T3	0.06960551779200977
+rollout_E9.5_4steps	4	E13.5	C two-step	moscot	12312	adjacent	PCC_delta_50	-0.3537586612239638
+rollout_E9.5_4steps	4	E13.5	C two-step	moscot	12312	adjacent	DirAcc_delta_50	0.48
+rollout_E9.5_4steps	4	E13.5	C two-step	moscot	12312	adjacent	PCC_delta_200	-0.21572639970502622
+rollout_E9.5_4steps	4	E13.5	C two-step	moscot	12312	adjacent	DirAcc_delta_200	0.4
+rollout_E9.5_4steps	4	E13.5	C two-step	moscot	12312	adjacent	RMSE_delta_50	0.2542620191459027
+rollout_E9.5_4steps	4	E13.5	C two-step	moscot	12312	adjacent	RMSE_delta_200	0.13477028338032002
+rollout_E9.5_4steps	4	E13.5	C two-step	moscot	12312	from_source	PCC_delta_50	0.6776660062672276
+rollout_E9.5_4steps	4	E13.5	C two-step	moscot	12312	from_source	DirAcc_delta_50	0.84
+rollout_E9.5_4steps	4	E13.5	C two-step	moscot	12312	from_source	PCC_delta_200	0.6151495688701051
+rollout_E9.5_4steps	4	E13.5	C two-step	moscot	12312	from_source	DirAcc_delta_200	0.66
+rollout_E9.5_4steps	4	E13.5	C two-step	moscot	12312	from_source	Moran_agreement_component	0.838951010464521
+rollout_E9.5_4steps	4	E13.5	C two-step	moscot	12312	from_source	LR_CoLoc_F1	0.64
+rollout_E9.5_4steps	4	E13.5	C two-step	moscot	12312	from_source	Moran_target_variable_genes	491
+rollout_E9.5_4steps	4	E13.5	C two-step	moscot	12312	from_source	Moran_joint_variable_genes	491
+rollout_E9.5_4steps	4	E13.5	C two-step	moscot	12312	from_source	LR_evaluable_pairs	22
+rollout_E9.5_4steps	4	E13.5	C two-step	moscot	12312	from_source	ZeroDrift	1.7891296696767738
+rollout_E9.5_4steps	4	E13.5	C two-step	moscot	12312	from_source	JSD_target	0.5274395886826081
+rollout_E9.5_4steps	4	E13.5	C two-step	moscot	12312	from_source	rollout_expression_JSD	0.2730391447340001
+rollout_E9.5_4steps	4	E13.5	C two-step	moscot	12312	from_source	RolloutDiv_T4	0.0591977378224122
+rollout_E9.5_4steps	1	E10.5	CDEF R4	R3	4848	adjacent	PCC_delta_50	0.4520725709975791
+rollout_E9.5_4steps	1	E10.5	CDEF R4	R3	4848	adjacent	DirAcc_delta_50	0.68
+rollout_E9.5_4steps	1	E10.5	CDEF R4	R3	4848	adjacent	PCC_delta_200	0.35178321098889637
+rollout_E9.5_4steps	1	E10.5	CDEF R4	R3	4848	adjacent	DirAcc_delta_200	0.7
+rollout_E9.5_4steps	1	E10.5	CDEF R4	R3	4848	adjacent	predicted_RMS_50	0.3352314795786313
+rollout_E9.5_4steps	1	E10.5	CDEF R4	R3	4848	adjacent	observed_RMS_50	0.30167959186488447
+rollout_E9.5_4steps	1	E10.5	CDEF R4	R3	4848	adjacent	RMSE_delta_50	0.36121085937221303
+rollout_E9.5_4steps	1	E10.5	CDEF R4	R3	4848	adjacent	predicted_RMS_200	0.2145515370721297
+rollout_E9.5_4steps	1	E10.5	CDEF R4	R3	4848	adjacent	observed_RMS_200	0.15639733918468424
+rollout_E9.5_4steps	1	E10.5	CDEF R4	R3	4848	adjacent	RMSE_delta_200	0.22020823978889095
+rollout_E9.5_4steps	1	E10.5	CDEF R4	R3	4848	from_source	PCC_delta_50	0.4520725709975791
+rollout_E9.5_4steps	1	E10.5	CDEF R4	R3	4848	from_source	DirAcc_delta_50	0.68
+rollout_E9.5_4steps	1	E10.5	CDEF R4	R3	4848	from_source	PCC_delta_200	0.35178321098889637
+rollout_E9.5_4steps	1	E10.5	CDEF R4	R3	4848	from_source	DirAcc_delta_200	0.7
+rollout_E9.5_4steps	1	E10.5	CDEF R4	R3	4848	from_source	Moran_agreement_component	0.9376168384075185
+rollout_E9.5_4steps	1	E10.5	CDEF R4	R3	4848	from_source	LR_CoLoc_F1	0.75
+rollout_E9.5_4steps	1	E10.5	CDEF R4	R3	4848	from_source	Moran_target_variable_genes	491
+rollout_E9.5_4steps	1	E10.5	CDEF R4	R3	4848	from_source	Moran_joint_variable_genes	491
+rollout_E9.5_4steps	1	E10.5	CDEF R4	R3	4848	from_source	LR_evaluable_pairs	22
+rollout_E9.5_4steps	1	E10.5	CDEF R4	R3	4848	from_source	ZeroDrift	1.323163863609794
+rollout_E9.5_4steps	1	E10.5	CDEF R4	R3	4848	from_source	JSD_target	0.4063476332773326
+rollout_E9.5_4steps	1	E10.5	CDEF R4	R3	4848	from_source	rollout_expression_JSD	0.07722539103102521
+rollout_E9.5_4steps	2	E11.5	CDEF R4	R3	4848	adjacent	PCC_delta_50	0.12485197947332363
+rollout_E9.5_4steps	2	E11.5	CDEF R4	R3	4848	adjacent	DirAcc_delta_50	0.66
+rollout_E9.5_4steps	2	E11.5	CDEF R4	R3	4848	adjacent	PCC_delta_200	0.08014064075199541
+rollout_E9.5_4steps	2	E11.5	CDEF R4	R3	4848	adjacent	DirAcc_delta_200	0.555
+rollout_E9.5_4steps	2	E11.5	CDEF R4	R3	4848	adjacent	predicted_RMS_50	0.07280156633989342
+rollout_E9.5_4steps	2	E11.5	CDEF R4	R3	4848	adjacent	observed_RMS_50	0.22547938308373677
+rollout_E9.5_4steps	2	E11.5	CDEF R4	R3	4848	adjacent	RMSE_delta_50	0.2359408194911042
+rollout_E9.5_4steps	2	E11.5	CDEF R4	R3	4848	adjacent	predicted_RMS_200	0.05325281493959955
+rollout_E9.5_4steps	2	E11.5	CDEF R4	R3	4848	adjacent	observed_RMS_200	0.11696848250470748
+rollout_E9.5_4steps	2	E11.5	CDEF R4	R3	4848	adjacent	RMSE_delta_200	0.12800628712226647
+rollout_E9.5_4steps	2	E11.5	CDEF R4	R3	4848	from_source	PCC_delta_50	0.5543286098825037
+rollout_E9.5_4steps	2	E11.5	CDEF R4	R3	4848	from_source	DirAcc_delta_50	0.8
+rollout_E9.5_4steps	2	E11.5	CDEF R4	R3	4848	from_source	PCC_delta_200	0.36591044670572287
+rollout_E9.5_4steps	2	E11.5	CDEF R4	R3	4848	from_source	DirAcc_delta_200	0.685
+rollout_E9.5_4steps	2	E11.5	CDEF R4	R3	4848	from_source	Moran_agreement_component	0.8931956676600425
+rollout_E9.5_4steps	2	E11.5	CDEF R4	R3	4848	from_source	LR_CoLoc_F1	0.72
+rollout_E9.5_4steps	2	E11.5	CDEF R4	R3	4848	from_source	Moran_target_variable_genes	491
+rollout_E9.5_4steps	2	E11.5	CDEF R4	R3	4848	from_source	Moran_joint_variable_genes	491
+rollout_E9.5_4steps	2	E11.5	CDEF R4	R3	4848	from_source	LR_evaluable_pairs	22
+rollout_E9.5_4steps	2	E11.5	CDEF R4	R3	4848	from_source	ZeroDrift	1.323163863609794
+rollout_E9.5_4steps	2	E11.5	CDEF R4	R3	4848	from_source	JSD_target	0.3891355185782223
+rollout_E9.5_4steps	2	E11.5	CDEF R4	R3	4848	from_source	rollout_expression_JSD	0.1498189547889196
+rollout_E9.5_4steps	3	E12.5	CDEF R4	R3	4848	adjacent	PCC_delta_50	-0.5230706370586659
+rollout_E9.5_4steps	3	E12.5	CDEF R4	R3	4848	adjacent	DirAcc_delta_50	0.42
+rollout_E9.5_4steps	3	E12.5	CDEF R4	R3	4848	adjacent	PCC_delta_200	-0.35156589634103097
+rollout_E9.5_4steps	3	E12.5	CDEF R4	R3	4848	adjacent	DirAcc_delta_200	0.585
+rollout_E9.5_4steps	3	E12.5	CDEF R4	R3	4848	adjacent	predicted_RMS_50	0.08253642187034722
+rollout_E9.5_4steps	3	E12.5	CDEF R4	R3	4848	adjacent	observed_RMS_50	0.2570129969885117
+rollout_E9.5_4steps	3	E12.5	CDEF R4	R3	4848	adjacent	RMSE_delta_50	0.30853903118052295
+rollout_E9.5_4steps	3	E12.5	CDEF R4	R3	4848	adjacent	predicted_RMS_200	0.05119193751361467
+rollout_E9.5_4steps	3	E12.5	CDEF R4	R3	4848	adjacent	observed_RMS_200	0.1339357907904232
+rollout_E9.5_4steps	3	E12.5	CDEF R4	R3	4848	adjacent	RMSE_delta_200	0.1593442385714445
+rollout_E9.5_4steps	3	E12.5	CDEF R4	R3	4848	from_source	PCC_delta_50	0.9430916688474478
+rollout_E9.5_4steps	3	E12.5	CDEF R4	R3	4848	from_source	DirAcc_delta_50	0.94
+rollout_E9.5_4steps	3	E12.5	CDEF R4	R3	4848	from_source	PCC_delta_200	0.871223523928773
+rollout_E9.5_4steps	3	E12.5	CDEF R4	R3	4848	from_source	DirAcc_delta_200	0.825
+rollout_E9.5_4steps	3	E12.5	CDEF R4	R3	4848	from_source	Moran_agreement_component	0.8856088441710133
+rollout_E9.5_4steps	3	E12.5	CDEF R4	R3	4848	from_source	LR_CoLoc_F1	0.7096774193548387
+rollout_E9.5_4steps	3	E12.5	CDEF R4	R3	4848	from_source	Moran_target_variable_genes	491
+rollout_E9.5_4steps	3	E12.5	CDEF R4	R3	4848	from_source	Moran_joint_variable_genes	491
+rollout_E9.5_4steps	3	E12.5	CDEF R4	R3	4848	from_source	LR_evaluable_pairs	22
+rollout_E9.5_4steps	3	E12.5	CDEF R4	R3	4848	from_source	ZeroDrift	1.323163863609794
+rollout_E9.5_4steps	3	E12.5	CDEF R4	R3	4848	from_source	JSD_target	0.5092039334722573
+rollout_E9.5_4steps	3	E12.5	CDEF R4	R3	4848	from_source	rollout_expression_JSD	0.19558856305556976
+rollout_E9.5_4steps	3	E12.5	CDEF R4	R3	4848	from_source	RolloutDiv_T3	0.059181586012272275
+rollout_E9.5_4steps	4	E13.5	CDEF R4	R3	4848	adjacent	PCC_delta_50	-0.8242138636836531
+rollout_E9.5_4steps	4	E13.5	CDEF R4	R3	4848	adjacent	DirAcc_delta_50	0.26
+rollout_E9.5_4steps	4	E13.5	CDEF R4	R3	4848	adjacent	PCC_delta_200	-0.7174048653712922
+rollout_E9.5_4steps	4	E13.5	CDEF R4	R3	4848	adjacent	DirAcc_delta_200	0.335
+rollout_E9.5_4steps	4	E13.5	CDEF R4	R3	4848	adjacent	predicted_RMS_50	0.08910686449298438
+rollout_E9.5_4steps	4	E13.5	CDEF R4	R3	4848	adjacent	observed_RMS_50	0.23132908449690304
+rollout_E9.5_4steps	4	E13.5	CDEF R4	R3	4848	adjacent	RMSE_delta_50	0.3081625415735831
+rollout_E9.5_4steps	4	E13.5	CDEF R4	R3	4848	adjacent	predicted_RMS_200	0.05175984618681205
+rollout_E9.5_4steps	4	E13.5	CDEF R4	R3	4848	adjacent	observed_RMS_200	0.12090194117870615
+rollout_E9.5_4steps	4	E13.5	CDEF R4	R3	4848	adjacent	RMSE_delta_200	0.16240393646857368
+rollout_E9.5_4steps	4	E13.5	CDEF R4	R3	4848	from_source	PCC_delta_50	0.8923813497868072
+rollout_E9.5_4steps	4	E13.5	CDEF R4	R3	4848	from_source	DirAcc_delta_50	0.94
+rollout_E9.5_4steps	4	E13.5	CDEF R4	R3	4848	from_source	PCC_delta_200	0.8081168237873999
+rollout_E9.5_4steps	4	E13.5	CDEF R4	R3	4848	from_source	DirAcc_delta_200	0.8
+rollout_E9.5_4steps	4	E13.5	CDEF R4	R3	4848	from_source	Moran_agreement_component	0.8703757733049413
+rollout_E9.5_4steps	4	E13.5	CDEF R4	R3	4848	from_source	LR_CoLoc_F1	0.7407407407407407
+rollout_E9.5_4steps	4	E13.5	CDEF R4	R3	4848	from_source	Moran_target_variable_genes	491
+rollout_E9.5_4steps	4	E13.5	CDEF R4	R3	4848	from_source	Moran_joint_variable_genes	491
+rollout_E9.5_4steps	4	E13.5	CDEF R4	R3	4848	from_source	LR_evaluable_pairs	22
+rollout_E9.5_4steps	4	E13.5	CDEF R4	R3	4848	from_source	ZeroDrift	1.323163863609794
+rollout_E9.5_4steps	4	E13.5	CDEF R4	R3	4848	from_source	JSD_target	0.5273995101378627
+rollout_E9.5_4steps	4	E13.5	CDEF R4	R3	4848	from_source	rollout_expression_JSD	0.21437881985679377
+rollout_E9.5_4steps	4	E13.5	CDEF R4	R3	4848	from_source	RolloutDiv_T4	0.04571780960858952
+rollout_E9.5_4steps	1	E10.5	CDEF R4	moscot	12312	adjacent	PCC_delta_50	0.541903515515913
+rollout_E9.5_4steps	1	E10.5	CDEF R4	moscot	12312	adjacent	DirAcc_delta_50	0.62
+rollout_E9.5_4steps	1	E10.5	CDEF R4	moscot	12312	adjacent	PCC_delta_200	0.3812021203392091
+rollout_E9.5_4steps	1	E10.5	CDEF R4	moscot	12312	adjacent	DirAcc_delta_200	0.69
+rollout_E9.5_4steps	1	E10.5	CDEF R4	moscot	12312	adjacent	predicted_RMS_50	0.35888540989092516
+rollout_E9.5_4steps	1	E10.5	CDEF R4	moscot	12312	adjacent	observed_RMS_50	0.30167959186488447
+rollout_E9.5_4steps	1	E10.5	CDEF R4	moscot	12312	adjacent	RMSE_delta_50	0.3758398645549907
+rollout_E9.5_4steps	1	E10.5	CDEF R4	moscot	12312	adjacent	predicted_RMS_200	0.23907606814511304
+rollout_E9.5_4steps	1	E10.5	CDEF R4	moscot	12312	adjacent	observed_RMS_200	0.15639733918468424
+rollout_E9.5_4steps	1	E10.5	CDEF R4	moscot	12312	adjacent	RMSE_delta_200	0.24040864241892043
+rollout_E9.5_4steps	1	E10.5	CDEF R4	moscot	12312	from_source	PCC_delta_50	0.541903515515913
+rollout_E9.5_4steps	1	E10.5	CDEF R4	moscot	12312	from_source	DirAcc_delta_50	0.62
+rollout_E9.5_4steps	1	E10.5	CDEF R4	moscot	12312	from_source	PCC_delta_200	0.3812021203392091
+rollout_E9.5_4steps	1	E10.5	CDEF R4	moscot	12312	from_source	DirAcc_delta_200	0.69
+rollout_E9.5_4steps	1	E10.5	CDEF R4	moscot	12312	from_source	Moran_agreement_component	0.9602989089428293
+rollout_E9.5_4steps	1	E10.5	CDEF R4	moscot	12312	from_source	LR_CoLoc_F1	0.8
+rollout_E9.5_4steps	1	E10.5	CDEF R4	moscot	12312	from_source	Moran_target_variable_genes	491
+rollout_E9.5_4steps	1	E10.5	CDEF R4	moscot	12312	from_source	Moran_joint_variable_genes	491
+rollout_E9.5_4steps	1	E10.5	CDEF R4	moscot	12312	from_source	LR_evaluable_pairs	22
+rollout_E9.5_4steps	1	E10.5	CDEF R4	moscot	12312	from_source	ZeroDrift	2.42199245913267
+rollout_E9.5_4steps	1	E10.5	CDEF R4	moscot	12312	from_source	JSD_target	0.4063533313531494
+rollout_E9.5_4steps	1	E10.5	CDEF R4	moscot	12312	from_source	rollout_expression_JSD	0.048290713493224245
+rollout_E9.5_4steps	2	E11.5	CDEF R4	moscot	12312	adjacent	PCC_delta_50	-0.32692205468729996
+rollout_E9.5_4steps	2	E11.5	CDEF R4	moscot	12312	adjacent	DirAcc_delta_50	0.56
+rollout_E9.5_4steps	2	E11.5	CDEF R4	moscot	12312	adjacent	PCC_delta_200	-0.327324701403631
+rollout_E9.5_4steps	2	E11.5	CDEF R4	moscot	12312	adjacent	DirAcc_delta_200	0.515
+rollout_E9.5_4steps	2	E11.5	CDEF R4	moscot	12312	adjacent	predicted_RMS_50	0.12317632551644178
+rollout_E9.5_4steps	2	E11.5	CDEF R4	moscot	12312	adjacent	observed_RMS_50	0.22547938308373677
+rollout_E9.5_4steps	2	E11.5	CDEF R4	moscot	12312	adjacent	RMSE_delta_50	0.29401284383947096
+rollout_E9.5_4steps	2	E11.5	CDEF R4	moscot	12312	adjacent	predicted_RMS_200	0.06639131280342543
+rollout_E9.5_4steps	2	E11.5	CDEF R4	moscot	12312	adjacent	observed_RMS_200	0.11696848250470748
+rollout_E9.5_4steps	2	E11.5	CDEF R4	moscot	12312	adjacent	RMSE_delta_200	0.15249573165457067
+rollout_E9.5_4steps	2	E11.5	CDEF R4	moscot	12312	from_source	PCC_delta_50	0.5126186790387033
+rollout_E9.5_4steps	2	E11.5	CDEF R4	moscot	12312	from_source	DirAcc_delta_50	0.68
+rollout_E9.5_4steps	2	E11.5	CDEF R4	moscot	12312	from_source	PCC_delta_200	0.32101339381290145
+rollout_E9.5_4steps	2	E11.5	CDEF R4	moscot	12312	from_source	DirAcc_delta_200	0.695
+rollout_E9.5_4steps	2	E11.5	CDEF R4	moscot	12312	from_source	Moran_agreement_component	0.9078156773090055
+rollout_E9.5_4steps	2	E11.5	CDEF R4	moscot	12312	from_source	LR_CoLoc_F1	0.7096774193548387
+rollout_E9.5_4steps	2	E11.5	CDEF R4	moscot	12312	from_source	Moran_target_variable_genes	491
+rollout_E9.5_4steps	2	E11.5	CDEF R4	moscot	12312	from_source	Moran_joint_variable_genes	491
+rollout_E9.5_4steps	2	E11.5	CDEF R4	moscot	12312	from_source	LR_evaluable_pairs	22
+rollout_E9.5_4steps	2	E11.5	CDEF R4	moscot	12312	from_source	ZeroDrift	2.42199245913267
+rollout_E9.5_4steps	2	E11.5	CDEF R4	moscot	12312	from_source	JSD_target	0.38919411774688206
+rollout_E9.5_4steps	2	E11.5	CDEF R4	moscot	12312	from_source	rollout_expression_JSD	0.0584426209538693
+rollout_E9.5_4steps	3	E12.5	CDEF R4	moscot	12312	adjacent	PCC_delta_50	0.189738314836572
+rollout_E9.5_4steps	3	E12.5	CDEF R4	moscot	12312	adjacent	DirAcc_delta_50	0.64
+rollout_E9.5_4steps	3	E12.5	CDEF R4	moscot	12312	adjacent	PCC_delta_200	0.2598823015911944
+rollout_E9.5_4steps	3	E12.5	CDEF R4	moscot	12312	adjacent	DirAcc_delta_200	0.58
+rollout_E9.5_4steps	3	E12.5	CDEF R4	moscot	12312	adjacent	predicted_RMS_50	0.052677376091557176
+rollout_E9.5_4steps	3	E12.5	CDEF R4	moscot	12312	adjacent	observed_RMS_50	0.2570129969885117
+rollout_E9.5_4steps	3	E12.5	CDEF R4	moscot	12312	adjacent	RMSE_delta_50	0.24514143370677255
+rollout_E9.5_4steps	3	E12.5	CDEF R4	moscot	12312	adjacent	predicted_RMS_200	0.030575383388721893
+rollout_E9.5_4steps	3	E12.5	CDEF R4	moscot	12312	adjacent	observed_RMS_200	0.1339357907904232
+rollout_E9.5_4steps	3	E12.5	CDEF R4	moscot	12312	adjacent	RMSE_delta_200	0.12914900077907523
+rollout_E9.5_4steps	3	E12.5	CDEF R4	moscot	12312	from_source	PCC_delta_50	0.8621159398681589
+rollout_E9.5_4steps	3	E12.5	CDEF R4	moscot	12312	from_source	DirAcc_delta_50	0.88
+rollout_E9.5_4steps	3	E12.5	CDEF R4	moscot	12312	from_source	PCC_delta_200	0.8317684967008705
+rollout_E9.5_4steps	3	E12.5	CDEF R4	moscot	12312	from_source	DirAcc_delta_200	0.7
+rollout_E9.5_4steps	3	E12.5	CDEF R4	moscot	12312	from_source	Moran_agreement_component	0.8958611125154472
+rollout_E9.5_4steps	3	E12.5	CDEF R4	moscot	12312	from_source	LR_CoLoc_F1	0.8108108108108109
+rollout_E9.5_4steps	3	E12.5	CDEF R4	moscot	12312	from_source	Moran_target_variable_genes	491
+rollout_E9.5_4steps	3	E12.5	CDEF R4	moscot	12312	from_source	Moran_joint_variable_genes	491
+rollout_E9.5_4steps	3	E12.5	CDEF R4	moscot	12312	from_source	LR_evaluable_pairs	22
+rollout_E9.5_4steps	3	E12.5	CDEF R4	moscot	12312	from_source	ZeroDrift	2.42199245913267
+rollout_E9.5_4steps	3	E12.5	CDEF R4	moscot	12312	from_source	JSD_target	0.5092473249051769
+rollout_E9.5_4steps	3	E12.5	CDEF R4	moscot	12312	from_source	rollout_expression_JSD	0.06415131228683012
+rollout_E9.5_4steps	3	E12.5	CDEF R4	moscot	12312	from_source	RolloutDiv_T3	0.007930299396802936
+rollout_E9.5_4steps	4	E13.5	CDEF R4	moscot	12312	adjacent	PCC_delta_50	-0.7228454598764213
+rollout_E9.5_4steps	4	E13.5	CDEF R4	moscot	12312	adjacent	DirAcc_delta_50	0.74
+rollout_E9.5_4steps	4	E13.5	CDEF R4	moscot	12312	adjacent	PCC_delta_200	-0.5401231895940283
+rollout_E9.5_4steps	4	E13.5	CDEF R4	moscot	12312	adjacent	DirAcc_delta_200	0.695
+rollout_E9.5_4steps	4	E13.5	CDEF R4	moscot	12312	adjacent	predicted_RMS_50	0.06702708822275348
+rollout_E9.5_4steps	4	E13.5	CDEF R4	moscot	12312	adjacent	observed_RMS_50	0.23132908449690304
+rollout_E9.5_4steps	4	E13.5	CDEF R4	moscot	12312	adjacent	RMSE_delta_50	0.2700928823265114
+rollout_E9.5_4steps	4	E13.5	CDEF R4	moscot	12312	adjacent	predicted_RMS_200	0.0362775074942721
+rollout_E9.5_4steps	4	E13.5	CDEF R4	moscot	12312	adjacent	observed_RMS_200	0.12090194117870615
+rollout_E9.5_4steps	4	E13.5	CDEF R4	moscot	12312	adjacent	RMSE_delta_200	0.1402336277213767
+rollout_E9.5_4steps	4	E13.5	CDEF R4	moscot	12312	from_source	PCC_delta_50	0.9387007452239233
+rollout_E9.5_4steps	4	E13.5	CDEF R4	moscot	12312	from_source	DirAcc_delta_50	0.9
+rollout_E9.5_4steps	4	E13.5	CDEF R4	moscot	12312	from_source	PCC_delta_200	0.8819484157427226
+rollout_E9.5_4steps	4	E13.5	CDEF R4	moscot	12312	from_source	DirAcc_delta_200	0.815
+rollout_E9.5_4steps	4	E13.5	CDEF R4	moscot	12312	from_source	Moran_agreement_component	0.9415164801985698
+rollout_E9.5_4steps	4	E13.5	CDEF R4	moscot	12312	from_source	LR_CoLoc_F1	0.7272727272727273
+rollout_E9.5_4steps	4	E13.5	CDEF R4	moscot	12312	from_source	Moran_target_variable_genes	491
+rollout_E9.5_4steps	4	E13.5	CDEF R4	moscot	12312	from_source	Moran_joint_variable_genes	491
+rollout_E9.5_4steps	4	E13.5	CDEF R4	moscot	12312	from_source	LR_evaluable_pairs	22
+rollout_E9.5_4steps	4	E13.5	CDEF R4	moscot	12312	from_source	ZeroDrift	2.42199245913267
+rollout_E9.5_4steps	4	E13.5	CDEF R4	moscot	12312	from_source	JSD_target	0.5274125307797162
+rollout_E9.5_4steps	4	E13.5	CDEF R4	moscot	12312	from_source	rollout_expression_JSD	0.0583928507744455
+rollout_E9.5_4steps	4	E13.5	CDEF R4	moscot	12312	from_source	RolloutDiv_T4	0.003367379093740417
