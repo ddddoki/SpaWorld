@@ -1,0 +1,135 @@
+{
+  "input_protocol": "102de4bcd12104fbdf8ec11939c1ee1794520a7ee61dedef002be964e450a6b6",
+  "implementation": {
+    "anchor.py": "3070dbc503358e25c4fcb6ab1acbb840ced7c09a7c8c0f07a6b0f914a86c6023",
+    "development_run.py": "1055fa4525fa8a44b26fe7069258e91f294868d796259653747f4440e195813a",
+    "protocol.md": "102de4bcd12104fbdf8ec11939c1ee1794520a7ee61dedef002be964e450a6b6",
+    "other_endpoints.py": "3b6ccd111070a036ca3d78e2620a49cf1da980d3ae2a0633c5d2047b1aa52416",
+    "rank_dynamics.py": "5d8da90fc609a2008835709ab31d68184eea27db0043bf0cb9e1991e22fe1057"
+  },
+  "primary_panel": 491,
+  "rank_bands": 32,
+  "anchor_weight": 0.5,
+  "two_step_C_updates": {
+    "main": 12312,
+    "hold": 21348
+  },
+  "new_gradient_updates": 0,
+  "outer_dynamic_comparison_rows": 1110,
+  "B2_forecast_receipts": [
+    {
+      "cohort": "main",
+      "fold": "rollout_E9.5_4steps",
+      "genes": "491",
+      "train_intervals": "2",
+      "train": "2941effacbac696eba62e275ab2f563b22e3a9ff3b4753c30847f416ce0ada3f",
+      "test": "f619c2703a720fc737d92357fcb6a5dd24c4ad19aa3f1934a69bc7a1041db7df",
+      "training_ages": "E14.5,E15.5,E16.5",
+      "anchor_checkpoint": "0026dd1f8ab327d715f00e0d9261bc48a0bcdeb79474325a998bb230617c93ba",
+      "anchor_file_sha": "a75a4bb4f78512826c4db94bae84a9ac7c8adfa2bf95578c2969b78ac964405d",
+      "head_sha": "35ac9e5158d9db9db6bd7db0e10f4abda475b4cecbb0bc44fcb396f29f5f2719",
+      "prediction_sha": "d4df2e3d9cd01054d26811661e9032c6ec49d4707297cb8de0baaa653d5edd93"
+    },
+    {
+      "cohort": "serial",
+      "fold": "rollout_E9.5_4steps",
+      "genes": "477",
+      "train_intervals": "2",
+      "train": "2941effacbac696eba62e275ab2f563b22e3a9ff3b4753c30847f416ce0ada3f",
+      "test": "f619c2703a720fc737d92357fcb6a5dd24c4ad19aa3f1934a69bc7a1041db7df",
+      "training_ages": "E14.5,E15.5,E16.5",
+      "anchor_checkpoint": "0026dd1f8ab327d715f00e0d9261bc48a0bcdeb79474325a998bb230617c93ba",
+      "anchor_file_sha": "a6e41df5d5131a3cd5d0b14042e8cff58ef8a65a378916b3afabdc1d65122047",
+      "head_sha": "35ac9e5158d9db9db6bd7db0e10f4abda475b4cecbb0bc44fcb396f29f5f2719",
+      "prediction_sha": "1f9f1eea8ff852cabb899c52943274bc6382b3ced5427cc9b926df92c3415932"
+    },
+    {
+      "cohort": "STAMP",
+      "fold": "rollout_E9.5_4steps",
+      "genes": "281",
+      "train_intervals": "2",
+      "train": "2941effacbac696eba62e275ab2f563b22e3a9ff3b4753c30847f416ce0ada3f",
+      "test": "f619c2703a720fc737d92357fcb6a5dd24c4ad19aa3f1934a69bc7a1041db7df",
+      "training_ages": "E14.5,E15.5,E16.5",
+      "anchor_checkpoint": "0026dd1f8ab327d715f00e0d9261bc48a0bcdeb79474325a998bb230617c93ba",
+      "anchor_file_sha": "70e482281a6579595b84982a6dfab5f92c467268d40cf72f53c3a447ef3cb4be",
+      "head_sha": "35ac9e5158d9db9db6bd7db0e10f4abda475b4cecbb0bc44fcb396f29f5f2719",
+      "prediction_sha": "028283bff74d886f4c6bdd478f2338c30342000d6bb2614e51ecde450dd64b44"
+    },
+    {
+      "cohort": "hold",
+      "fold": "hold_E11.5",
+      "genes": "491",
+      "train_intervals": "6",
+      "train": "ed2fc53fd00d02b65f329a744487060e831671fa2510935b485b778378849908",
+      "test": "ba4263c5b420d5b2a5e350884eb3df13e266efd2fee786059a35bf873e11b2fb",
+      "training_ages": "E9.5,E10.5,E12.5,E13.5,E14.5,E15.5,E16.5",
+      "anchor_checkpoint": "28f017a90bcd99418378fa72f0597d7cf501f4c391cfa7ea28668019159859fc",
+      "anchor_file_sha": "1f833b7af94b1613b908dbd11c0b3be0789eb1c875ca3b423b7a65cd36aaf072",
+      "head_sha": "bcbe451c21cae68fe0096f0b65036d1edd388da18b52cf0924a2c34e55c6fb00",
+      "prediction_sha": "3bef474b42cc5224a09f2e6de36eb5c3c7474312abe78bd16084438acfbeb319"
+    }
+  ],
+  "other_receipts": [
+    {
+      "assay": "pmap",
+      "fold": "held_mouse_1",
+      "checkpoint": "1728fa74ecc81ed8b2768d1b3085fed9718c007a2bc9445e67097e002a5d3330",
+      "split": "03a34917a96d6678c8ff55878c19efb0f534816b7d56c1ff211cba854c2d4acd",
+      "forecast": "fad43e8f2a091e3bc53079a0a3544e943a2f57eca43dda66f44db8f9d50a1da2",
+      "endpoints": "4"
+    },
+    {
+      "assay": "pmap",
+      "fold": "held_mouse_2",
+      "checkpoint": "f12f0e9b920d7a229c940bad85fc0b392789039bec369328f4a6edd97ec159ba",
+      "split": "03a34917a96d6678c8ff55878c19efb0f534816b7d56c1ff211cba854c2d4acd",
+      "forecast": "3085b40f5e0ea10b4de4073969e471804c294d871def81797b06b03cfbb9da2d",
+      "endpoints": "1"
+    },
+    {
+      "assay": "pmap",
+      "fold": "held_mouse_3",
+      "checkpoint": "5b62b581de0e167019812073ef12b567b218395f8e1f5206b915c2995cb8051d",
+      "split": "03a34917a96d6678c8ff55878c19efb0f534816b7d56c1ff211cba854c2d4acd",
+      "forecast": "fe4336679fa93389608ce8ea766dc7b6d3772dceb2e3d8ad003c1fd65379a533",
+      "endpoints": "2"
+    },
+    {
+      "assay": "clinical",
+      "fold": "melanoma_primary_1",
+      "checkpoint": "358e09c5c5afea141a6ad488a804fb6cf7e90323dd4b1f151e1b9b4540fc48e7",
+      "split": "6263d946b4839e573ac94181b51dc8fb2b13efa75836968fbebf859ae004c506",
+      "forecast": "f789ac0b4422557eaf2561a403fc3bd412f92244aac8011cb0b5bed8572e328d",
+      "endpoints": "2"
+    },
+    {
+      "assay": "clinical",
+      "fold": "melanoma_primary_2",
+      "checkpoint": "d8500cf55acb30322ac2c94b7133afc44842012466115b2b4f09d81f73b1a5e9",
+      "split": "50b9c4db9015850545fa28aa55a85cd6607c9d2e7bb3d1469ef1383429d91011",
+      "forecast": "1cf1181ee6737d2b0ebbae1a1ac93ae73234e0dc72b7258d21ab4f06b47ce2b2",
+      "endpoints": "1"
+    },
+    {
+      "assay": "clinical",
+      "fold": "melanoma_primary_3",
+      "checkpoint": "fd87baf8f059944716cd2ac41856610cdf85fa8a1ceba6c94ef96755c6137790",
+      "split": "b46d28c83ff9d913c5a3688ed21f1d61b07bf02f81dc50cf4608f8a031584d48",
+      "forecast": "68f3cf6d1dcc0bcdec017996135b429a685325dae58845b94c7e62297692dfb8",
+      "endpoints": "1"
+    },
+    {
+      "assay": "liver",
+      "fold": "external_SCP3359",
+      "checkpoint": "2b43648583d052c8cac38df3f10583407ab427d3b01bf40ff161b22b5e49d8ad",
+      "split": "8626f27613504249befd978c80e4be1da5d2b61d820aa677aa3974628b319f90",
+      "forecast": "8acfbaccedf893fa6931b4dc92876944e08ee61e611e917f57cff94d71041a18",
+      "endpoints": "81"
+    }
+  ],
+  "hold_anchor_CPU": true,
+  "main_and_external_anchor_replay_tolerance": 2e-06,
+  "prior_other_anchor_replay_tolerance": 2e-06,
+  "selection": "Exploratory reuse of previously scored outer cohorts. No time-specific head selection."
+}
