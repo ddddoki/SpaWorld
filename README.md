@@ -4,6 +4,7 @@
 
 | 任务 | 已验收结果 |
 | --- | --- |
+| [H3 · B2 区域内表达变化与方向监督](results/H3/within-region-expression-2026-12-07/README.md) | 保留心脏与起点份额。主片第二步方向由 64% 升至 72%，PCC 由 0.171 降至 0.071；额外切片第二步仍为负。附 1,250 条区域基因记录、逐步 moscot 对照及仅变化量消融。 |
 | [H3 · B2 脊髓、腔体与区域组成预测](results/H3/regional-composition-2026-12-07/README.md) | 保留心脏分支。主切片第二步 PCC Δ50 从 0.171 升到 0.193，第三、四步回退；额外切片第二步仍为负。含来源标注覆盖、原 moscot 及同组成读出对照。 |
 | [H3 · B2 器官发育与 B4 细胞组成对照](results/H3/tissue-conditioned-2026-12-07/README.md) | B2 的心脏第二步在两条 MOSTA 序列转正，整片第二步仍落后于 moscot。B4 使用相同来源标签和组成读出时，原 SpaWorld、训练均值、GraphDDPM 的 PCC Δ50 分别为 0.863、0.819、0.895。 |
 | [H2 · MOSTA 八个胚龄与两张补充片的邻域白化评测](results/H2/tissue-conditioned-2026-12-07/README.md) | 八张主片的 FIDE 均提高，切片等权均值由 0.901 升至 0.940；器官 ARI 由 0.324 降至 0.317。 |

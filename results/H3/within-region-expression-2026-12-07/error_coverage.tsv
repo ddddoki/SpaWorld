@@ -1,0 +1,70 @@
+cohort	region	start_bins	e105_bins	e115_bins	scoreable
+main	AGM	452	0	0	0
+main	Blood vessel	0	0	797	0
+main	Brain	1518	2816	5794	1
+main	Branchial arch	200	460	750	1
+main	Cavity	882	5543	2314	1
+main	Connective tissue	283	998	1470	1
+main	Dermomyotome	273	0	2966	0
+main	Dorsal root ganglion	0	0	871	0
+main	GI tract	0	0	1504	0
+main	Head mesenchyme	0	584	1215	0
+main	Heart	382	728	1707	1
+main	Inner ear	0	0	405	0
+main	Jaw and tooth	0	0	1089	0
+main	Liver	98	195	754	1
+main	Lung primordium	0	525	197	0
+main	Meninges	0	0	965	0
+main	Mesenchyme	337	0	0	0
+main	Neural crest	1008	0	0	0
+main	Notochord	236	0	0	0
+main	Primitive gut tube	0	278	0	0
+main	Sclerotome	244	1100	3068	1
+main	Spinal cord	0	4591	87	0
+main	Surface ectoderm	0	590	2392	0
+main	Urogenital ridge	0	0	1779	0
+serial	AGM	392	0	0	0
+serial	Blood vessel	0	225	1119	0
+serial	Brain	578	589	6481	1
+serial	Branchial arch	587	0	885	0
+serial	Cartilage primordium	0	0	677	0
+serial	Cavity	955	1413	1494	1
+serial	Choroid plexus	0	108	646	0
+serial	Connective tissue	68	434	0	0
+serial	Dermomyotome	0	330	1777	0
+serial	Dorsal root ganglion	0	374	905	0
+serial	GI tract	0	0	1233	0
+serial	Head mesenchyme	198	198	2930	1
+serial	Heart	465	385	1170	1
+serial	Jaw and tooth	0	602	597	0
+serial	Liver	164	143	1456	1
+serial	Lung primordium	254	354	0	0
+serial	Mesenchyme	459	1277	2040	1
+serial	Mucosal epithelium	0	754	0	0
+serial	Notochord	0	186	0	0
+serial	Pancreas primordium	0	0	600	0
+serial	Primitive gut tube	149	0	0	0
+serial	Sclerotome	241	329	2360	1
+serial	Spinal cord	565	392	0	0
+serial	Surface ectoderm	217	0	2547	0
+serial	Urogenital ridge	0	401	1839	0
+hold	Blood vessel	0	0	797	0
+hold	Brain	2816	2816	5794	1
+hold	Branchial arch	460	460	750	1
+hold	Cavity	5543	5543	2314	1
+hold	Connective tissue	998	998	1470	1
+hold	Dermomyotome	0	0	2966	0
+hold	Dorsal root ganglion	0	0	871	0
+hold	GI tract	0	0	1504	0
+hold	Head mesenchyme	584	584	1215	1
+hold	Heart	728	728	1707	1
+hold	Inner ear	0	0	405	0
+hold	Jaw and tooth	0	0	1089	0
+hold	Liver	195	195	754	1
+hold	Lung primordium	525	525	197	1
+hold	Meninges	0	0	965	0
+hold	Primitive gut tube	278	278	0	0
+hold	Sclerotome	1100	1100	3068	1
+hold	Spinal cord	4591	4591	87	1
+hold	Surface ectoderm	590	590	2392	1
+hold	Urogenital ridge	0	0	1779	0

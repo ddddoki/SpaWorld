@@ -1,0 +1,30 @@
+{
+  "h1": "bc55b6fafee9a12bfe7181b84ab161cb7246868a3e7891a017fd4b18282f7ba5",
+  "cohorts": 3,
+  "original_splits": 2,
+  "whole_score_rows": 126,
+  "region_score_rows": 378,
+  "top50_region_gene_records": 1250,
+  "whole_gene_attribution_rows": 150,
+  "heart_fixed": true,
+  "original_region_weights": true,
+  "trained_readouts": 6,
+  "steps_per_fit": 240,
+  "default": "previous organ B2",
+  "comparison": "development on previously examined MOSTA folds",
+  "sha256": {
+    "audit.tsv": "dc67ab8906b046dd6222856248cf14641711927e7c79cec570d7d96e4166207f",
+    "direction_changes.tsv": "41c6a58f496cc0b760afa9d0c497e276f9a9f2ebfa998e3cff4f54bacd0f07d2",
+    "error_coverage.tsv": "b420166f65fbb172d21857654396e6af79bc20591fabbcecff5f7b868ccb80b9",
+    "fit.tsv": "8b7cfee7d3a453359eacb336f26016b1678267cc4660d5660f5837f9cd7e7b56",
+    "gene_comparison.tsv": "547e8638467681bb71652f2cfa5ede4e9dd5daee9a9deec0b55810e725f3c8d3",
+    "implementation.json": "ed9897e8c48037b5dc42001193e3e4ed12fdc65f354de991c1832e59d7b3bd99",
+    "previous_errors.tsv": "f65815a09ea9c7c6fd9d9a47d1b7cc1544fcceaba69ba02154d272def81dcd39",
+    "README.md": "0ba349ea5234d6c35245e1e112928aa92c52f1d34c0dab94b826f049a5f59134",
+    "regional_scores.tsv": "10413eb6cedc3b5a2f469868afcc3036849abcf647a11fc2cc808e585f71f9f6",
+    "rollout.png": "d7fc92426535dfe9661ce88f9de4cd1fbb4377e2f5c6b2f8843ddf3451e7906c",
+    "scores.tsv": "7782a0035a9f66f54408a8175b4d88be3a623402fe002bccf87da564d944f9bb",
+    "source_support.tsv": "faf7aabf77508b72e3cd073bfe53365e1bedb4589608661b2159703bd4523661",
+    "whole_second_genes.tsv": "4ebf8683aa161a2eb27162ab58f5219804ecf38bf3349ced48f5b18368e86d42"
+  }
+}
