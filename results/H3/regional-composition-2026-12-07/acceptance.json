@@ -1,0 +1,29 @@
+{
+  "h1": "bc55b6fafee9a12bfe7181b84ab161cb7246868a3e7891a017fd4b18282f7ba5",
+  "main_fold": "rollout_E9.5_4steps",
+  "single_fold": "hold_E11.5",
+  "cohorts": 3,
+  "whole_metric_rows": 198,
+  "matched_prior_scores": 54,
+  "source_sha_checked": true,
+  "heart_arrays_unchanged": true,
+  "mixture_weight": 0.5,
+  "overlap_code_sha": "f265d33cfd3f135ccc34f1fb255a7e3380c0095c8e65236111ad813c0be207d6",
+  "note": "No neural checkpoint refit. Deterministic composition fit. Oracle rows use future fractions only in scoring.",
+  "sha256": {
+    "audit.tsv": "a81bdfe71c4f57ca3d31201ba5c4e1dfdd330180b4267c529e4a05155566db67",
+    "comparison.tsv": "0a8d853060c20cb621bb740002b4a678415d3477befbcf48c31beddf7ee4dfb7",
+    "coverage.png": "3ff402f5ff97c800a66e76978d250e32f76ba2b164f9b85b086e4a9905d0b3f3",
+    "coverage.tsv": "8b5b3f3aa5539e550643c3d6d0489cba8e30fdda05292e0d9660ef4f2e566b3b",
+    "forecasts.png": "fcdaeb11f8e5bb0f59cac5177906b39a72bdc6abb96b095b979d578cc6ea5406",
+    "fraction_errors.tsv": "ee06687aaa3ff3633c528bb3aa5da7eb98395b9c2e0bd16002880922a849f5ac",
+    "implementation.json": "08f1dd24b8acf7f02796d8e506f6e2a0bb76eedaacd8e851a012cd54a8fd9e0a",
+    "observed_decomposition.tsv": "5130400d1dae3081a8349ca8441c640fcd13076ccb7a6d3e4b8b4a7b20daa95a",
+    "predicted_fractions.tsv": "55888207e677387459e792e7771a3332c315f81b2039c3ceb834562305971060",
+    "README.md": "8b8a4343bb76a1df2c9e35698d77c032e32a7a933fa060ad91095a10604f08e8",
+    "scores.tsv": "46e73a93b7a7f21e1824945cffc61125dccd77d1cfa9135a9597092fb03d470f",
+    "section_overlap.tsv": "3b64a6ec73acfeee387ac68dbc35ff14acfedcd729e5581e8b0b1f8a5f06ce6c",
+    "train_fractions.tsv": "a1f476cc3263336b181a655c359c31badeb03910aecba16a2557ff8944139e65",
+    "transition.tsv": "90051992bbd0ab2554218e177cc37581e1f13c1b9f628f939f142f60cfcbeb8e"
+  }
+}

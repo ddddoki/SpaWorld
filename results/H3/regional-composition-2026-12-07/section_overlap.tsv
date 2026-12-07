@@ -1,0 +1,3 @@
+stage	supplement	panel	main_bins	supplement_bins	unique_informative_main	unique_informative_supplement	shared_unique_raw_profiles	best_geometry_overlap	geometry_informative	geometry_exact_counts	paired_centered_logcount_pcc	permuted_control_pcc
+E10.5	E10.5_E2S1	477	18408	8494	18088	8471	0	8249	8232	0	0.0067229317501187325	-0.0014675590209662914
+E11.5	E11.5_E1S2	477	30124	30756	29809	30311	0	26636	26214	0	0.048862751573324203	-0.007607391104102135

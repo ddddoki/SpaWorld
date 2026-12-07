@@ -1,0 +1,66 @@
+cohort	fold	stage	region	training_fraction
+main	rollout_E9.5_4steps	E14.5	Spinal cord	0.02344931183487939
+main	rollout_E9.5_4steps	E14.5	Cavity	0.0828919517357758
+main	rollout_E9.5_4steps	E14.5	Heart	0.028794662452813626
+main	rollout_E9.5_4steps	E14.5	Liver	0.058672051034442396
+main	rollout_E9.5_4steps	E14.5	Other	0.8061920229420888
+main	rollout_E9.5_4steps	E15.5	Spinal cord	0.05655932951036612
+main	rollout_E9.5_4steps	E15.5	Cavity	0.101570357300397
+main	rollout_E9.5_4steps	E15.5	Heart	0.03205116894574327
+main	rollout_E9.5_4steps	E15.5	Liver	0.05590648434053816
+main	rollout_E9.5_4steps	E15.5	Other	0.7539126599029554
+main	rollout_E9.5_4steps	E16.5	Spinal cord	0.0367176657058152
+main	rollout_E9.5_4steps	E16.5	Cavity	0.09269342268430691
+main	rollout_E9.5_4steps	E16.5	Heart	0.0305747862721427
+main	rollout_E9.5_4steps	E16.5	Liver	0.11634515098507806
+main	rollout_E9.5_4steps	E16.5	Other	0.7236689743526571
+serial	rollout_E9.5_4steps	E14.5	Spinal cord	0.02344931183487939
+serial	rollout_E9.5_4steps	E14.5	Cavity	0.0828919517357758
+serial	rollout_E9.5_4steps	E14.5	Heart	0.028794662452813626
+serial	rollout_E9.5_4steps	E14.5	Liver	0.058672051034442396
+serial	rollout_E9.5_4steps	E14.5	Other	0.8061920229420888
+serial	rollout_E9.5_4steps	E15.5	Spinal cord	0.05655932951036612
+serial	rollout_E9.5_4steps	E15.5	Cavity	0.101570357300397
+serial	rollout_E9.5_4steps	E15.5	Heart	0.03205116894574327
+serial	rollout_E9.5_4steps	E15.5	Liver	0.05590648434053816
+serial	rollout_E9.5_4steps	E15.5	Other	0.7539126599029554
+serial	rollout_E9.5_4steps	E16.5	Spinal cord	0.0367176657058152
+serial	rollout_E9.5_4steps	E16.5	Cavity	0.09269342268430691
+serial	rollout_E9.5_4steps	E16.5	Heart	0.0305747862721427
+serial	rollout_E9.5_4steps	E16.5	Liver	0.11634515098507806
+serial	rollout_E9.5_4steps	E16.5	Other	0.7236689743526571
+hold	hold_E11.5	E10.5	Spinal cord	0.24940243372446763
+hold	hold_E11.5	E10.5	Cavity	0.30111907866145154
+hold	hold_E11.5	E10.5	Heart	0.03954802259887006
+hold	hold_E11.5	E10.5	Liver	0.01059322033898305
+hold	hold_E11.5	E10.5	Other	0.3993372446762277
+hold	hold_E11.5	E12.5	Spinal cord	0.0
+hold	hold_E11.5	E12.5	Cavity	0.12520198578798794
+hold	hold_E11.5	E12.5	Heart	0.030370875109510368
+hold	hold_E11.5	E12.5	Liver	0.02782050034069892
+hold	hold_E11.5	E12.5	Other	0.8166066387618028
+hold	hold_E11.5	E13.5	Spinal cord	0.141671728987062
+hold	hold_E11.5	E13.5	Cavity	0.16893070868177176
+hold	hold_E11.5	E13.5	Heart	0.01609171632049012
+hold	hold_E11.5	E13.5	Liver	0.03554395171192597
+hold	hold_E11.5	E13.5	Other	0.6377618942987502
+hold	hold_E11.5	E14.5	Spinal cord	0.02344931183487939
+hold	hold_E11.5	E14.5	Cavity	0.0828919517357758
+hold	hold_E11.5	E14.5	Heart	0.028794662452813626
+hold	hold_E11.5	E14.5	Liver	0.058672051034442396
+hold	hold_E11.5	E14.5	Other	0.8061920229420888
+hold	hold_E11.5	E15.5	Spinal cord	0.05655932951036612
+hold	hold_E11.5	E15.5	Cavity	0.101570357300397
+hold	hold_E11.5	E15.5	Heart	0.03205116894574327
+hold	hold_E11.5	E15.5	Liver	0.05590648434053816
+hold	hold_E11.5	E15.5	Other	0.7539126599029554
+hold	hold_E11.5	E16.5	Spinal cord	0.0367176657058152
+hold	hold_E11.5	E16.5	Cavity	0.09269342268430691
+hold	hold_E11.5	E16.5	Heart	0.0305747862721427
+hold	hold_E11.5	E16.5	Liver	0.11634515098507806
+hold	hold_E11.5	E16.5	Other	0.7236689743526571
+hold	hold_E11.5	E9.5	Spinal cord	0.0
+hold	hold_E11.5	E9.5	Cavity	0.1491628614916286
+hold	hold_E11.5	E9.5	Heart	0.06460341620158971
+hold	hold_E11.5	E9.5	Liver	0.016573651276847623
+hold	hold_E11.5	E9.5	Other	0.7696600710299341

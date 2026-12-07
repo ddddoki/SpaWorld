@@ -1,0 +1,76 @@
+cohort	from_region	to_region	probability
+main	Spinal cord	Spinal cord	0.7520059899663574
+main	Spinal cord	Cavity	0.0
+main	Spinal cord	Heart	0.0
+main	Spinal cord	Liver	0.2479940100336425
+main	Spinal cord	Other	0.0
+main	Cavity	Spinal cord	0.0
+main	Cavity	Cavity	0.9518767022787874
+main	Cavity	Heart	0.0
+main	Cavity	Liver	0.04812329772121269
+main	Cavity	Other	0.0
+main	Heart	Spinal cord	0.0
+main	Heart	Cavity	0.0
+main	Heart	Heart	0.9757356808237221
+main	Heart	Liver	0.024264319176277846
+main	Heart	Other	0.0
+main	Liver	Spinal cord	0.014518540511599677
+main	Liver	Cavity	0.008190366750628897
+main	Liver	Heart	0.0014279582061017865
+main	Liver	Liver	0.9758631345316696
+main	Liver	Other	0.0
+main	Other	Spinal cord	0.020156663148102827
+main	Other	Cavity	0.011371009608021421
+main	Other	Heart	0.0019824907694383363
+main	Other	Liver	0.019385677052866233
+main	Other	Other	0.9471041594215712
+serial	Spinal cord	Spinal cord	0.7520059899663574
+serial	Spinal cord	Cavity	0.0
+serial	Spinal cord	Heart	0.0
+serial	Spinal cord	Liver	0.2479940100336425
+serial	Spinal cord	Other	0.0
+serial	Cavity	Spinal cord	0.0
+serial	Cavity	Cavity	0.9518767022787874
+serial	Cavity	Heart	0.0
+serial	Cavity	Liver	0.04812329772121269
+serial	Cavity	Other	0.0
+serial	Heart	Spinal cord	0.0
+serial	Heart	Cavity	0.0
+serial	Heart	Heart	0.9757356808237221
+serial	Heart	Liver	0.024264319176277846
+serial	Heart	Other	0.0
+serial	Liver	Spinal cord	0.014518540511599677
+serial	Liver	Cavity	0.008190366750628897
+serial	Liver	Heart	0.0014279582061017865
+serial	Liver	Liver	0.9758631345316696
+serial	Liver	Other	0.0
+serial	Other	Spinal cord	0.020156663148102827
+serial	Other	Cavity	0.011371009608021421
+serial	Other	Heart	0.0019824907694383363
+serial	Other	Liver	0.019385677052866233
+serial	Other	Other	0.9471041594215712
+hold	Spinal cord	Spinal cord	0.3571211159014648
+hold	Spinal cord	Cavity	0.0
+hold	Spinal cord	Heart	0.017987864975651982
+hold	Spinal cord	Liver	0.0933912639710027
+hold	Spinal cord	Other	0.5314997551518804
+hold	Cavity	Spinal cord	0.0
+hold	Cavity	Cavity	0.7933385473737848
+hold	Cavity	Heart	0.006046717903034969
+hold	Cavity	Liver	0.024981860137407
+hold	Cavity	Other	0.17563287458577315
+hold	Heart	Spinal cord	0.12451477673263998
+hold	Heart	Cavity	0.06080968377597699
+hold	Heart	Heart	0.7829494224236772
+hold	Heart	Liver	0.010658394906544242
+hold	Heart	Other	0.021067722161161626
+hold	Liver	Spinal cord	0.025689098023015375
+hold	Liver	Cavity	0.015293235911041944
+hold	Liver	Heart	0.0007812814174058999
+hold	Liver	Liver	0.9582363846485367
+hold	Liver	Other	0.0
+hold	Other	Spinal cord	0.09159973882341994
+hold	Other	Cavity	0.04628059970353916
+hold	Other	Heart	0.0007213260589284974
+hold	Other	Liver	0.008721532611678583
+hold	Other	Other	0.8526768028024339
