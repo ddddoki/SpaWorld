@@ -4,6 +4,8 @@
 
 | 任务 | 已验收结果 |
 | --- | --- |
+| [H3 · B2 器官发育与 B4 细胞组成对照](results/H3/tissue-conditioned-2026-12-07/README.md) | B2 的心脏第二步在两条 MOSTA 序列转正，整片第二步仍落后于 moscot。B4 使用相同来源标签和组成读出时，原 SpaWorld、训练均值、GraphDDPM 的 PCC Δ50 分别为 0.863、0.819、0.895。 |
+| [H2 · MOSTA 八个胚龄与两张补充片的邻域白化评测](results/H2/tissue-conditioned-2026-12-07/README.md) | 八张主片的 FIDE 均提高，切片等权均值由 0.901 升至 0.940；器官 ARI 由 0.324 降至 0.317。 |
 | [H3 · B2 跨切片发育诊断与 B3 同药对照](results/H3/readout-controls-2026-12-07/README.md) | B2 对齐面板、试验分位带均值和起始状态校正，附三条实测序列间的方向比较。B3 同药支持读出三折 PCC 为 0.4915。 |
 | [H2 · MOSTA 白化与分支拼接消融](results/H2/readout-controls-2026-12-07/README.md) | 三张切片、九组新评分。单独白化双尺度邻域后，三片 FIDE 均高于原邻域，两片器官 ARI 提高。 |
 | [H2 · 跨切片白化与双分支静态评测](results/H2/state-readouts-2026-12-07/README.md) | 六张 Atera、十张 MOSTA 与宫颈同块复用原 H1 和同中心评分，附原读出与 Novae、TERRA 对照。 |

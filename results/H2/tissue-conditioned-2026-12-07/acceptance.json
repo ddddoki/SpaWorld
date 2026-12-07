@@ -1,0 +1,20 @@
+{
+  "main": 8,
+  "supplement": 2,
+  "new": 7,
+  "reused": 3,
+  "seed": 20261207,
+  "improved_primary": {
+    "ARI": 3,
+    "NMI": 4,
+    "FIDE": 8
+  },
+  "sha256": {
+    "audit.tsv": "676ed7862d73f01bd2d44391623feb7d00b1ae1013f9991ecd29310fcbcd76d7",
+    "organ_domains.png": "3d182917199e4de939a073f9725eed542507f74c4ef195b97ff967b131efbf78",
+    "per_slide.tsv": "2925d5a92651bc70bf2352bb5239bdd88ccdab254829107bcc452b1f4d57470d",
+    "README.md": "ce4dd8a5b8134d1a540cf272707c8844418e66e65f8683d3f32dde71ee157229",
+    "resolutions.tsv": "5135677564ea1f399041629900cf5e0eb699f76727fe5643d4e6f4fe032a0559",
+    "summary.tsv": "70dac287a696302b2bcbadd741335466e30686c85cb6420d297c33d2b4ead8ec"
+  }
+}

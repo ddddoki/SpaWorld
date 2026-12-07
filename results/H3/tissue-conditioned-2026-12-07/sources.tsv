@@ -1,0 +1,5 @@
+accession	url	bytes	last_modified	sha256
+GSE244832	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE244nnn/GSE244832/suppl/GSE244832_240605_18liver_metadata.xlsx	6227	Wed, 07 Oct 2026 18:06:09 GMT	cc56b353e0b5d452ab64a35f9c07e57169f75ec644780f1b0eac8348a633b0cd
+GSE244832	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE244nnn/GSE244832/suppl/GSE244832_hLIVER_processed_files.tar.gz	727189398	Wed, 04 Oct 2023 23:17:05 GMT	574c75f0546eff4c3d3f1a266df383b2cada1ad8a876d0cae0f6b397a90d6e1a
+GSE87038	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE87nnn/GSE87038/suppl/GSE87038_Cell_Information_and_Barcode_Information.xlsx	123891	Wed, 28 Feb 2018 15:25:35 GMT	6cba50433b23cbc575c40da16535a72bbabdad7741edad4e023e860fa90724d8
+GSE87038	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE87nnn/GSE87038/suppl/GSE87038_Mouse_Organogenesis_UMI_counts_matrix.xlsx	160192428	Wed, 28 Feb 2018 15:25:36 GMT	1b9405778c210de0d086a0612df0e6b3c23b06447f73dddcd06477dd22cecf86

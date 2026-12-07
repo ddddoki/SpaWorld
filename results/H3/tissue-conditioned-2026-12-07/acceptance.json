@@ -1,0 +1,30 @@
+{
+  "h1": "bc55b6fafee9a12bfe7181b84ab161cb7246868a3e7891a017fd4b18282f7ba5",
+  "b2_scores": 270,
+  "b2_forecast_units": 3,
+  "b4_readouts": 8,
+  "b4_matched_rows": 20,
+  "split": "developmental evaluation on previously reviewed outer folds",
+  "bootstrap_seed": 20261207,
+  "sha256": {
+    "development.png": "87dbf64e38257bc9d89ba313e0add622c47c0ce81cd641542bf484059c7f4552",
+    "development.tsv": "3a309aa55ea21a604c324a00145b048db50f2c2f35b1b51256fb7adcde27a7f3",
+    "development_audit.tsv": "d626c5077d92a92b0b64db5d75feae95ca3180a80d19b1c53b77b378acfb267f",
+    "embryo_reference.tsv": "715089e9d5711ba006d4fd99a489c32d1c3835d7ea66c28cade52caf2dfdff53",
+    "implementation.json": "588233a1fbb1acc0a06751bf976fe23aeaa5e268c449a792d78e8398689dcfeb",
+    "liver.png": "2513019db4671ca4f97674037665942d5ea63fd9e04cef4db345ce9f5ee42425",
+    "liver_audit.json": "29b6026ba498f1ed71e0c72362dc3aebb8289eaf43602853fb28694f6ebf75be",
+    "liver_baselines.tsv": "5280fd93b99a33363616246fadb072a65950efe17cc957981e0f0134dde3fdb7",
+    "liver_bootstrap.tsv": "f49b446b544b06fc837e725e5a6b5dfba55ec3bf226a16dc77f93e452c86e63b",
+    "liver_error.tsv": "0d5d55bd52c9d17c4157f490d4e13efd3aeb4fd9390d33c15ffd9264a247efea",
+    "liver_marker_mapping.tsv": "0324373c7d632081536e22de7d22891a8ad031573de4211fee3011b9253e2514",
+    "liver_reference.tsv": "6c9a122564d55521bedc789a0358ac06bfdca272d93704091e83bbad0de756c9",
+    "liver_scores.tsv": "736b8fc18eafa827f6b30deb290092867cbd66215640abcef2f89191f8a1431b",
+    "liver_types.tsv": "80faf87cd84be526ef1d54131370043f8c464c17d53d33236b5c518540883a1a",
+    "observed_components.tsv": "2760292f78603b7a5dfabb81fd44555087fd7ec2b1daea416f9b97a3a15e35ab",
+    "organ_contributions.tsv": "9ab9fc365dcaffd4b74e4a2f3ae2cb905b28b396b83b98e2a3ec75ae407cbbb8",
+    "README.md": "91575df66ff2e8f7ff970bc85e813b8d5ddd6af28691742127cf790d534c297f",
+    "region_bins.tsv": "72c5e3609204dcb47a9d97c5f4b80d43c28efe888d79bc9c1ffd360c24755b0e",
+    "sources.tsv": "1f67e32dc7cee199731214f428c912e748d3f55d3dc4dbb3aea0101d1330d632"
+  }
+}
