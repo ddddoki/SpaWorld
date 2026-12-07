@@ -4,6 +4,8 @@
 
 | 任务 | 已验收结果 |
 | --- | --- |
+| [H3 · B2 跨切片发育诊断与 B3 同药对照](results/H3/readout-controls-2026-12-07/README.md) | B2 对齐面板、试验分位带均值和起始状态校正，附三条实测序列间的方向比较。B3 同药支持读出三折 PCC 为 0.4915。 |
+| [H2 · MOSTA 白化与分支拼接消融](results/H2/readout-controls-2026-12-07/README.md) | 三张切片、九组新评分。单独白化双尺度邻域后，三片 FIDE 均高于原邻域，两片器官 ARI 提高。 |
 | [H2 · 跨切片白化与双分支静态评测](results/H2/state-readouts-2026-12-07/README.md) | 六张 Atera、十张 MOSTA 与宫颈同块复用原 H1 和同中心评分，附原读出与 Novae、TERRA 对照。 |
 | [H3 · B2 递推基因程序与四基准读出](results/H3/state-readouts-2026-12-07/README.md) | 原划分 B2 主序列四步相邻 PCC 均为正，另有 61 个独立胚胎的扩展对照。ICB 三折平均 PCC 0.4505，方向准确率 71.3%。附表达、组成、空间评分与逐折结果。 |
 | [H3 · 基线领先台账与 B2 表达分布头](results/H3/distribution-readout-2026-12-07/README.md) | 逐指标核对论文与简单对照。Map、ICB 群体读出和 B2 两个分布头有单项提高，三条序列的完整轨迹分别归档。 |

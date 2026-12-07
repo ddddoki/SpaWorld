@@ -1,0 +1,5 @@
+fold	endpoint	test_drug	days	training_patients	drug_matched_patients	min_matched_day	max_matched_day	drug_weight	time_and_drug_weight
+melanoma_primary_1	1	pembrolizumab	131.0	2	1	17.5	17.5	0.5	0.06679389312977099
+melanoma_primary_1	2	pembrolizumab	215.0	2	1	17.5	17.5	0.5	0.040697674418604654
+melanoma_primary_2	1	nivolumab	17.5	2	0	NA	NA	0.0	0.0
+melanoma_primary_3	1	pembrolizumab	17.5	2	1	131.0	215.0	0.5	0.06679389312977099

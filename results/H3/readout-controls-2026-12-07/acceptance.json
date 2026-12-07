@@ -1,0 +1,28 @@
+{
+  "replay_checked": true,
+  "baseline_budget": "same frozen neural trajectories; fitted output heads only",
+  "b2_forecast_series": 4,
+  "clinical_patients": 3,
+  "b2_factorial_scores": 234,
+  "b2_mixture_scores": 130,
+  "source": {
+    "development_controls.py": "8e7b6fa1917529fca37bc643fa503c3dfb500e485b72e8b263c865d275113f23",
+    "state_mixture.py": "a51716d74d998ac3a0d5a879964bc92733fbb9bbff8758de460eb0fab65b62e4",
+    "clinical_support.py": "e1149344fd0cfd831d355a5818178de7f4c1811068141f85edc25eefafc0fcb4"
+  },
+  "sha256": {
+    "clinical_audit.tsv": "872eae07178dcd01a8801b2528466664505ab2621c06751455e6bb6f663af04a",
+    "clinical_folds.tsv": "2321169c05fdff34c5d50f67223e623e397f121395dbe10455eccb96e70759d6",
+    "clinical_scores.tsv": "64ea2a0852f5e2ed77ff55d8889c59df07322e1869e5977e33fa5dbc6653f004",
+    "clinical_support.tsv": "f7bbb65566872b49c325e1afcfcacd54240192a0024a28ba3e23182041cea8c8",
+    "development.png": "9018e1217f522584dd641981722c52d047841d0da8ca9ae2ceaa0e208c0a7dfe",
+    "development_audit.tsv": "2d04ffa9437b57c72ce58216fb0554927c7605c3c272d55239b8ceae2d61dc7c",
+    "development_concordance.tsv": "aa7d41a893b63f338ec1e55dbfd18264ec5184b438aa2700f0647e19b3e38e2e",
+    "development_scores.tsv": "22c8e26f715eae1dd98069326f1f697f83fc344ff9baa584144cda26d19833ef",
+    "development_updates.tsv": "6af1c7d26060790c7ba11cf2191505f05f3e9241036148fdb811ae8605035716",
+    "mixture_audit.tsv": "d3b46c1bb3fdb5113ebd097e472b68f88a2c580f9d1939b882d2b967b00d5eb8",
+    "mixture_decomposition.tsv": "10872aaedfdff09be9502172fa708187ebaf717f8bfab59a11bc010d8736f024",
+    "mixture_scores.tsv": "d1e0dfc045e77e3357960bb36f1b2ff660d708fe532e7352082d8309fc6c7cba",
+    "README.md": "631399c26218624dda9ff753a094077eac77cc1b19225d1fb6cc005916c8b866"
+  }
+}

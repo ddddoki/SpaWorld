@@ -1,0 +1,20 @@
+{
+  "slides": [
+    "E10.5",
+    "E12.5",
+    "E9.5_E2S2"
+  ],
+  "completed": 9,
+  "reference_arms": 4,
+  "implementation": {
+    "mosta_branches.py": "38ee429383c1ec627be647557a1958a58ca913ded8e904e7cf4adba96de5fb6b"
+  },
+  "scope": "targeted subset of previously evaluated sections",
+  "sha256": {
+    "audit.tsv": "87775799565d1919c33d330cb2d545db10fa2a0728abea9997027d835dc0e5d2",
+    "branches.png": "e3b944bdfa4996a2315e8a707acfd6f9efdc9d75d59187b06420e2f5cd3c100d",
+    "README.md": "0e48f0b44078cc03529ee88782c574a90be4e27a2f243ea9d88e3dd10332d339",
+    "resolutions.tsv": "509854bf2ca97863882e7ba93fc84331fb20031f66af3162e9cce36558f415d7",
+    "sections.tsv": "2e339d0091cc6347a40488f491b2ae3a5c9b64111cfe978d8a7cef2e92c59f33"
+  }
+}
