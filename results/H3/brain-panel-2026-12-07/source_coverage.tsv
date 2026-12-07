@@ -1,0 +1,37 @@
+series	stage	region	all_bins	positive_common_panel
+main	E9.5	Brain	1518	1518
+main	E9.5	Cavity	882	865
+main	E9.5	Heart	382	382
+main	E9.5	Liver	98	98
+main	E9.5	Sclerotome	244	244
+main	E9.5	Head mesenchyme	0	0
+main	E10.5	Brain	2816	2816
+main	E10.5	Cavity	5543	5513
+main	E10.5	Heart	728	728
+main	E10.5	Liver	195	195
+main	E10.5	Sclerotome	1100	1100
+main	E10.5	Head mesenchyme	584	584
+main	E11.5	Brain	5794	5794
+main	E11.5	Cavity	2314	2264
+main	E11.5	Heart	1707	1707
+main	E11.5	Liver	754	754
+main	E11.5	Sclerotome	3068	3068
+main	E11.5	Head mesenchyme	1215	1215
+serial	E9.5	Brain	578	578
+serial	E9.5	Cavity	955	940
+serial	E9.5	Heart	465	465
+serial	E9.5	Liver	164	164
+serial	E9.5	Sclerotome	241	241
+serial	E9.5	Head mesenchyme	198	198
+serial	E10.5	Brain	589	589
+serial	E10.5	Cavity	1413	1413
+serial	E10.5	Heart	385	385
+serial	E10.5	Liver	143	143
+serial	E10.5	Sclerotome	329	329
+serial	E10.5	Head mesenchyme	198	198
+serial	E11.5	Brain	6481	6481
+serial	E11.5	Cavity	1494	1494
+serial	E11.5	Heart	1170	1170
+serial	E11.5	Liver	1456	1456
+serial	E11.5	Sclerotome	2360	2360
+serial	E11.5	Head mesenchyme	2930	2930

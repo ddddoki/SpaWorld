@@ -1,0 +1,32 @@
+{
+  "main": {
+    "origin": "E9.5",
+    "stage_from": "E10.5",
+    "stage_to": "E11.5",
+    "native_genes": 491,
+    "common_genes": 477,
+    "original_fold": "rollout_E9.5_4steps",
+    "original_train_sha": "2941effacbac696eba62e275ab2f563b22e3a9ff3b4753c30847f416ce0ada3f",
+    "original_test_sha": "f619c2703a720fc737d92357fcb6a5dd24c4ad19aa3f1934a69bc7a1041db7df",
+    "moscot_sha": "cc5b0e623bf76725931e033748e05c8212c963ceee9456ecd6938201de34c0f1",
+    "moscot_whole_max_abs_replay_error": 4.236297056203764e-08,
+    "original_b2_sha": "c88bade04ca92c3cd33fd5aff6f4e389ab7d830ee27aa8d1df07b3cccd6988c9",
+    "previous_region_predictions_sha": "8922c571f6886270dbf39304fe9accfebf86d2d88e88882e958258fbadd6ca78",
+    "common_order_sha": "36314b39f9f33ddfb79f692817e9a3bc0f48902598e240cab797b14eebc4e40f"
+  },
+  "serial": {
+    "origin": "E9.5",
+    "stage_from": "E10.5",
+    "stage_to": "E11.5",
+    "native_genes": 477,
+    "common_genes": 477,
+    "original_fold": "rollout_E9.5_4steps",
+    "original_train_sha": "2941effacbac696eba62e275ab2f563b22e3a9ff3b4753c30847f416ce0ada3f",
+    "original_test_sha": "f619c2703a720fc737d92357fcb6a5dd24c4ad19aa3f1934a69bc7a1041db7df",
+    "moscot_sha": "cc5b0e623bf76725931e033748e05c8212c963ceee9456ecd6938201de34c0f1",
+    "moscot_whole_max_abs_replay_error": 1.7916672589990412e-09,
+    "original_b2_sha": "1d6060f7db231900dac81db66a13385e90e5f23a0338d6fb4a3de6272610820b",
+    "previous_region_predictions_sha": "bcb2fab43845fd85dbe0385bfc495d51f4db43844d87a53236fbb83e61185518",
+    "common_order_sha": "36314b39f9f33ddfb79f692817e9a3bc0f48902598e240cab797b14eebc4e40f"
+  }
+}

@@ -1,0 +1,13 @@
+series	min_abs	definition	direction	genes	brain_same_sign	all_5
+main	0.025	at_least_4_of_5	up	13	12	9
+main	0.025	at_least_4_of_5	down	65	52	30
+main	0.05	at_least_4_of_5	up	7	6	4
+main	0.05	at_least_4_of_5	down	34	28	19
+main	0.1	at_least_4_of_5	up	3	3	3
+main	0.1	at_least_4_of_5	down	22	18	15
+serial	0.025	at_least_4_of_5	up	33	33	18
+serial	0.025	at_least_4_of_5	down	30	24	12
+serial	0.05	at_least_4_of_5	up	25	25	13
+serial	0.05	at_least_4_of_5	down	15	14	5
+serial	0.1	at_least_4_of_5	up	11	11	8
+serial	0.1	at_least_4_of_5	down	7	7	1

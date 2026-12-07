@@ -1,0 +1,7 @@
+series	component	max_abs_panel_normalization_difference	rms_difference
+main	shared	0.00023017692442278692	2.4559522171206485e-05
+main	brain_residual	0.00016395402946328685	2.0405965956545574e-05
+main	brain	0.00011598724108763392	1.637447011685099e-05
+serial	shared	0.0	0.0
+serial	brain_residual	0.0	0.0
+serial	brain	0.0	0.0

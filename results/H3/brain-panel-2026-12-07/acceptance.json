@@ -1,0 +1,58 @@
+{
+  "task": "H3, B2 E10.5 to E11.5 coordinated expression and brain residual audit",
+  "new_training_updates": 0,
+  "fixed_H1_sha256": "bc55b6fafee9a12bfe7181b84ab161cb7246868a3e7891a017fd4b18282f7ba5",
+  "timepoints": [
+    "E9.5 origin",
+    "E10.5 prediction 1",
+    "E11.5 prediction 2"
+  ],
+  "series": 2,
+  "unique_scored_genes": 477,
+  "source_unit": "original E9.5 bins for forecasts; stage-specific observed bins with the author region label and positive panel sum for observations",
+  "empirical_reference": [
+    "Cavity",
+    "Heart",
+    "Liver",
+    "Sclerotome",
+    "Head mesenchyme"
+  ],
+  "matched_model_reference": [
+    "Cavity",
+    "Heart",
+    "Liver",
+    "Sclerotome"
+  ],
+  "lower_bin_limit": 30,
+  "coordinated_tissue_minimum": 4,
+  "absolute_effect_threshold": 0.05,
+  "scores": "within-series, ground-truth absolute effect ranked, sign equality; 1e-8 sensitivity; no training or selection on these results",
+  "ids": [
+    "rollout_E9.5_4steps",
+    "rollout_E9.5_4steps"
+  ],
+  "sources_sha256": {
+    "sources.py": "164666ff705710db2c5d7bcbaffe5b6c108d21edbfab7f66c918faabe1e0087e",
+    "compare.py": "5b6f961e25d7eec0d66ab56ed647cabe27031dec78834aed7f2b25c622232ad1",
+    "publish.py": "c9969ff0ed0131f2a6df15483736f1c0cae0c5b10cd8c659b471467967ca5792"
+  },
+  "artifacts_sha256": {
+    "attribution_sensitivity.tsv": "0e0e9a2c1004181f60354cec6261d8b06a57231ed364e59932c7ca41674b0df6",
+    "between_sequences.tsv": "59176849cc42210b925d3143561ac22686f327d643d7bf51ae5c76c6e65b5fa1",
+    "brain_leave_gene_out.tsv": "c6e99f8a49c4f3548b977d4d951f6adec1edd3917dab2a8df14af0af2e497fdb",
+    "component_swaps.tsv": "53eeb2539d1ed6dd803534347e81379bf9227af562680752685a058331b28aa2",
+    "coordinated.tsv": "7ce8db619b3632191ec2cfc6fb10d7e5675dac967dc9ce862eada2dcefc5f465",
+    "coordinated_counts.tsv": "71d8bca3bdce98147e7abe137a4c53b39ab489751286e514fb8cb7d039f7c006",
+    "coordinated_genes.png": "ae3dd100d1fa5e043d8962abcb311316e9b01139d07b12cc4cb8d38683ce28ea",
+    "coordinated_scores.tsv": "fd959788cfc76dda0fd082d84b41e2de544ab94a419fb927a2b16d06d9833771",
+    "gap_attribution.tsv": "6083638a4b5f3b6329fcbab6ef643f66905af46fd0a1a574aed1fd1de3847dd0",
+    "normalization_check.tsv": "adb9f2cdd4fdd8d6c87d9d46ffdc7977e0b7fdbb407affef48d5000efc357fc3",
+    "panel_genes.tsv": "ce62db2bd5bfea0c089f9b5cfc4f6227c33a1a23174bd2b2896e447e3eb4b64f",
+    "README.md": "ac1f4eeca1de7cedad315cad471b21eb54a49ba188d0e360c91da65a969c5a26",
+    "replay.json": "319cd94e2868dc144dd53e4bb99107364d03bd32a15c2b87635ed3d37983a053",
+    "scores.tsv": "f3e1f26b410de37ef6198c9f7d5683d4f9e263513b4ec070d90759546193bac7",
+    "sensitivity.tsv": "30a026366a205435a40a0c5dba1e586f8e5082b1730dfeb0eb2adceb7b33fa5c",
+    "source_coverage.tsv": "5f722ddcd1ce352b5cb62a10b38eb12b78b13612ab1236444b94361c445265ef",
+    "tissue_genes.tsv": "fb59053ef4c7fcdb480b903ecb3c9083a6e047cde1f427df6426762e3e4aa55c"
+  }
+}
