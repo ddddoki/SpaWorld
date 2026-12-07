@@ -1,0 +1,16 @@
+{
+  "h1": "bc55b6fafee9a12bfe7181b84ab161cb7246868a3e7891a017fd4b18282f7ba5",
+  "atera_sections": 6,
+  "atera_cells": 2244229,
+  "mosta_sections": 10,
+  "paired_cervix_centers": 20000,
+  "random_seed": 20261207,
+  "sha256": {
+    "audit.tsv": "74a33cf1fa1b44a50d4373f2a82e78e049c581aee33b15252dd6368f2d6c038b",
+    "group_means.tsv": "52cd9c8a478141e3ddf265963ceb021d9eb62408b58e442988e293ccb9d6bd30",
+    "per_slide.tsv": "d82147a6ce45ca33732818341d8e3adfc82d030bf458698c2a9c4e728a09afc9",
+    "README.md": "08dbf1606c0967007dcbe1089c7a0b59cb2732738ef60622aff5f9b59428f027",
+    "recognition.png": "45bd70592ea59d69498ef98453ac39471df42fea51dd7c469332bffae2c1384f",
+    "resolutions.tsv": "1dee534a6ff866f51d5aa0b0b10eff4347bd6fce39258ad7c105208cd9d58630"
+  }
+}

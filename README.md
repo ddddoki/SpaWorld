@@ -4,6 +4,7 @@
 
 | 任务 | 已验收结果 |
 | --- | --- |
+| [H2 · 跨切片白化与双分支静态评测](results/H2/state-readouts-2026-12-07/README.md) | 六张 Atera、十张 MOSTA 与宫颈同块复用原 H1 和同中心评分，附原读出与 Novae、TERRA 对照。 |
 | [H3 · B2 递推基因程序与四基准读出](results/H3/state-readouts-2026-12-07/README.md) | 原划分 B2 主序列四步相邻 PCC 均为正，另有 61 个独立胚胎的扩展对照。ICB 三折平均 PCC 0.4505，方向准确率 71.3%。附表达、组成、空间评分与逐折结果。 |
 | [H3 · 基线领先台账与 B2 表达分布头](results/H3/distribution-readout-2026-12-07/README.md) | 逐指标核对论文与简单对照。Map、ICB 群体读出和 B2 两个分布头有单项提高，三条序列的完整轨迹分别归档。 |
 | [H3 · B2 四模块修订正式结果](results/H3/b2-cdef-r4-2026-12-07/README.md) | 原两折均完成。四步主序列逐日 PCC Δ50 为 0.542、−0.327、0.190、−0.723，附补充序列和 CPU 复算。 |
