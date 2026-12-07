@@ -1,0 +1,5 @@
+series	stage	author_section	brain_bins	total_bins	fields	identity_check
+main	E10.5	E10.5_E1S1	2816	18408	annotation	full ordered bin identifiers and Brain mask match the author named per-section file
+main	E11.5	E11.5_E1S1	5794	30124	annotation	full ordered bin identifiers and Brain mask match the author named per-section file
+serial	E10.5	E10.5_E2S1	589	8494	annotation|refindedanno	source named per-section file
+serial	E11.5	E11.5_E1S2	6481	30756	annotation	source named per-section file

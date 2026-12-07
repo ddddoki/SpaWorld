@@ -1,0 +1,13 @@
+group	gene	role	measured_all	in_b2_477
+telencephalic_like	Foxg1	required	1	0
+telencephalic_like	Emx1	support	1	0
+telencephalic_like	Emx2	support	1	0
+telencephalic_like	Dlx2	support	1	0
+isthmic_like	En1	required	1	0
+isthmic_like	Pax2	support	1	0
+isthmic_like	Pax5	support	1	0
+isthmic_like	Fgf8	support	1	0
+posterior_Hox_like	Hoxa2	required	1	0
+posterior_Hox_like	Hoxb1	support	1	0
+posterior_Hox_like	Hoxb2	support	1	0
+posterior_Hox_like	Hoxb3	support	1	0

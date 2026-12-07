@@ -1,0 +1,32 @@
+{
+  "E10.5_E1S1.MOSTA.h5ad.json": {
+    "url": "https://ftp.cngb.org/pub/SciRAID/stomics/STDS0000058/stomics/E10.5_E1S1.MOSTA.h5ad",
+    "etag": "\"6881e530-53d04ddf\"",
+    "bytes": 1406160351,
+    "obs_index": "cell_name",
+    "fields": [
+      "annotation",
+      "cell_name"
+    ]
+  },
+  "E11.5_E1S1.MOSTA.h5ad.json": {
+    "url": "https://ftp.cngb.org/pub/SciRAID/stomics/STDS0000058/stomics/E11.5_E1S1.MOSTA.h5ad",
+    "etag": "\"6881e543-6c8bd516\"",
+    "bytes": 1821103382,
+    "obs_index": "cell_name",
+    "fields": [
+      "annotation",
+      "cell_name"
+    ]
+  },
+  "Mouse_brain.h5ad.json": {
+    "url": "https://ftp.cngb.org/pub/SciRAID/stomics/STDS0000058/stomics/Mouse_brain.h5ad",
+    "etag": "\"6881e6a2-3e54b122\"",
+    "bytes": 1045737762,
+    "obs_index": "cell_name",
+    "fields": [
+      "annotation",
+      "cell_name"
+    ]
+  }
+}

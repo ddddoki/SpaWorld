@@ -1,0 +1,9 @@
+series	domain	bins_e105	bins_e115	both_min30	shared_all_four	delta
+main	telencephalic_like	315	1298	1	0	-1.0013565424115587
+main	isthmic_like	446	427	1	1	-1.4449058468692064
+main	posterior_Hox_like	1139	574	1	1	-1.4486752482357539
+main	unresolved	916	3495	1	0	-1.128687688746227
+serial	telencephalic_like	0	1415	0	0	NA
+serial	isthmic_like	91	220	1	1	0.7234892604257871
+serial	posterior_Hox_like	442	528	1	1	0.9873763122668489
+serial	unresolved	56	4318	1	0	0.6281095517683544

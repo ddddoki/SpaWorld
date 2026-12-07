@@ -1,0 +1,26 @@
+[
+  {
+    "url": "https://ftp.cngb.org/pub/SciRAID/stomics/STDS0000058/Bin1_matrix/E10.5_E1S1_GEM_bin1.tsv.gz",
+    "sha256": "8846e4d8c89b1dcccda53a4b17bd3ccea9b0b00098186f9388ae2b70c85fc36f",
+    "etag": "\"6881e430-3b19b2d9\"",
+    "bytes": 991539929
+  },
+  {
+    "url": "https://ftp.cngb.org/pub/SciRAID/stomics/STDS0000058/Bin1_matrix/E10.5_E2S1_GEM_bin1.tsv.gz",
+    "sha256": "8a9f4f06164350301e242309ff2e447caa71eb8224acbf19ab9e87118a8a6199",
+    "etag": "\"6881e444-dab1915\"",
+    "bytes": 229316885
+  },
+  {
+    "url": "https://ftp.cngb.org/pub/SciRAID/stomics/STDS0000058/Bin1_matrix/E11.5_E1S1_GEM_bin1.tsv.gz",
+    "sha256": "870bd69c86c540f4cb5a93d57a2e1a571d74edc7d687f81760b8d69bd9357b6a",
+    "etag": "\"6881e44a-459d5e67\"",
+    "bytes": 1167941223
+  },
+  {
+    "url": "https://ftp.cngb.org/pub/SciRAID/stomics/STDS0000058/Bin1_matrix/E11.5_E1S2_GEM_bin1.tsv.gz",
+    "sha256": "4a5f3452dae5a278cc6f090bd9bdc94ebf25dd4715cf5d41c5a884e4c842edb7",
+    "etag": "\"6881e44c-2cb4ea1e\"",
+    "bytes": 750053918
+  }
+]

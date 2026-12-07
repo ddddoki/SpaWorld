@@ -1,0 +1,49 @@
+author_refined	marker_domain	bins
+Aorta-gonad-mesonephros	telencephalic_like	0
+Aorta-gonad-mesonephros	isthmic_like	0
+Aorta-gonad-mesonephros	posterior_Hox_like	2
+Aorta-gonad-mesonephros	unresolved	0
+Cavity	telencephalic_like	0
+Cavity	isthmic_like	0
+Cavity	posterior_Hox_like	3
+Cavity	unresolved	0
+Ependyma	telencephalic_like	0
+Ependyma	isthmic_like	0
+Ependyma	posterior_Hox_like	4
+Ependyma	unresolved	0
+Hematopoietic system	telencephalic_like	0
+Hematopoietic system	isthmic_like	4
+Hematopoietic system	posterior_Hox_like	13
+Hematopoietic system	unresolved	2
+hindbrain_mantle zone	telencephalic_like	0
+hindbrain_mantle zone	isthmic_like	50
+hindbrain_mantle zone	posterior_Hox_like	96
+hindbrain_mantle zone	unresolved	27
+hindbrain_ventricular zone	telencephalic_like	0
+hindbrain_ventricular zone	isthmic_like	14
+hindbrain_ventricular zone	posterior_Hox_like	152
+hindbrain_ventricular zone	unresolved	11
+mesenchyme	telencephalic_like	0
+mesenchyme	isthmic_like	0
+mesenchyme	posterior_Hox_like	1
+mesenchyme	unresolved	0
+motor neurons	telencephalic_like	0
+motor neurons	isthmic_like	18
+motor neurons	posterior_Hox_like	25
+motor neurons	unresolved	5
+primodium cartilage	telencephalic_like	0
+primodium cartilage	isthmic_like	0
+primodium cartilage	posterior_Hox_like	116
+primodium cartilage	unresolved	7
+spinal cord_mantle zone	telencephalic_like	0
+spinal cord_mantle zone	isthmic_like	3
+spinal cord_mantle zone	posterior_Hox_like	9
+spinal cord_mantle zone	unresolved	1
+spinal cord_ventricular zone	telencephalic_like	0
+spinal cord_ventricular zone	isthmic_like	1
+spinal cord_ventricular zone	posterior_Hox_like	8
+spinal cord_ventricular zone	unresolved	1
+unknown	telencephalic_like	0
+unknown	isthmic_like	1
+unknown	posterior_Hox_like	13
+unknown	unresolved	2

@@ -1,0 +1,13 @@
+series	stage	author_label	bins	mean_cd44	positive
+serial	E10.5	Aorta-gonad-mesonephros	2	0.6354561435005227	0.5
+serial	E10.5	Cavity	3	1.2431569030298348	1.0
+serial	E10.5	Ependyma	4	0.41791473385782724	0.25
+serial	E10.5	Hematopoietic system	19	0.5096800773172137	0.42105263157894735
+serial	E10.5	hindbrain_mantle zone	173	0.39292309001631276	0.5086705202312138
+serial	E10.5	hindbrain_ventricular zone	177	0.4919225984218118	0.519774011299435
+serial	E10.5	mesenchyme	1	0.0	0.0
+serial	E10.5	motor neurons	48	0.42248376343931504	0.5
+serial	E10.5	primodium cartilage	123	0.4625282803179354	0.5284552845528455
+serial	E10.5	spinal cord_mantle zone	13	0.20008777738883893	0.3076923076923077
+serial	E10.5	spinal cord_ventricular zone	10	0.6105136700102697	0.5
+serial	E10.5	unknown	16	0.4900424331842234	0.375
