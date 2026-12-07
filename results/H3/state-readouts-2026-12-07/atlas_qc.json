@@ -1,0 +1,51 @@
+{
+  "accession": "GSE119945",
+  "seed": 20261207,
+  "nuclei": 62464,
+  "embryos": 61,
+  "genes": 486,
+  "embryos_by_age": [
+    15,
+    11,
+    13,
+    10,
+    12
+  ],
+  "age": [
+    9.5,
+    10.5,
+    11.5,
+    12.5,
+    13.5
+  ],
+  "qc": "detected_doublet FALSE and potential_doublet_cluster != TRUE; positive library",
+  "empty_common_panel": 59,
+  "order_log_library_r": 0.9999999999999998,
+  "median_library_ratio": 1.0,
+  "donor_validation_pcc": [
+    [
+      0.9102060993121276,
+      0.8713795403517517,
+      0.9522266360391993,
+      0.8973339546345553
+    ],
+    [
+      0.858158353509992,
+      0.8544981886739766,
+      0.9233399228116598,
+      0.8941859721692159
+    ],
+    [
+      0.8903631549089019,
+      0.8313683294637757,
+      0.9484900173533528,
+      0.8638609588742088
+    ]
+  ],
+  "sha256": {
+    "gene_annotate.csv.gz": "13003c4d21b1a3a2be47ef43c2037d34d18b3480d9da3f3c8618c6913ae4b0d5",
+    "cell_annotate.csv.gz": "fbe7ada80bf3fbd537f6fc291df6dc39fde5eddbc851283b15a2afc6dc2a1ad1",
+    "gene_count.txt.gz": "6a957ce9532a9cfbc36b43192d97ac973d632fee75dbcb7f9a0f646c0842dbd6",
+    "prior.npz": "c242b62a5d6e499091cec405ea4a519e3b3bbbf90264aa2cffa8a14c80e7c89f"
+  }
+}

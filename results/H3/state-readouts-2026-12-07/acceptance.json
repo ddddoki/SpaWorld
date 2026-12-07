@@ -1,0 +1,23 @@
+{
+  "h1": "bc55b6fafee9a12bfe7181b84ab161cb7246868a3e7891a017fd4b18282f7ba5",
+  "outer_folds": 10,
+  "spatial_folds": 9,
+  "development_forecasts": 8,
+  "development_metric_rows": 260,
+  "cases": "development diagnostics on reused outer splits",
+  "archive": "aggregate results; no sample matrices or model weights",
+  "sha256": {
+    "action_audit.tsv": "b52f19f9105e97529887944f45bd885b1c4b9d88ac857c5e903629eaf3c00759",
+    "action_folds.tsv": "3b08736a26c04d5a2074397d5b1704146e8da6c5c37ea2311eb5299fed019aed",
+    "action_scores.tsv": "45fc38bd7aba1e5c4c5955a848aa1e97cbd5fc75a815ab1c74f89d5a1825a53c",
+    "atlas_qc.json": "4bb422917aba37c24864a6f7b087e5f8a9c6ecf834278c35e3e1e77fc77bc79c",
+    "comparison.tsv": "c3912763ebf1a1f3a385738a6dab1ddc601b8214d3db30098f10bc6c297d8db5",
+    "development.tsv": "8b0b2a84369a09bdd08dcac760975978ea3f4e5bc1b797ee1499d2da52b51eac",
+    "development_audit.tsv": "88987a6a5da572e1cb8fcd54c7e0f1e09cb21667aecd6b7bf63e161e7d5e8384",
+    "README.md": "e8701a5897ade4c07b9cf8c76a62c47c29510ac15fd845c506ec7d3eb9502a61",
+    "spatial_audit.tsv": "dc0b0d3d9ce0dcde1f3986e2e97b44f5e82f36ff700c3eb0ecf42ea0fb809f67",
+    "spatial_scores.tsv": "7c0d29264207036e4007051ffc542734d95fade2ef745c0dd900428fcbbf534f",
+    "spatial_units.tsv": "569c1bb7dd9dd27f05ba4177f05c9ab9de0640100f3d17cf897f2877521a78dd",
+    "trajectories.png": "70786ee712a1da516906a3fe543800a0a3f612fd7d6b594571abedecb4162674"
+  }
+}

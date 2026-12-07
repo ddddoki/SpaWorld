@@ -1,0 +1,29 @@
+task	definition	step	metric	value
+B3 ICB	endpoint	1	LR_CoLoc_F1	0.804176013478339
+B3 ICB	endpoint	1	Moran_agreement_component	0.9263300487501142
+B2 hold E11.5	endpoint	1	JSD_target	0.292458271479733
+B2 hold E11.5	endpoint	1	LR_CoLoc_F1	0.7142857142857143
+B2 hold E11.5	endpoint	1	Moran_agreement_component	0.9210277047646317
+B2 rollout	cumulative	1	JSD_target	0.4149442914034428
+B2 rollout	cumulative	1	LR_CoLoc_F1	0.6923076923076923
+B2 rollout	cumulative	1	Moran_agreement_component	0.9114872917832308
+B2 rollout	cumulative	1	rollout_expression_JSD	0.0466367655093759
+B2 rollout	cumulative	2	JSD_target	0.4665783312833347
+B2 rollout	cumulative	2	LR_CoLoc_F1	0.6363636363636364
+B2 rollout	cumulative	2	Moran_agreement_component	0.9278381320514025
+B2 rollout	cumulative	2	rollout_expression_JSD	0.07721950513267553
+B2 rollout	cumulative	3	JSD_target	0.52950179179222
+B2 rollout	cumulative	3	LR_CoLoc_F1	0.6428571428571429
+B2 rollout	cumulative	3	Moran_agreement_component	0.9225369387940129
+B2 rollout	cumulative	3	rollout_expression_JSD	0.11724752854238633
+B2 rollout	cumulative	3	RolloutDiv_T3	0.03530538151650522
+B2 rollout	cumulative	4	JSD_target	0.5550822446862673
+B2 rollout	cumulative	4	LR_CoLoc_F1	0.6666666666666666
+B2 rollout	cumulative	4	Moran_agreement_component	0.9108744239306968
+B2 rollout	cumulative	4	rollout_expression_JSD	0.15090882716346068
+B2 rollout	cumulative	4	RolloutDiv_T4	0.034757353884694926
+B4 liver	equal_donor_groups	1	JSD_target	0.048633467377134025
+B4 liver	equal_donor_groups	1	LR_CoLoc_F1	0.6853660460531099
+B4 liver	equal_donor_groups	1	Moran_agreement_component	0.9235912269868193
+B1 Map	endpoint	1	LR_CoLoc_F1	0.5616666666666666
+B1 Map	endpoint	1	Moran_agreement_component	0.8538677553979008
