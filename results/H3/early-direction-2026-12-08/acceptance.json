@@ -1,0 +1,46 @@
+{
+  "status": "passed",
+  "fold": "rollout_E9.5_4steps",
+  "train_ages": [
+    "E14.5->E15.5",
+    "E15.5->E16.5"
+  ],
+  "evaluation_step": "independent MOSTA series E10.5_E2S1->E11.5_E1S2",
+  "input_bin_counts_at_origin": {
+    "E9.5_E2S1": 5292,
+    "E10.5_E2S1": 8494
+  },
+  "common_panel_genes": 477,
+  "neural_parameter_updates": 0,
+  "original_free_run_archive_commit": "56da170ed47e05fa208482cd534d944eac4147e7",
+  "previous_gene_table_sha256": "8c070103651059c701480f0b7cfe3d3d5687e506c0703293dc6e50a694b025d8",
+  "checks": [
+    "frozen replay of original trajectory and region predictions",
+    "same H1 and training split as previous run",
+    "per-gene observed and free values match archived dual head in all three components",
+    "two starting expression states crossed with two frozen upstream increments",
+    "brain change equals shared plus residual in each condition",
+    "fixed reference-score sensitivity preserves both shared prediction and observed target",
+    "within-interval component algebra and feature contributions agree",
+    "all report links resolve"
+  ],
+  "procedures_sha256": {
+    "restart.py": "96b1ab6e1956c8444b34701a91ed9abaa6e6181c13440a0c12c09a063b22bc97",
+    "diagnose.py": "da08ed0d6b4bc1e7b711c3263a7e67bd575efd1c1ab41f8d94426b996667ce60",
+    "figure.py": "1f82521197988aa66d91f621b86bbb367ba7f9b95247c180d35bfa8faedcc3f5",
+    "accept.py": "3b55a13061208379e78dc95a368c8774bfb9f3df18c7950f8c660c3f4ba5f47b"
+  },
+  "files_sha256": {
+    "components.tsv": "415e664fa987c798f832830d17185ff3d944ce5b19522a7f96d9fc1a71da5f81",
+    "directions.pdf": "b3f7fa03cf1d2a8b451b8e55a9bc1ce6f70c75dcfcfa285c727d26a5d73a9aa7",
+    "directions.png": "13a1b5c077177b0117263a7f9834a4f502c69196079a70893de0f5c0b8409d0f",
+    "feature_terms.tsv": "c54c3cfbb64510fa2a260544d0541902c8a6c8efbe380a3d3da632785b6f3448",
+    "head_limits.tsv": "096bd8f3c680adbe31a887cd2cb35d1193ee60912b171e730a10973848a2143f",
+    "late_directions.tsv": "5f01afbed2196df6f6dacbf75b13a1d9a6c8aed02732cd57b0c72ad76dab10f8",
+    "predictions.tsv": "c2b2e19197b7802577dacafd2beb89fdf72242b51b057f36b7c4e37ef29a63d4",
+    "README.md": "e3a79adeb5e0b58b031ccaeb7e27d1d0c76cd1c9f844b1697a81a69d78dcd37f",
+    "reference_sensitivity.tsv": "f7337d6e6b8b2d07e2b91c6e847e438a7293457629e5c6035e7289b79d993dc7",
+    "replay.json": "51a2f2be09061930226b0362ffb6ad0b8ebfc04bef07013e9679f1d711a11e13",
+    "reset_contrast.tsv": "ae857355d977b5d46e8c27efebadb0b977485728a0913fdbb3146037cf81943d"
+  }
+}

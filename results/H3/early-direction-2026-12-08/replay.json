@@ -1,0 +1,20 @@
+{
+  "neural_origin_max_error": 0.0,
+  "calibration_origin_max_error": 2.220446049250313e-16,
+  "regional_origin_max_error": 2.220446049250313e-16,
+  "origins": [
+    "E9.5_E2S1",
+    "E10.5_E2S1"
+  ],
+  "updates": 0,
+  "neural_weights": "0026dd1f8ab327d715f00e0d9261bc48a0bcdeb79474325a998bb230617c93ba",
+  "head": "7efd1eed6dfa8a0388ce78a7487faec58039f733fd24e354922c3caff2b5088a",
+  "h1": "bc55b6fafee9a12bfe7181b84ab161cb7246868a3e7891a017fd4b18282f7ba5",
+  "train_sha": "2941effacbac696eba62e275ab2f563b22e3a9ff3b4753c30847f416ce0ada3f",
+  "original_regional": "5bffc5bccc943dabccd684e0af9d9f7e9366ca3d0fc1495204ce680b68501fa1",
+  "reference_sha": "4f1676821f5c4769cb4e1e35bf0c6f8ac913e344a0deb875c0c1a93f6f5f946c",
+  "reference_program_code": "8e7b6fa1917529fca37bc643fa503c3dfb500e485b72e8b263c865d275113f23",
+  "calibrated_trajectory_sha": "703f06577b2ad065e7aaa4322d41c89c14d073b0b6f254e962b360cdf487357f",
+  "real_restart_sha": "754d0b0495ab7acb18e39c601d3e68abe683e7b96887a707d3ab7626a76a7d28",
+  "late_sha": "1b85314167458a5b3c65577969763d768f4d2768c680b8b2fedf134c8c7b8a7a"
+}
