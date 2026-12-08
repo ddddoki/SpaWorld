@@ -1,0 +1,46 @@
+{
+  "fold": "rollout_E9.5_4steps",
+  "split": {
+    "train": "2941effacbac696eba62e275ab2f563b22e3a9ff3b4753c30847f416ce0ada3f",
+    "test": "f619c2703a720fc737d92357fcb6a5dd24c4ad19aa3f1934a69bc7a1041db7df"
+  },
+  "original_h1": "bc55b6fafee9a12bfe7181b84ab161cb7246868a3e7891a017fd4b18282f7ba5",
+  "original_b2_c": "0026dd1f8ab327d715f00e0d9261bc48a0bcdeb79474325a998bb230617c93ba",
+  "reference": [
+    "Cavity",
+    "Heart",
+    "Liver"
+  ],
+  "training": [
+    "E14.5",
+    "E15.5",
+    "E16.5"
+  ],
+  "weight_sha": "a6acbc324ad7cd4aab17b717a1429fb47678d436da428cb670d1a243163730d6",
+  "implementation": "842d0a612ab0352ea7dca8773617ca202b1661ed8a16024a6207fca467299ee7",
+  "previous_advance": "bcbe62de6956d4c1b63826d7b33d346c7bbbab2dc3ecbda075130ad017fdff78",
+  "training_inputs": "680c28b8543816a408fc327997b8384012b9448c5faadaf678eb9bd82e2c5337",
+  "late_predicted": "525e537cbc64f5268bdbbe8ff19512260ea75d42023b4f3ca1d3b60a545852f3",
+  "loss_interval_weights": [
+    0.5,
+    0.5
+  ],
+  "second_observed_predicted_weights": [
+    0.5,
+    0.5
+  ],
+  "updates_per_head": 240,
+  "seed": 20261208,
+  "forecast": {
+    "main": {
+      "forecast_sha": "7b06a1c25958346e3038ff59283d90cc8d765e56ca04c4c58c86286556fba3d4",
+      "previous_forecast_sha": "9a21d2b72a6b1ead7b70893e899143588a6a6cb330e9458870064f05307f2441",
+      "heart_max_diff": 0.0
+    },
+    "serial": {
+      "forecast_sha": "a4a5f82b286c67048d965e87c7e920e9641652d40263e870f22ba9f12dfbda3d",
+      "previous_forecast_sha": "5bffc5bccc943dabccd684e0af9d9f7e9366ca3d0fc1495204ce680b68501fa1",
+      "heart_max_diff": 0.0
+    }
+  }
+}

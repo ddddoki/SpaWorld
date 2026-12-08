@@ -1,0 +1,83 @@
+{
+  "status": "passed",
+  "fold": "rollout_E9.5_4steps",
+  "neural_backbone_updates": 0,
+  "readout_updates_per_head": 240,
+  "same_initial_levels_and_heart_all_five_timepoints": true,
+  "previous_values_checked": 540,
+  "previous_values_max_abs_difference": 6.661338147750939e-16,
+  "score_rows": 504,
+  "missing": [
+    {
+      "series": "main",
+      "step": 3,
+      "reference": 4,
+      "component": "shared",
+      "reason": "missing observed tissue at one or both ages"
+    },
+    {
+      "series": "main",
+      "step": 3,
+      "reference": 4,
+      "component": "brain_residual",
+      "reason": "missing observed tissue at one or both ages"
+    },
+    {
+      "series": "main",
+      "step": 4,
+      "reference": 4,
+      "component": "shared",
+      "reason": "missing observed tissue at one or both ages"
+    },
+    {
+      "series": "main",
+      "step": 4,
+      "reference": 4,
+      "component": "brain_residual",
+      "reason": "missing observed tissue at one or both ages"
+    },
+    {
+      "series": "serial",
+      "step": 3,
+      "reference": 4,
+      "component": "shared",
+      "reason": "missing observed tissue at one or both ages"
+    },
+    {
+      "series": "serial",
+      "step": 3,
+      "reference": 4,
+      "component": "brain_residual",
+      "reason": "missing observed tissue at one or both ages"
+    },
+    {
+      "series": "serial",
+      "step": 4,
+      "reference": 4,
+      "component": "shared",
+      "reason": "missing observed tissue at one or both ages"
+    },
+    {
+      "series": "serial",
+      "step": 4,
+      "reference": 4,
+      "component": "brain_residual",
+      "reason": "missing observed tissue at one or both ages"
+    }
+  ],
+  "original_four_organ_and_matched_three_organ_views": true,
+  "forecast_checkpoint_sealed_before_reading_evaluation_endpoints": true,
+  "files_sha256": {
+    "bounds.tsv": "bd17ed33946453c576d74945e31bca27cdc2d61ebf423f010339bc66f8469e98",
+    "coverage.tsv": "42ec8edfe866b3c047524bdfe335d99604a91f181091a74cbc996150115ab73b",
+    "evaluation.json": "4edfebdd526fad8857eb82c4cb3745fae647ed968c83efdc580f03972ad215f3",
+    "fit.tsv": "15a6f7ba4ea8eabc7124a9953b4794826e48f70d5ffbce3a92ebfa02af995707",
+    "genes.tsv": "dedfa69b16d2dd3b17c1cfa48fcc41ad62bcb96af8db56f0aa779e0ab139dc25",
+    "preparation.json": "b476cbaac4e9635490b15e1ee6f768dd6ee37bf75257109065b9d0d7141b42ef",
+    "README.md": "15a7007e7c5664fe7a06f86bc110e0038fbb38287803ed8c5da070ecf99a6a7b",
+    "rollout.pdf": "5ea9b91a2223858dd0a8880a00b0ea420c47dc020ef67466e81af9d0c07e2b49",
+    "rollout.png": "ad16c6cff6a514579c8c0541c3f608cb5428f2d5c98ba47b75f989414a84c655",
+    "scores.tsv": "a09be02eecb4c8ee2ccd516f3108a011949added88a6df8641aa77eb3020212e",
+    "seal.json": "5132df0ec74d6c14b2de32b0b6b363bc07597b6980fd7b1180ea76583ebf3d20"
+  }
+}

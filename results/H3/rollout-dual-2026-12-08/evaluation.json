@@ -1,0 +1,75 @@
+{
+  "replay": {
+    "main": {
+      "moscot_sha": "cc5b0e623bf76725931e033748e05c8212c963ceee9456ecd6938201de34c0f1",
+      "moscot_source_sha": "a75a4bb4f78512826c4db94bae84a9ac7c8adfa2bf95578c2969b78ac964405d",
+      "moscot_four_step_replay_max_abs": 5.65226017934517e-08,
+      "observed_and_moscot_first_three_match_archive": true
+    },
+    "serial": {
+      "moscot_sha": "cc5b0e623bf76725931e033748e05c8212c963ceee9456ecd6938201de34c0f1",
+      "moscot_source_sha": "a6e41df5d5131a3cd5d0b14042e8cff58ef8a65a378916b3afabdc1d65122047",
+      "moscot_four_step_replay_max_abs": 1.791668147177461e-09,
+      "observed_and_moscot_first_three_match_archive": true
+    }
+  },
+  "unscorable": [
+    {
+      "series": "main",
+      "step": 3,
+      "reference": 4,
+      "component": "shared",
+      "reason": "missing observed tissue at one or both ages"
+    },
+    {
+      "series": "main",
+      "step": 3,
+      "reference": 4,
+      "component": "brain_residual",
+      "reason": "missing observed tissue at one or both ages"
+    },
+    {
+      "series": "main",
+      "step": 4,
+      "reference": 4,
+      "component": "shared",
+      "reason": "missing observed tissue at one or both ages"
+    },
+    {
+      "series": "main",
+      "step": 4,
+      "reference": 4,
+      "component": "brain_residual",
+      "reason": "missing observed tissue at one or both ages"
+    },
+    {
+      "series": "serial",
+      "step": 3,
+      "reference": 4,
+      "component": "shared",
+      "reason": "missing observed tissue at one or both ages"
+    },
+    {
+      "series": "serial",
+      "step": 3,
+      "reference": 4,
+      "component": "brain_residual",
+      "reason": "missing observed tissue at one or both ages"
+    },
+    {
+      "series": "serial",
+      "step": 4,
+      "reference": 4,
+      "component": "shared",
+      "reason": "missing observed tissue at one or both ages"
+    },
+    {
+      "series": "serial",
+      "step": 4,
+      "reference": 4,
+      "component": "brain_residual",
+      "reason": "missing observed tissue at one or both ages"
+    }
+  ],
+  "implementation": "d1cbf463b44fba21c0ffc032e5cf1e1aa0a41281a6ff0b02c813c5a311a7db8c"
+}

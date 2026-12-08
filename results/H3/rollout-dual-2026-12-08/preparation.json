@@ -1,0 +1,17 @@
+{
+  "training_sha": "2941effacbac696eba62e275ab2f563b22e3a9ff3b4753c30847f416ce0ada3f",
+  "h1": "bc55b6fafee9a12bfe7181b84ab161cb7246868a3e7891a017fd4b18282f7ba5",
+  "frozen_c": "0026dd1f8ab327d715f00e0d9261bc48a0bcdeb79474325a998bb230617c93ba",
+  "late_labels_sha": "1b85314167458a5b3c65577969763d768f4d2768c680b8b2fedf134c8c7b8a7a",
+  "data_sha": "680c28b8543816a408fc327997b8384012b9448c5faadaf678eb9bd82e2c5337",
+  "stages": [
+    "E14.5",
+    "E15.5",
+    "E16.5"
+  ],
+  "origin_bins": [
+    102519,
+    113350
+  ],
+  "code_sha": "8137b9d5443e814ad79cbc45a443c153a59aa9dc2609c82d7f959bf5bf697239"
+}
