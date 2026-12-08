@@ -1,0 +1,68 @@
+{
+  "fold": "rollout_E9.5_4steps",
+  "split": {
+    "train": "2941effacbac696eba62e275ab2f563b22e3a9ff3b4753c30847f416ce0ada3f",
+    "test": "f619c2703a720fc737d92357fcb6a5dd24c4ad19aa3f1934a69bc7a1041db7df"
+  },
+  "h1": "bc55b6fafee9a12bfe7181b84ab161cb7246868a3e7891a017fd4b18282f7ba5",
+  "b2_c": "0026dd1f8ab327d715f00e0d9261bc48a0bcdeb79474325a998bb230617c93ba",
+  "training": [
+    "E14.5",
+    "E15.5",
+    "E16.5"
+  ],
+  "training_inputs": "680c28b8543816a408fc327997b8384012b9448c5faadaf678eb9bd82e2c5337",
+  "old_loss": true,
+  "self_predicted_state": true,
+  "rollout_reference": [
+    "Cavity",
+    "Heart",
+    "Liver",
+    "Sclerotome"
+  ],
+  "training_reference": [
+    "Cavity",
+    "Heart",
+    "Liver"
+  ],
+  "updates_per_head": 240,
+  "readouts": 2,
+  "initialization": "original zero trainable parameters",
+  "optimizer": "Adam",
+  "learning_rate": 0.04,
+  "seed": 20261208,
+  "feature_only": "4 * asinh(z/4); original per-gene physical output scale",
+  "scale_only": "clip(z, -3, 3); pooled physical output scale",
+  "loss_normalization": "original training per-gene RMS for both arms",
+  "files": {
+    "feature_only-weights.npz": "e57d8d4c7ba61b8295f9cd3a597f65208c90666a4ae9af58971c106cf8ee3744",
+    "feature_only-main.npz": "47f7d6c58aba4f9667894ce77e3e3e366a08876abda7d5a33ca3361661d0250f",
+    "feature_only-serial.npz": "3304763951f08f353731e3d72802e398dbe9536cba5225dbd7a4b9291ebbbf78",
+    "scale_only-weights.npz": "b318a8b962d3457d164bf207363b840c3be7fae1a8e67fbec612c5e3f56caa07",
+    "scale_only-main.npz": "ff61bddf01770e9b9eda4ee0cac626f65a547cd89721d8b474a748624611003e",
+    "scale_only-serial.npz": "b1367d7f3a11f011e71748c43d1cfbfcddf76f1adafbfad3a161a7e8865cc828"
+  },
+  "heart_max_error": {
+    "feature_only_main": 0.0,
+    "feature_only_serial": 0.0,
+    "scale_only_main": 0.0,
+    "scale_only_serial": 0.0
+  },
+  "corner_checks": {
+    "original_init_self_state_shared_0": 0.0,
+    "original_init_self_state_brain_residual_0": 0.0,
+    "original_init_self_state_shared_240": 0.0,
+    "original_init_self_state_brain_residual_240": 0.0,
+    "original_init_self_state_main_trajectory": 0.0,
+    "original_init_self_state_serial_trajectory": 0.0,
+    "state_amplitude_shared_0": 0.0,
+    "state_amplitude_brain_residual_0": 0.0,
+    "state_amplitude_shared_240": 0.0,
+    "state_amplitude_brain_residual_240": 0.0,
+    "state_amplitude_main_trajectory": 0.0,
+    "state_amplitude_serial_trajectory": 0.0
+  },
+  "prior_pair_seal": "5bae56ee0d3a472423088306f4e85fe33f553789646310e44f26c6d7afcbbe79",
+  "prior_single_seal": "9ed125bc2564ed85657a647bc437fe0f296c50339cebcad3741f2cca7055f9e9",
+  "code_sha": "3cd3ffe1e313458e2f7f8cb0b85613e304fdbd6d905576dfeeb9ea259590c269"
+}
