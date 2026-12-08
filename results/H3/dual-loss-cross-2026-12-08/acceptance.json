@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "same_training_fold": true,
+  "trained_arms": 2,
+  "heads_per_arm": 2,
+  "updates_per_head_per_arm": 240,
+  "matched_initialization": true,
+  "verified_all_heart_trajectories": true,
+  "historical_loss_max_error": 3.3306690738754696e-16,
+  "historical_metric_max_error": 0.0,
+  "interaction_identities_asserted": true,
+  "sha256": {
+    "contrasts.tsv": "3334482c3ff0260909cfe84b3b0e287f0606c73633fb6168d7c695e1a1857a93",
+    "crossed_losses.pdf": "95efbe1e5072006d493dbdba6b1b7cbb1585d8456c1ee849531e21909009e4b3",
+    "crossed_losses.png": "c3fe9b758eb9cc4e7ab88ffcd861a7d31c12405c56e5e4c2c19bc7feb31e7773",
+    "directions.tsv": "323cd6643548d14052a93990e19e50370b1d97dad6b55c62b9670b1ffae9bc02",
+    "focus_genes.tsv": "c76afa70f029f2a674f282278d165d37824cf14d4f7a21a78132dc7adacbb32c",
+    "README.md": "ce1dedb4bf3dfd54209412743eb160265bb1481abb63c1fb283c59beb8771091",
+    "scores.tsv": "32f17217e09221bc282b2d21ee72fb23ac55dfc0028bd2efa31f77ef5b1137ec",
+    "seal.json": "585cc3f1053badc182ea0e876c0f14fcb340d00b69291116c51abda063b7c0d2",
+    "training.tsv": "d26e5a4057c808bd913042128ad122f30cb4af9f17d067c7dc33087a6eb7014a",
+    "validation.json": "da3817bd520cd3ce8eddbe44bdfc8bb8aae6c9abf594693446bffc0498e5d8c3"
+  }
+}

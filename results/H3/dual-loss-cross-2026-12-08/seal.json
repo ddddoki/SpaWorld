@@ -1,0 +1,88 @@
+{
+  "fold": "rollout_E9.5_4steps",
+  "split": {
+    "train": "2941effacbac696eba62e275ab2f563b22e3a9ff3b4753c30847f416ce0ada3f",
+    "test": "f619c2703a720fc737d92357fcb6a5dd24c4ad19aa3f1934a69bc7a1041db7df"
+  },
+  "h1": "bc55b6fafee9a12bfe7181b84ab161cb7246868a3e7891a017fd4b18282f7ba5",
+  "b2_c": "0026dd1f8ab327d715f00e0d9261bc48a0bcdeb79474325a998bb230617c93ba",
+  "old_head": "7efd1eed6dfa8a0388ce78a7487faec58039f733fd24e354922c3caff2b5088a",
+  "joint_head": "a6acbc324ad7cd4aab17b717a1429fb47678d436da428cb670d1a243163730d6",
+  "training": [
+    "E14.5",
+    "E15.5",
+    "E16.5"
+  ],
+  "training_inputs": "680c28b8543816a408fc327997b8384012b9448c5faadaf678eb9bd82e2c5337",
+  "original_forecasts": {
+    "main": {
+      "source_predictions": "8922c571f6886270dbf39304fe9accfebf86d2d88e88882e958258fbadd6ca78",
+      "b2": "c88bade04ca92c3cd33fd5aff6f4e389ab7d830ee27aa8d1df07b3cccd6988c9",
+      "forecast": "9a21d2b72a6b1ead7b70893e899143588a6a6cb330e9458870064f05307f2441",
+      "heart_max_difference": 0.0
+    },
+    "serial": {
+      "source_predictions": "bcb2fab43845fd85dbe0385bfc495d51f4db43844d87a53236fbb83e61185518",
+      "b2": "1d6060f7db231900dac81db66a13385e90e5f23a0338d6fb4a3de6272610820b",
+      "forecast": "5bffc5bccc943dabccd684e0af9d9f7e9366ca3d0fc1495204ce680b68501fa1",
+      "heart_max_difference": 0.0
+    }
+  },
+  "joint_forecasts": {
+    "main": {
+      "forecast_sha": "7b06a1c25958346e3038ff59283d90cc8d765e56ca04c4c58c86286556fba3d4",
+      "previous_forecast_sha": "9a21d2b72a6b1ead7b70893e899143588a6a6cb330e9458870064f05307f2441",
+      "heart_max_diff": 0.0
+    },
+    "serial": {
+      "forecast_sha": "a4a5f82b286c67048d965e87c7e920e9641652d40263e870f22ba9f12dfbda3d",
+      "previous_forecast_sha": "5bffc5bccc943dabccd684e0af9d9f7e9366ca3d0fc1495204ce680b68501fa1",
+      "heart_max_diff": 0.0
+    }
+  },
+  "seed": 20261208,
+  "updates_per_head": 240,
+  "learning_rate": 0.04,
+  "initialization": "original zero trainable parameters",
+  "training_arms": {
+    "loss_only": [
+      false,
+      true
+    ],
+    "three_old_loss": [
+      true,
+      false
+    ]
+  },
+  "settings_order": [
+    "all_three_changes",
+    "joint_loss"
+  ],
+  "physical_scale": "pooled with three changes; otherwise original per-gene scale",
+  "loss_units": "pooled with joint loss; otherwise original per-gene scale",
+  "corner_loss_errors": {
+    "original_0_shared": 1.1102230246251565e-16,
+    "original_0_brain_residual": 0.0,
+    "original_240_shared": 3.3306690738754696e-16,
+    "original_240_brain_residual": 1.1102230246251565e-16,
+    "joint_0_shared": 1.1102230246251565e-16,
+    "joint_0_brain_residual": 0.0,
+    "joint_240_shared": 5.551115123125783e-17,
+    "joint_240_brain_residual": 5.551115123125783e-17
+  },
+  "heart_max_abs": {
+    "loss_only_main": 0.0,
+    "loss_only_serial": 0.0,
+    "three_old_loss_main": 0.0,
+    "three_old_loss_serial": 0.0
+  },
+  "files": {
+    "loss_only-weights.npz": "89f21e963fa0ca2eff1352c090bfc70867d068c263b1051c1b4e7134d8250f03",
+    "loss_only-main.npz": "698a0a8bbc197b439e1e014b6844a4351c0ea08af1883d4bb859ebf912c2a3be",
+    "loss_only-serial.npz": "b06dd06f5e66f4ddc4322e0c7e75f484d5aa602aedef28e5410a220639ee901c",
+    "three_old_loss-weights.npz": "d8a69a57174f694fde9a685d72dc9424c0b63233fbfbcc1ca3a0a7dae7f8e3bc",
+    "three_old_loss-main.npz": "5e65f41d8a58f272601e007806c620b1660439ee8f696901bae284c9aa4641d5",
+    "three_old_loss-serial.npz": "1876d65527ab48377dbdee464586d545510ce59ef0d3f95f08241ddfe0e20d9a"
+  },
+  "code_sha": "bc5af5e562ddda34b0a36b515844d4785dd82e32cb51e90bd3738529f8d4a1d2"
+}
