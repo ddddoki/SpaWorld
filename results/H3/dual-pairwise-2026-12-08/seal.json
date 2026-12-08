@@ -1,0 +1,71 @@
+{
+  "fold": "rollout_E9.5_4steps",
+  "split": {
+    "train": "2941effacbac696eba62e275ab2f563b22e3a9ff3b4753c30847f416ce0ada3f",
+    "test": "f619c2703a720fc737d92357fcb6a5dd24c4ad19aa3f1934a69bc7a1041db7df"
+  },
+  "training": [
+    "E14.5",
+    "E15.5",
+    "E16.5"
+  ],
+  "h1": "bc55b6fafee9a12bfe7181b84ab161cb7246868a3e7891a017fd4b18282f7ba5",
+  "b2_c": "0026dd1f8ab327d715f00e0d9261bc48a0bcdeb79474325a998bb230617c93ba",
+  "training_inputs": "680c28b8543816a408fc327997b8384012b9448c5faadaf678eb9bd82e2c5337",
+  "loss": "original raw-head objective and original loss units",
+  "readouts_per_arm": 2,
+  "updates_per_head": 240,
+  "learning_rate": 0.04,
+  "seed": 20261208,
+  "initialization": "original zero trainable parameters",
+  "pair_settings": {
+    "ref_state": [
+      "self_state",
+      true,
+      false
+    ],
+    "ref_amplitude": [
+      "amplitude",
+      true,
+      true
+    ],
+    "state_amplitude": [
+      "self_and_amplitude",
+      false,
+      true
+    ]
+  },
+  "files": {
+    "ref_state-weights.npz": "98f66016e347caa785a0c33664437dc55a6f0427263da1c8cdbd0628b86fa95f",
+    "ref_state-main.npz": "68ed627caa7c2c27d4aa53f5a6ea233cbfbbd9885a47ae7aa47a93968b79601c",
+    "ref_state-serial.npz": "bb87486d7d6ab98e1efaa196d570bccaf524fb31c4d331a7a6533078ddb566f3",
+    "ref_amplitude-weights.npz": "afaebdbe126d7c69571bbf47a72b19c8c19aeb832914cf1f348b1c7c23124765",
+    "ref_amplitude-main.npz": "e53d024a9fc67eeb035059c925b9127b0a9ae830cdd86873a42515048f8dad44",
+    "ref_amplitude-serial.npz": "2b6b85905c2b6899296009dfe11328cde0288b97bafd285d3cdc7f76af558a12",
+    "state_amplitude-weights.npz": "d8a69a57174f694fde9a685d72dc9424c0b63233fbfbcc1ca3a0a7dae7f8e3bc",
+    "state_amplitude-main.npz": "04a7a4e2d726ba823d7568af115b33e682cd7b74f18ccd5459cda1a53075a9ac",
+    "state_amplitude-serial.npz": "f5186c28e10897290c3dff243013eec2dbb0668f091817b95473d03ba1656796"
+  },
+  "previous_single_seal_sha": "9ed125bc2564ed85657a647bc437fe0f296c50339cebcad3741f2cca7055f9e9",
+  "previous_cross_seal_sha": "585cc3f1053badc182ea0e876c0f14fcb340d00b69291116c51abda063b7c0d2",
+  "max_abs_heart_differences": {
+    "ref_state_main": 0.0,
+    "ref_state_serial": 0.0,
+    "ref_amplitude_main": 0.0,
+    "ref_amplitude_serial": 0.0,
+    "state_amplitude_main": 0.0,
+    "state_amplitude_serial": 0.0
+  },
+  "replays": {
+    "ref_state_weight_error": 0.0,
+    "ref_state_main_counterpart_error": 0.0,
+    "ref_state_serial_counterpart_error": 0.0,
+    "ref_amplitude_weight_error": 0.0,
+    "ref_amplitude_main_counterpart_error": 0.0,
+    "ref_amplitude_serial_counterpart_error": 0.0,
+    "state_amplitude_weight_error": 0.0,
+    "state_amplitude_main_counterpart_error": 0.0,
+    "state_amplitude_serial_counterpart_error": 0.0
+  },
+  "code_sha": "c1f1571464f59304e73a10ea754b32371cd569df999241d03cd84ec9a0f2cd43"
+}

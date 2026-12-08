@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "three_pairs_trained": true,
+  "old_loss_for_all_eight_configurations": true,
+  "matched_updates_per_head": 240,
+  "source_only_four_step_forecast": true,
+  "identical_heart_outputs": true,
+  "reconciled_historical_values": 3780,
+  "max_historical_error": 0.0,
+  "three_way_factorial_identity_checked": true,
+  "files_sha256": {
+    "directions.tsv": "616469203647b0994a17f5a54bf3b5a479b8286fb40dca95a3cc55c62b297cf4",
+    "focus_genes.tsv": "9ac2dbee1343175926c399d3d13a524391faa351020a64f2a7887a612a016051",
+    "interactions.tsv": "fac0729ad0d70e5513d372bd61f3d842436a63d58e67784ef4307b27fa9dbf04",
+    "pair_scores.pdf": "3f1e3a12bfac0a6e9e74c5668a3129377921a4706486ee3d799d2b172ecbd833",
+    "pair_scores.png": "7ae21a80db3a05933e9d37d2b97dc3412d3c12244daab40e84952b415656e406",
+    "README.md": "c54e2b26c057e6939187d16b31f0cb11dcc4f83442bff87ab6c7aeb176d61682",
+    "scores.tsv": "e48301574abef564d4e723d66ed324e271e252ae71ee9977de43c890bb5f05ae",
+    "seal.json": "5bae56ee0d3a472423088306f4e85fe33f553789646310e44f26c6d7afcbbe79",
+    "training.tsv": "39e957cf85f490954ef6ef69d50b604b5cfe130412a13a4346199631194a4d21",
+    "validation.json": "00ff58fc71fe734699fb321b7dc7a103d7975759183f1479fe9ae3f08ad2d701"
+  }
+}
