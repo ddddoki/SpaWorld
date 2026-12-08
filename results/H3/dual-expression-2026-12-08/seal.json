@@ -1,0 +1,46 @@
+{
+  "h1": "bc55b6fafee9a12bfe7181b84ab161cb7246868a3e7891a017fd4b18282f7ba5",
+  "fold": "rollout_E9.5_4steps",
+  "split": {
+    "train": "2941effacbac696eba62e275ab2f563b22e3a9ff3b4753c30847f416ce0ada3f",
+    "test": "f619c2703a720fc737d92357fcb6a5dd24c4ad19aa3f1934a69bc7a1041db7df"
+  },
+  "training": [
+    {
+      "source": "E14.5",
+      "target": "E15.5",
+      "reference": [
+        "Cavity",
+        "Heart",
+        "Liver"
+      ]
+    },
+    {
+      "source": "E15.5",
+      "target": "E16.5",
+      "reference": [
+        "Cavity",
+        "Heart",
+        "Liver"
+      ]
+    }
+  ],
+  "seed": 20261208,
+  "genes": 477,
+  "head_sha": "7efd1eed6dfa8a0388ce78a7487faec58039f733fd24e354922c3caff2b5088a",
+  "implementation": "bcbe62de6956d4c1b63826d7b33d346c7bbbab2dc3ecbda075130ad017fdff78",
+  "inputs": {
+    "main": {
+      "source_predictions": "8922c571f6886270dbf39304fe9accfebf86d2d88e88882e958258fbadd6ca78",
+      "b2": "c88bade04ca92c3cd33fd5aff6f4e389ab7d830ee27aa8d1df07b3cccd6988c9",
+      "forecast": "9a21d2b72a6b1ead7b70893e899143588a6a6cb330e9458870064f05307f2441",
+      "heart_max_difference": 0.0
+    },
+    "serial": {
+      "source_predictions": "bcb2fab43845fd85dbe0385bfc495d51f4db43844d87a53236fbb83e61185518",
+      "b2": "1d6060f7db231900dac81db66a13385e90e5f23a0338d6fb4a3de6272610820b",
+      "forecast": "5bffc5bccc943dabccd684e0af9d9f7e9366ca3d0fc1495204ce680b68501fa1",
+      "heart_max_difference": 0.0
+    }
+  }
+}

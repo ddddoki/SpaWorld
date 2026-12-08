@@ -1,0 +1,38 @@
+{
+  "fold": "rollout_E9.5_4steps",
+  "heads_trained": 2,
+  "updates_per_head": 240,
+  "one_fit_for_both_series": true,
+  "frozen_h1": "bc55b6fafee9a12bfe7181b84ab161cb7246868a3e7891a017fd4b18282f7ba5",
+  "genes": 477,
+  "source_no_future_expression": true,
+  "seal_checked": true,
+  "old_scores_reproduced_including_Cd44_removal": true,
+  "second_step_heart_max_abs_diff": 0,
+  "checkpoint_sha": "7efd1eed6dfa8a0388ce78a7487faec58039f733fd24e354922c3caff2b5088a",
+  "score_rows": 176,
+  "gene_rows": 3816,
+  "limitations": [
+    "two late-day training intervals",
+    "no Sclerotome label in training",
+    "held-out early series previously inspected during development"
+  ],
+  "code": {
+    "evaluate.py": "d8981285701e9f89d682360391acd31d2083da42ac56d73c8cf3cc536643de79",
+    "figure.py": "2573a32bcd3271bca0a4f64b4c79b06b1c7f3406ec3f18226979cdea90eff9d4",
+    "release.py": "4d509144b084e988215005c96e7ee45fb2445315745df5847a0057b7e10e8a1c",
+    "train.py": "bcbe62de6956d4c1b63826d7b33d346c7bbbab2dc3ecbda075130ad017fdff78"
+  },
+  "previous_scores": "f3e1f26b410de37ef6198c9f7d5683d4f9e263513b4ec070d90759546193bac7",
+  "artifacts": {
+    "bounds.tsv": "87534fbe31def58ac992f6b7ae47550bbe5065f2d4f7ed252502e28ede0f29a1",
+    "fit.tsv": "3321e6d780c28574f8707825753611d7a736d31c909cb48964e4217af333959a",
+    "genes.tsv": "8c070103651059c701480f0b7cfe3d3d5687e506c0703293dc6e50a694b025d8",
+    "README.md": "3964a2bddca7d2ef875b8ee760c7354d307385389e6d7c9d12abaf5d2dd86195",
+    "scores.tsv": "9cce76d3aa4ced61df0263392cde0604c709ba5b2cea4d7fa42d8ba5f3ff6200",
+    "seal.json": "b444f7fbd25d04447a18e0e20aec678ae91bba0b15511571a94eadcfa6aa14f9",
+    "second_step.pdf": "2cf80ba7a334a4bbb39208b035d6f5fcefdd260520b5d71db22c844ad237cb20",
+    "second_step.png": "c0aeec126acefb623565567bf60d993c8cc5445c1e01907a421b7f828db2803c",
+    "training_coverage.tsv": "00b55540df571e82ae05f9f9dd97996563f48520801ac9005736ce54d0fc36ef"
+  }
+}
