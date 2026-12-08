@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "new_arms": [
+    "p10",
+    "p25"
+  ],
+  "updates_per_head": 240,
+  "shared_panel": 477,
+  "reconciled_control_scores": 1890,
+  "max_control_score_error": 0.0,
+  "controls_replayed_exactly": true,
+  "frozen_heart_verified": true,
+  "primary_target_passed_by": [
+    "state"
+  ],
+  "new_arms_passing_all": [],
+  "files_sha256": {
+    "criteria.tsv": "ce6f802c7936ba944dad9a1b53cdc5e9a7d590630381c3ff1f7517708c21de1e",
+    "directions.tsv": "85523293a6fa274b9319d50c6b8403e93b2a654b28599dbea18ee34d2e1118a0",
+    "focus_genes.tsv": "09ec8d9481031885390356b14b46742ccb0f5d0b4126bf67a18916df5db82c98",
+    "README.md": "101f9118bd8954fe9e186568cb835f10b99b5ba7eb4260ca6a83fde57c1c5259",
+    "scale_weights.pdf": "4f632b4150b7063e4dbe02feb799f887b2d080f44dcd08e025e61e9dd5b8df0c",
+    "scale_weights.png": "d65108d2b58009f493b5ea8a20357fccbc542d65dec722eb0f9395d027b48de6",
+    "scores.tsv": "36d9b83af276105e6fc7ffc74377f979eaac1bf1bd52f4340b638606846b6faa",
+    "seal.json": "f05fee4754ada32b52031459c700ff2e7869265c49f141c71bd7ddae3c011773",
+    "training.tsv": "e86c7b7d60910ccad636693c15ec0535abf7e7f224ef57363914ab472aed5d7e",
+    "validation.json": "1a9d05243515536b25560700b73080c43cb74e5f0a6784d222b951ba7a3a7b5f"
+  }
+}

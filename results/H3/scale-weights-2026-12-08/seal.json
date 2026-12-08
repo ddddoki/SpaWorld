@@ -1,0 +1,65 @@
+{
+  "fold": "rollout_E9.5_4steps",
+  "split": {
+    "train": "2941effacbac696eba62e275ab2f563b22e3a9ff3b4753c30847f416ce0ada3f",
+    "test": "f619c2703a720fc737d92357fcb6a5dd24c4ad19aa3f1934a69bc7a1041db7df"
+  },
+  "h1": "bc55b6fafee9a12bfe7181b84ab161cb7246868a3e7891a017fd4b18282f7ba5",
+  "b2_c": "0026dd1f8ab327d715f00e0d9261bc48a0bcdeb79474325a998bb230617c93ba",
+  "training": [
+    "E14.5",
+    "E15.5",
+    "E16.5"
+  ],
+  "training_inputs": "680c28b8543816a408fc327997b8384012b9448c5faadaf678eb9bd82e2c5337",
+  "old_loss": true,
+  "self_predicted_state": true,
+  "rollout_reference": [
+    "Cavity",
+    "Heart",
+    "Liver",
+    "Sclerotome"
+  ],
+  "training_reference": [
+    "Cavity",
+    "Heart",
+    "Liver"
+  ],
+  "updates_per_head": 240,
+  "readouts": 2,
+  "initialization": "original zero trainable parameters",
+  "optimizer": "Adam",
+  "learning_rate": 0.04,
+  "seed": 20261208,
+  "loss_normalization": "original training per-gene RMS for both arms",
+  "files": {
+    "p10-weights.npz": "61561f6522226520ae9c084a0e73834914c31282e695cacc34d01dc7e1d96219",
+    "p10-main.npz": "0ce92e0638c7a02698e368aec7df4ee17125a0293d39b5fbcc96ddc5ce1bc599",
+    "p10-serial.npz": "c3ba95260c142fdbb77c2ae29c0c2a9fe3f018a9f687509de06309b54f4153ba",
+    "p25-weights.npz": "d2b18f851e7b214d76e380cc3c731e7976f5cf9898700aa59c0a60aceb7bfca7",
+    "p25-main.npz": "c5cdd562566c959c7fa25caf2da77e3a7008caa593ce02b23d4da584029c5378",
+    "p25-serial.npz": "6093eba71ec53b377d5bdc4c7c6df349997c885621616ed16582ffe6797275a6"
+  },
+  "heart_max_error": {
+    "p10_main": 0.0,
+    "p10_serial": 0.0,
+    "p25_main": 0.0,
+    "p25_serial": 0.0
+  },
+  "code_sha": "d56547d76d3802338a89c20e77b68bd19370aa1e8752419c2485d7f138c579c1",
+  "prior_seal": "aaefd69cad9a568b2a38941005255b692be3c45cb1b89774a11fceefd80ba664",
+  "control_trajectory_max_abs_error": {
+    "original_init_self_state_main": 0.0,
+    "original_init_self_state_serial": 0.0,
+    "scale_only_main": 0.0,
+    "scale_only_serial": 0.0
+  },
+  "feature": "clip(z,-3,3)",
+  "pooled_fraction": {
+    "p10": 0.1,
+    "p25": 0.25
+  },
+  "output_scale": "max(0.025,sqrt((1-w)*mean_t(delta_g^2)+w*mean_tg(delta^2))) for each head",
+  "primary": "ref3, brain_residual, observed top50; both step2 PCC>0 and both serial step4 metrics >= state",
+  "training_log_sha": "e86c7b7d60910ccad636693c15ec0535abf7e7f224ef57363914ab472aed5d7e"
+}
