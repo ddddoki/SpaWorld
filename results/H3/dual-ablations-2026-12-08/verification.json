@@ -1,0 +1,9 @@
+{
+  "prior_score_values_reconciled": 2520,
+  "max_abs_difference": 1.887379141862766e-15,
+  "historical_scores_sha": "a09be02eecb4c8ee2ccd516f3108a011949added88a6df8641aa77eb3020212e",
+  "score_rows": 1512,
+  "contrast_rows": 192,
+  "scoring_code_sha": "abb4e085c0eebea4a089f39a412958ac21acba4eaf554d7e7bced888963b489b",
+  "evaluation_code_sha": "09c552f2c3a595980cf3fe9ce4802a136627c1f8f4e0465b4fd5b30e9428adf0"
+}

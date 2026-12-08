@@ -1,0 +1,218 @@
+{
+  "fold": "rollout_E9.5_4steps",
+  "split": {
+    "train": "2941effacbac696eba62e275ab2f563b22e3a9ff3b4753c30847f416ce0ada3f",
+    "test": "f619c2703a720fc737d92357fcb6a5dd24c4ad19aa3f1934a69bc7a1041db7df"
+  },
+  "h1": "bc55b6fafee9a12bfe7181b84ab161cb7246868a3e7891a017fd4b18282f7ba5",
+  "b2_c": "0026dd1f8ab327d715f00e0d9261bc48a0bcdeb79474325a998bb230617c93ba",
+  "origin_checkpoint": "7efd1eed6dfa8a0388ce78a7487faec58039f733fd24e354922c3caff2b5088a",
+  "joint_checkpoint": "a6acbc324ad7cd4aab17b717a1429fb47678d436da428cb670d1a243163730d6",
+  "previous_inputs": {
+    "main": {
+      "source_predictions": "8922c571f6886270dbf39304fe9accfebf86d2d88e88882e958258fbadd6ca78",
+      "b2": "c88bade04ca92c3cd33fd5aff6f4e389ab7d830ee27aa8d1df07b3cccd6988c9",
+      "forecast": "9a21d2b72a6b1ead7b70893e899143588a6a6cb330e9458870064f05307f2441",
+      "heart_max_difference": 0.0
+    },
+    "serial": {
+      "source_predictions": "bcb2fab43845fd85dbe0385bfc495d51f4db43844d87a53236fbb83e61185518",
+      "b2": "1d6060f7db231900dac81db66a13385e90e5f23a0338d6fb4a3de6272610820b",
+      "forecast": "5bffc5bccc943dabccd684e0af9d9f7e9366ca3d0fc1495204ce680b68501fa1",
+      "heart_max_difference": 0.0
+    }
+  },
+  "training": [
+    "E14.5",
+    "E15.5",
+    "E16.5"
+  ],
+  "late_base_sha": "680c28b8543816a408fc327997b8384012b9448c5faadaf678eb9bd82e2c5337",
+  "seed": 20261208,
+  "updates_per_head_per_arm": 240,
+  "heads": 2,
+  "common_learning_rate": 0.04,
+  "supervision": "raw learned head; original per-gene loss units, confidence weights and pooled direction denominator",
+  "historical_joint_supervision": "half B2/half head; per-interval direction normalization and pooled output/target scales",
+  "settings": {
+    "control": [],
+    "ref3": [
+      "three training tissues also used during rollout"
+    ],
+    "self_state": [
+      "half the second interval uses a refreshed detached self-predicted state"
+    ],
+    "amplitude": [
+      "asinh feature tails and partially pooled physical readout scale"
+    ]
+  },
+  "starts": [
+    "original_init",
+    "previous_checkpoint"
+  ],
+  "matched_reference_vs_control_weights": true,
+  "replay": {
+    "original_weight_max_abs": 2.19824158875781e-13,
+    "main_forecast_max_abs": 4.418687638008123e-14,
+    "serial_forecast_max_abs": 4.418687638008123e-14
+  },
+  "heart_checks": [
+    {
+      "start": "original_init",
+      "arm": "control",
+      "series": "main",
+      "early_input": "E9.5",
+      "steps": 4,
+      "heart_max_difference": 0.0
+    },
+    {
+      "start": "original_init",
+      "arm": "control",
+      "series": "serial",
+      "early_input": "E9.5",
+      "steps": 4,
+      "heart_max_difference": 0.0
+    },
+    {
+      "start": "original_init",
+      "arm": "ref3",
+      "series": "main",
+      "early_input": "E9.5",
+      "steps": 4,
+      "heart_max_difference": 0.0
+    },
+    {
+      "start": "original_init",
+      "arm": "ref3",
+      "series": "serial",
+      "early_input": "E9.5",
+      "steps": 4,
+      "heart_max_difference": 0.0
+    },
+    {
+      "start": "original_init",
+      "arm": "self_state",
+      "series": "main",
+      "early_input": "E9.5",
+      "steps": 4,
+      "heart_max_difference": 0.0
+    },
+    {
+      "start": "original_init",
+      "arm": "self_state",
+      "series": "serial",
+      "early_input": "E9.5",
+      "steps": 4,
+      "heart_max_difference": 0.0
+    },
+    {
+      "start": "original_init",
+      "arm": "amplitude",
+      "series": "main",
+      "early_input": "E9.5",
+      "steps": 4,
+      "heart_max_difference": 0.0
+    },
+    {
+      "start": "original_init",
+      "arm": "amplitude",
+      "series": "serial",
+      "early_input": "E9.5",
+      "steps": 4,
+      "heart_max_difference": 0.0
+    },
+    {
+      "start": "previous_checkpoint",
+      "arm": "control",
+      "series": "main",
+      "early_input": "E9.5",
+      "steps": 4,
+      "heart_max_difference": 0.0
+    },
+    {
+      "start": "previous_checkpoint",
+      "arm": "control",
+      "series": "serial",
+      "early_input": "E9.5",
+      "steps": 4,
+      "heart_max_difference": 0.0
+    },
+    {
+      "start": "previous_checkpoint",
+      "arm": "ref3",
+      "series": "main",
+      "early_input": "E9.5",
+      "steps": 4,
+      "heart_max_difference": 0.0
+    },
+    {
+      "start": "previous_checkpoint",
+      "arm": "ref3",
+      "series": "serial",
+      "early_input": "E9.5",
+      "steps": 4,
+      "heart_max_difference": 0.0
+    },
+    {
+      "start": "previous_checkpoint",
+      "arm": "self_state",
+      "series": "main",
+      "early_input": "E9.5",
+      "steps": 4,
+      "heart_max_difference": 0.0
+    },
+    {
+      "start": "previous_checkpoint",
+      "arm": "self_state",
+      "series": "serial",
+      "early_input": "E9.5",
+      "steps": 4,
+      "heart_max_difference": 0.0
+    },
+    {
+      "start": "previous_checkpoint",
+      "arm": "amplitude",
+      "series": "main",
+      "early_input": "E9.5",
+      "steps": 4,
+      "heart_max_difference": 0.0
+    },
+    {
+      "start": "previous_checkpoint",
+      "arm": "amplitude",
+      "series": "serial",
+      "early_input": "E9.5",
+      "steps": 4,
+      "heart_max_difference": 0.0
+    }
+  ],
+  "implementation": "25d84f86d6bb872a731fbad7a70263fd31ba7295165d2364e80e253803460996",
+  "weight_files": {
+    "original_init_control": "c96556721c86908e793335572523053be095f0db423f861329494f6a5ab91866",
+    "original_init_ref3": "c96556721c86908e793335572523053be095f0db423f861329494f6a5ab91866",
+    "original_init_self_state": "98f66016e347caa785a0c33664437dc55a6f0427263da1c8cdbd0628b86fa95f",
+    "original_init_amplitude": "afaebdbe126d7c69571bbf47a72b19c8c19aeb832914cf1f348b1c7c23124765",
+    "previous_checkpoint_control": "7aaa5b0bd7869cc322e5c487123474b1f4159332eda48d0044e04d29a68b659d",
+    "previous_checkpoint_ref3": "7aaa5b0bd7869cc322e5c487123474b1f4159332eda48d0044e04d29a68b659d",
+    "previous_checkpoint_self_state": "f8b934de4ae9ac0794dc5d62b1638ebe59faef5a6046028886bfe4cade5749f0",
+    "previous_checkpoint_amplitude": "bba5d93e704dee93473dad336273e4c69ad4789ac72a292ee9f664aedc40ac93"
+  },
+  "forecast_files": {
+    "original_init_control-main.npz": "a4fadfef715ec3f56759890ea0f2a1958521ab09209de0d3341e20fea6a15f7f",
+    "original_init_control-serial.npz": "336c5dc74906dd0b7e7e9e44fac888fddbd5c926e011ac5ff23047f8b045f334",
+    "original_init_ref3-main.npz": "2b7b65bc7688477513dac32345c66b18fc77241a85837f884eb7fd7ca6ec4169",
+    "original_init_ref3-serial.npz": "78d4718be4880a08c0ea843c3a16f3798568fb1b6a148838bf2650a5062bcb03",
+    "original_init_self_state-main.npz": "3dfc8e1d95050f44ffcf9e5122fa423cc11e33c66bf21aa91fc719980f79d6d3",
+    "original_init_self_state-serial.npz": "491488e345eecb2a0f3302da5877773a9bf28a458fdb3c3bc79498923d93f27d",
+    "original_init_amplitude-main.npz": "c3f0ee7c7cc3a234d8590fd59d8bc6ac2f9984eb206d5135536a454996dff7e6",
+    "original_init_amplitude-serial.npz": "ba60a17e0ef66e7cf49b6c0a2195ec207e80e6f7a0e5f936f60ffb89d111be47",
+    "previous_checkpoint_control-main.npz": "a2bff9ca92240443e07e42ddf9b55ad0aa5a3ed557bb5a0f9eeac0fb49153cee",
+    "previous_checkpoint_control-serial.npz": "798266bf78ab18ef09bba2ec0d3ce1e251a96d1ba4290ed1f596e35a6e078abb",
+    "previous_checkpoint_ref3-main.npz": "168090c1e18ada2397cf5de9a5b740f5f58ec59dcc91776d607d023fa8caaf75",
+    "previous_checkpoint_ref3-serial.npz": "01b15c94c5fc0c3d0880a6405403b6c34d39c5912fa753d19092f0b458d55343",
+    "previous_checkpoint_self_state-main.npz": "aa0b2aaac7c7c3b68b26033daa7bcb46f64df998711a6edc55bdf5540c0379e5",
+    "previous_checkpoint_self_state-serial.npz": "29f29ddf489dca3439da56cb1efa983ae6f4b3d6c53925cb1790c459ecfc4184",
+    "previous_checkpoint_amplitude-main.npz": "4c696a4fd2de0064274d5844b5f3156b6d0daeb2b636c6fce06fe3d0db88c4a8",
+    "previous_checkpoint_amplitude-serial.npz": "174a9a8ef5a594a7cc7f2cd74959741bb732f758afd2992e8710152b347b9f89"
+  }
+}

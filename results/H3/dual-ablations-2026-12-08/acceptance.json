@@ -1,0 +1,34 @@
+{
+  "status": "passed",
+  "matched_updates_per_head": 240,
+  "unmodified_H1_B2_and_heart": true,
+  "all_archived_previous_values_agree": true,
+  "same_three_tissue_scoring_and_gene_ranking": true,
+  "all_early_rollouts_start_at_E95": true,
+  "origin_weights_and_free_trajectory_replay": {
+    "original_weight_max_abs": 2.19824158875781e-13,
+    "main_forecast_max_abs": 4.418687638008123e-14,
+    "serial_forecast_max_abs": 4.418687638008123e-14
+  },
+  "direction_counts_match_accuracies": true,
+  "all_three_changes_evaluated_in_isolation": true,
+  "work_scripts_sha256": {
+    "train_arms.py": "25d84f86d6bb872a731fbad7a70263fd31ba7295165d2364e80e253803460996",
+    "eval_inputs.py": "09c552f2c3a595980cf3fe9ce4802a136627c1f8f4e0465b4fd5b30e9428adf0",
+    "score.py": "abb4e085c0eebea4a089f39a412958ac21acba4eaf554d7e7bced888963b489b",
+    "publish.py": "a8e4b05a033bbcf264daaae661325436605a20609db056355f84a3b712c37df8"
+  },
+  "files_sha256": {
+    "contrasts.tsv": "c4f5cfa45c8fb1eac12a0c3ab961b0684665bccede79239f691475a2832673d1",
+    "evaluation.json": "ba67b0110b4b4dba11f64e880a95ef0d45cb15c73bfc740f354bae7dc8df64a6",
+    "focus_genes.tsv": "1b6936b393a075aa9b60c54f0e1ac2c9329e3e15b1d0dfb5f678e837949fee5e",
+    "paired_changes.pdf": "3bed5cfb3c1255f54c5ae3731834d2fd35fd0e0d145d14a464e9a88f504c9042",
+    "paired_changes.png": "6f5a5e46465032190be8bee69f7891a64a48fdea4d598233ab2ea129e9c6edad",
+    "README.md": "10158df9978bd71305c9605f190017562101f611046fceb96b78d1801c36d353",
+    "scores.tsv": "7144c99320e6e67171dfd401684e7db9666df21573bd8cdc9b1d6d2d298489c1",
+    "seal.json": "9ed125bc2564ed85657a647bc437fe0f296c50339cebcad3741f2cca7055f9e9",
+    "sign_counts.tsv": "4c6ecbef213f21feb7d9744b4fdd5bdbfec94a4e0ecb65c30fb3094fd90a7f67",
+    "training.tsv": "7e7ccc14e21c9919ddd45f10d647a9e1cbf7a10ae0a6ca96c9bfaa91ce3dd806",
+    "verification.json": "d1de7c1211504d93e080805b6a10876910c6e3202923fc6af1b8d35b25b776be"
+  }
+}

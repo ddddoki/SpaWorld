@@ -1,0 +1,16 @@
+{
+  "main": {
+    "evaluation_sha": "ca1d452d6ab6dd398db9e28315daeeeaf147893ada75d77a4ba5cdd55e265525",
+    "moscot_model_sha": "cc5b0e623bf76725931e033748e05c8212c963ceee9456ecd6938201de34c0f1",
+    "source_vectors_sha": "f06c103a4df86f6326efe45ee7a2e54a52964b5deeec4c28b6dc825cfe92e576",
+    "four_step_moscot_whole_replay_max_abs": 5.65226017934517e-08,
+    "original_fold": "rollout_E9.5_4steps"
+  },
+  "serial": {
+    "evaluation_sha": "06084f3f449794d5e58637c2d6cb37266e7ffdac036318f1f11527d9afa04abc",
+    "moscot_model_sha": "cc5b0e623bf76725931e033748e05c8212c963ceee9456ecd6938201de34c0f1",
+    "source_vectors_sha": "371340432162690eb18868644b07a5004f524747cf486171914df7199b4e1874",
+    "four_step_moscot_whole_replay_max_abs": 1.791668147177461e-09,
+    "original_fold": "rollout_E9.5_4steps"
+  }
+}
